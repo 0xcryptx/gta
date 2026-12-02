@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- BASE URL placeholder: run python3 tools/set_base_url.py https://<you>.github.io/gta/ -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://0xcryptx.github.io/gta/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/completion/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/trophies/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/watches/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/weapons/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/cards/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/waink/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/meditation/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/other/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/collectibles/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://0xcryptx.github.io/gta/tips/</loc><lastmod>2026-12-02</lastmod></url>
+</urlset>

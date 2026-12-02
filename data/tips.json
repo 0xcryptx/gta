@@ -1,0 +1,820 @@
+{
+ "items": [
+  {
+   "id": "scan-cars-without-opening-your-phone",
+   "name": "Scan cars without opening your phone",
+   "category": "Exploration",
+   "summary": "Hold D-pad Up to scan a vehicle with WAiNK instead of opening the app. 200 of the 277 base models are needed for 100%.",
+   "how": [
+    "Hold D-pad Up to scan a vehicle with WAiNK instead of opening the app. 200 of the 277 base models are needed for 100%."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "study-animals-with-binoculars",
+   "name": "Study animals with binoculars",
+   "category": "Exploration",
+   "summary": "Look at an animal through binoculars and hold R1 to add it to the database. 100 of 255 animals are needed for 100%; fish and birds count, and every cat/dog breed counts separately.",
+   "how": [
+    "Look at an animal through binoculars and hold R1 to add it to the database. 100 of 255 animals are needed for 100%; fish and birds count, and every cat/dog breed counts separately."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "taxi-fast-travel",
+   "name": "Taxi fast travel",
+   "category": "Travel",
+   "summary": "Get in a taxi, look at the driver with L2 and hold Triangle to pay (about $100, more for long trips). It can take you to undiscovered regions. After Chapter 2 the RydeMe app does the same.",
+   "how": [
+    "Get in a taxi, look at the driver with L2 and hold Triangle to pay (about $100, more for long trips). It can take you to undiscovered regions. After Chapter 2 the RydeMe app does the same."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "autodrive-to-a-waypoint",
+   "name": "Autodrive to a waypoint",
+   "category": "Travel",
+   "summary": "Set a map waypoint, hold Down, press Options, then hold Circle (press R2 to speed up) to let the car drive itself.",
+   "how": [
+    "Set a map waypoint, hold Down, press Options, then hold Circle (press R2 to speed up) to let the car drive itself."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "turn-on-every-notification",
+   "name": "Turn on every notification",
+   "category": "Interface",
+   "summary": "Enable all notifications in the UI settings so you see collectible finds and how your actions change your Criminal Profile.",
+   "how": [
+    "Enable all notifications in the UI settings so you see collectible finds and how your actions change your Criminal Profile."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "pay-from-the-bank-with-0-in-your-pocket",
+   "name": "Pay from the bank with $0 in your pocket",
+   "category": "Money",
+   "summary": "Once you have the BuckMe app, deposit your cash. Shop purchases come straight from your bank account, but anything over $1,000 must be paid through the app.",
+   "how": [
+    "Once you have the BuckMe app, deposit your cash. Shop purchases come straight from your bank account, but anything over $1,000 must be paid through the app."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "family-savings-are-gone-for-good",
+   "name": "Family savings are gone for good",
+   "category": "Money",
+   "summary": "Money put into family savings can never be taken out, even after the story. You still need to invest to raise your checking account limit, so only put in what is required.",
+   "how": [
+    "Money put into family savings can never be taken out, even after the story. You still need to invest to raise your checking account limit, so only put in what is required."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "unfog-the-map-fast",
+   "name": "Unfog the map fast",
+   "category": "Exploration",
+   "summary": "Taxi to a plane and fly over the whole map: about 2-3 hours to clear all the fog (The Goodtime State trophy).",
+   "how": [
+    "Taxi to a plane and fly over the whole map: about 2-3 hours to clear all the fog (The Goodtime State trophy)."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "read-the-mission-icon-colours",
+   "name": "Read the mission icon colours",
+   "category": "Interface",
+   "summary": "Pink bubbles with black letters are main missions, black bubbles with pink letters are optional missions, and purple icons are smaller side tasks.",
+   "how": [
+    "Pink bubbles with black letters are main missions, black bubbles with pink letters are optional missions, and purple icons are smaller side tasks."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "filter-the-map",
+   "name": "Filter the map",
+   "category": "Interface",
+   "summary": "On the map press Down then Right to pick a category and sub-category filter.",
+   "how": [
+    "On the map press Down then Right to pick a category and sub-category filter."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "save-reload-repairs-your-car",
+   "name": "Save-reload repairs your car",
+   "category": "Hidden mechanics",
+   "summary": "A manual save and reload repairs your vehicle. In Chapter 1 it also works as a free trip home; later you respawn near the last save point.",
+   "how": [
+    "A manual save and reload repairs your vehicle. In Chapter 1 it also works as a free trip home; later you respawn near the last save point."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "restock-at-ammu-nation",
+   "name": "Restock at Ammu-Nation",
+   "category": "Combat",
+   "summary": "Refill body armor (equip it from the item wheel), ammo and safe-cracking explosives at Ammu-Nations. Stores marked 'Expanded Inventory' on the map stock the best weapons.",
+   "how": [
+    "Refill body armor (equip it from the item wheel), ammo and safe-cracking explosives at Ammu-Nations. Stores marked 'Expanded Inventory' on the map stock the best weapons."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "eat-protein-after-workouts",
+   "name": "Eat protein after workouts",
+   "category": "Hidden mechanics",
+   "summary": "Work out daily to build health and stamina, then eat or drink protein to shorten the recovery time.",
+   "how": [
+    "Work out daily to build health and stamina, then eat or drink protein to shorten the recovery time."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "max-focus-at-rodgers-ranch",
+   "name": "Max Focus at Rodgers Ranch",
+   "category": "Hidden mechanics",
+   "summary": "The repeatable 'Market Range' at Rodgers Ranch & Shooting Range is the fastest way to raise your Focus (slow-motion aim) stat.",
+   "how": [
+    "The repeatable 'Market Range' at Rodgers Ranch & Shooting Range is the fastest way to raise your Focus (slow-motion aim) stat."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "morning-meals-buff-your-stats",
+   "name": "Morning meals buff your stats",
+   "category": "Hidden mechanics",
+   "summary": "Eating and drinking at the start of each in-game day boosts your stats; sleeping again and again without eating or training drains them.",
+   "how": [
+    "Eating and drinking at the start of each in-game day boosts your stats; sleeping again and again without eating or training drains them."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "two-kinds-of-healing",
+   "name": "Two kinds of healing",
+   "category": "Combat",
+   "summary": "Zombix (L1 + Square) restores half your health; Adrenaline (L1 + Triangle) gives a bigger boost and also extends Combat Focus.",
+   "how": [
+    "Zombix (L1 + Square) restores half your health; Adrenaline (L1 + Triangle) gives a bigger boost and also extends Combat Focus."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "lose-the-cops-on-train-tracks",
+   "name": "Lose the cops on train tracks",
+   "category": "Police",
+   "summary": "On a fast bike weave through traffic; at 4+ stars follow the train tracks in south-west Vice City or north of Ambrosia (helicopters lose sight in the tunnel). Respray at a Pay 'n' Spray afterwards.",
+   "how": [
+    "On a fast bike weave through traffic; at 4+ stars follow the train tracks in south-west Vice City or north of Ambrosia (helicopters lose sight in the tunnel). Respray at a Pay 'n' Spray afterwards."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "disguise-and-duck",
+   "name": "Disguise and duck",
+   "category": "Police",
+   "summary": "Toggle bandana, glasses or hat in the item wheel to make you harder to recognise, and hold Circle while driving to duck behind the wheel.",
+   "how": [
+    "Toggle bandana, glasses or hat in the item wheel to make you harder to recognise, and hold Circle while driving to duck behind the wheel."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "door-swing-and-kick",
+   "name": "Door-swing and kick",
+   "category": "Combat",
+   "summary": "Press Square while driving to swing the car door into people; on a bike it is a kick (10 kicks in 60 seconds = Ten Pin trophy).",
+   "how": [
+    "Press Square while driving to swing the car door into people; on a bike it is a kick (10 kicks in 60 seconds = Ten Pin trophy)."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "use-better-fences-as-you-progress",
+   "name": "Use better fences as you progress",
+   "category": "Money",
+   "summary": "Fences buy your stolen goods, and better fences unlock automatically through the story. $100k narcotics, $100k jewelry, $200k vehicles and $250k marked bills are 100% requirements.",
+   "how": [
+    "Fences buy your stolen goods, and better fences unlock automatically through the story. $100k narcotics, $100k jewelry, $200k vehicles and $250k marked bills are 100% requirements."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "best-early-money",
+   "name": "Best early money",
+   "category": "Money",
+   "summary": "Gang Operations (Illegal Operations) pay well early. From mid-Chapter 3 store and bank robberies pay big; small stick-ups pay very little.",
+   "how": [
+    "Gang Operations (Illegal Operations) pay well early. From mid-Chapter 3 store and bank robberies pay big; small stick-ups pay very little."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "How to Make Money in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-money-making",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "make-a-stolen-car-your-own",
+   "name": "Make a stolen car your own",
+   "category": "Vehicles",
+   "summary": "In Chapter 2 you can register a stolen car as your personal vehicle and summon it with the Scooter Bros app.",
+   "how": [
+    "In Chapter 2 you can register a stolen car as your personal vehicle and summon it with the Scooter Bros app."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "phone-apps-add-map-markers",
+   "name": "Phone apps add map markers",
+   "category": "Hidden mechanics",
+   "summary": "Reading the Snapmatic and News apps sometimes adds new points of interest to your map.",
+   "how": [
+    "Reading the Snapmatic and News apps sometimes adds new points of interest to your map."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "each-mod-shop-specialises",
+   "name": "Each Mod Shop specialises",
+   "category": "Vehicles",
+   "summary": "Mod Shops each specialise in a different vehicle type, so check another shop if an upgrade is missing.",
+   "how": [
+    "Mod Shops each specialise in a different vehicle type, so check another shop if an upgrade is missing."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "accessibility-options-make-it-easier",
+   "name": "Accessibility options make it easier",
+   "category": "Settings",
+   "summary": "Settings > Gameplay has Accessible Combat and Reduced Vehicle Damage. They change balance a lot, so they are best for collectible clean-up.",
+   "how": [
+    "Settings > Gameplay has Accessible Combat and Reduced Vehicle Damage. They change balance a lot, so they are best for collectible clean-up."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "dark-nights",
+   "name": "Dark nights",
+   "category": "Settings",
+   "summary": "Sleep at home to skip to morning, or use Settings > Display > Brightness Calibration.",
+   "how": [
+    "Sleep at home to skip to morning, or use Settings > Display > Brightness Calibration."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "one-store-per-clothing-brand",
+   "name": "One store per clothing brand",
+   "category": "Shopping",
+   "summary": "Stores of the same brand carry the same stock; hover the map icon to see brand and inventory.",
+   "how": [
+    "Stores of the same brand carry the same stock; hover the map icon to see brand and inventory."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "everything-needs-fuel",
+   "name": "Everything needs fuel",
+   "category": "Vehicles",
+   "summary": "All vehicles, including planes and helicopters, use fuel. Refuel at gas stations or just steal another aircraft - they respawn at the same spots.",
+   "how": [
+    "All vehicles, including planes and helicopters, use fuel. Refuel at gas stations or just steal another aircraft - they respawn at the same spots."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "play-to-trigger-new-quests",
+   "name": "Play to trigger new quests",
+   "category": "Side quests",
+   "summary": "Sleeping repeatedly will not spawn new quests; doing other activities will. Strangers & Freaks can take a few real-time hours to send their next quest.",
+   "how": [
+    "Sleeping repeatedly will not spawn new quests; doing other activities will. Strangers & Freaks can take a few real-time hours to send their next quest."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Tips & Tricks",
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "cheats-disable-trophies",
+   "name": "Cheats disable trophies",
+   "category": "Trophies",
+   "summary": "Any active cheat blocks trophies and saving for that session. Save before experimenting. Cheats appear under Progress > Cheats after the credits.",
+   "how": [
+    "Any active cheat blocks trophies and saving for that session. Save before experimenting. Cheats appear under Progress > Cheats after the credits."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Luxury Watches",
+     "url": "https://gta.tech4gamers.com/gta-6/collectibles/luxury-watches/",
+     "site": "Tech4Gamers"
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "watches-unlock-time-cheats",
+   "name": "Watches unlock time cheats",
+   "category": "Collectibles",
+   "summary": "10 Luxury Watches unlock 'Move Time Forward' and 20 unlock 'Pause Time of Day'.",
+   "how": [
+    "10 Luxury Watches unlock 'Move Time Forward' and 20 unlock 'Pause Time of Day'."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Luxury Watches",
+     "url": "https://gta.tech4gamers.com/gta-6/collectibles/luxury-watches/",
+     "site": "Tech4Gamers"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "sell-cards-without-losing-them",
+   "name": "Sell cards without losing them",
+   "category": "Collectibles",
+   "summary": "Collectible cards can be sold at Pawn Shops ($20 to $1,000+) and still count in your Collections list. Each colour version is a separate card; duplicates do not count.",
+   "how": [
+    "Collectible cards can be sold at Pawn Shops ($20 to $1,000+) and still count in your Collections list. Each colour version is a separate card; duplicates do not count."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 All Collectible Card Sets",
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "missed-gang-valuables-respawn",
+   "name": "Missed gang valuables respawn",
+   "category": "Collectibles",
+   "summary": "If you miss a key valuable (like the Kingpin Bowling watch or shotgun), the operation restocks after a while, so nothing there is lost.",
+   "how": [
+    "If you miss a key valuable (like the Kingpin Bowling watch or shotgun), the operation restocks after a while, so nothing there is lost."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Luxury Watches",
+     "url": "https://gta.tech4gamers.com/gta-6/collectibles/luxury-watches/",
+     "site": "Tech4Gamers"
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "store-variants-are-bought-from-a-display-case",
+   "name": "Store variants are bought from a display case",
+   "category": "Weapons",
+   "summary": "Unique variants in gun stores sit in a display case (yellow gun icon, press Triangle on VIEW) and some show a cheaper BuckMe price. Variants cannot take attachments.",
+   "how": [
+    "Unique variants in gun stores sit in a display case (yellow gun icon, press Triangle on VIEW) and some show a cheaper BuckMe price. Variants cannot take attachments."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "secret-bunker-free-tank-and-focus-boost",
+   "name": "Secret bunker: free tank and Focus boost",
+   "category": "Easter eggs",
+   "summary": "Starting at the Joe S Russo memorial, a secret bunker quest gives a free tank, two unique pistols, an assault rifle and a permanent Focus boost.",
+   "how": [
+    "Starting at the Joe S Russo memorial, a secret bunker quest gives a free tank, two unique pistols, an assault rifle and a permanent Focus boost."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Secret Bunker: Free Tank and Focus Upgrade",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-secret-bunker",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "circles-of-hell-permanent-max-health",
+   "name": "Circles of Hell: permanent max health",
+   "category": "Easter eggs",
+   "summary": "Beat the Circles of Hell (Hell House in north Port Gellhorn, solo at night from Chapter 2) for permanent max health and the Hellspawn Comshot 12 shotgun.",
+   "how": [
+    "Beat the Circles of Hell (Hell House in north Port Gellhorn, solo at night from Chapter 2) for permanent max health and the Hellspawn Comshot 12 shotgun."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Circles of Hell",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-circles-of-hell",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "mushroom-trip-maze-max-stamina",
+   "name": "Mushroom Trip maze: max stamina",
+   "category": "Easter eggs",
+   "summary": "The Mushroom Trip maze at Lake Tallaloko gives a permanent max Stamina boost and a tattoo.",
+   "how": [
+    "The Mushroom Trip maze at Lake Tallaloko gives a permanent max Stamina boost and a tattoo."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Mushroom Trip Maze",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-mushroom-trip",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "mutated-strawberry",
+   "name": "Mutated strawberry",
+   "category": "Easter eggs",
+   "summary": "Eat the mutated strawberry from McKittrick Farm (Kyle's questline) to raise max stamina by a few percent.",
+   "how": [
+    "Eat the mutated strawberry from McKittrick Farm (Kyle's questline) to raise max stamina by a few percent."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Mutated Strawberry",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-mutated-strawberries",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "free-car-from-a-laptop-password",
+   "name": "Free car from a laptop password",
+   "category": "Easter eggs",
+   "summary": "The laptop password 'Muffins, Queen, 15' in Bayside Apartments 201 gets you a free pink Pfister Growler and the Del Rio Boulevard Garage.",
+   "how": [
+    "The laptop password 'Muffins, Queen, 15' in Bayside Apartments 201 gets you a free pink Pfister Growler and the Del Rio Boulevard Garage."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Laptop Password and Vanessa's Free Growler",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-laptop-password",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "no-flusher-tags-lead-to-a-free-thrax",
+   "name": "No Flusher tags lead to a free Thrax",
+   "category": "Easter eggs",
+   "summary": "Scan 10 No Flusher tags along one Vice Beach route to get the hideout door code 8554013 and claim Andrew Node's free Thrax on Starfish Island.",
+   "how": [
+    "Scan 10 No Flusher tags along one Vice Beach route to get the hideout door code 8554013 and claim Andrew Node's free Thrax on Starfish Island."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 No Flusher Tags",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "your-criminal-profile-has-5-levels",
+   "name": "Your Criminal Profile has 5 levels",
+   "category": "Hidden mechanics",
+   "summary": "Professional, Hardened, Violent, Psycho and the permanent Irredeemable; 500 profile-affecting actions earn the Actions Speak Louder trophy.",
+   "how": [
+    "Professional, Hardened, Violent, Psycho and the permanent Irredeemable; 500 profile-affecting actions earn the Actions Speak Louder trophy."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Criminal Profile Levels",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-criminal-profile",
+     "site": "GTABoss"
+    },
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "ufo-abduction-at-night",
+   "name": "UFO abduction at night",
+   "category": "Easter eggs",
+   "summary": "Alone after 2 AM on the road north-west of the Starlet Motel (Kelly County), look for a car with blinking lights and follow the path to a UFO (The Truth Is Out There trophy).",
+   "how": [
+    "Alone after 2 AM on the road north-west of the Starlet Motel (Kelly County), look for a car with blinking lights and follow the path to a UFO (The Truth Is Out There trophy)."
+   ],
+   "missable": false,
+   "sources": [
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 UFO Quest",
+     "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-ufo-abduction",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed"
+  }
+ ]
+}

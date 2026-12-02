@@ -1,0 +1,5432 @@
+{
+ "intro": "PowerPyx counts 196 weapons: 53 guns, 9 melee, 4 explosives and 130 named variants (GTABoss lists all 130 by name with images; locations for a handful are still undocumented). Variants are fixed-location pickups, Illegal Operation loot, mission rewards or one-off store items (about 28 are sold in Ammu-Nations/gun stores, usually 1-2 per store, bought from a display case). Variants cannot take attachments. Owned weapons can be retrieved from an Ammu-Nation weapon locker or your vehicle trunk. Variants are NOT required for 100% (only 50 of the 66 standard weapons are). Track them under Pause > Progress > Weapons > Variants.",
+ "items": [
+  {
+   "id": "mahi-nipper-38",
+   "name": "Mahi Nipper .38",
+   "category": "Handguns",
+   "baseWeapon": "Scorpio Nipper .38",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Chuck's Tackle & Shot, Key Lento.",
+   "location": "Chuck's Tackle & Shot, Key Lento",
+   "how": [
+    "Buy it from the display case at Chuck's Tackle & Shot in Key Lento for $1,160 (available after the Gear Up mission ambush). Fish-themed wrap."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Mahi Nipper .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/mahi-nipper-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Sold at Chuck's Tackle & Shot for $1,160.",
+   "images": [
+    {
+     "url": "assets/img/weapons/mahi-nipper-38.webp",
+     "caption": "Mahi Nipper .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/mahi-nipper-38/hero-aa7ebac7-mahi-nipper-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "low-point-nipper-38",
+   "name": "Low Point Nipper .38",
+   "category": "Handguns",
+   "baseWeapon": "Scorpio Nipper .38",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/low-point-nipper-38.webp",
+     "caption": "Low Point Nipper .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/low-point-nipper-38/hero-d87a9e84-low-point-nipper-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "zodiac-nipper-38",
+   "name": "Zodiac Nipper .38",
+   "category": "Handguns",
+   "baseWeapon": "Scorpio Nipper .38",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Ocean Beach Lab (Illegal Operation), Ocean Beach.",
+   "location": "Ocean Beach Lab (Illegal Operation), Ocean Beach",
+   "how": [
+    "Loot it during the Ocean Beach Lab Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Zodiac Nipper .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/zodiac-nipper-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It is part of the loot from the Ocean Beach Lab Illegal Operation. The Zodiac Nipper .38 is inside a concealed lab in Ocean Beach.",
+   "images": [
+    {
+     "url": "assets/img/weapons/zodiac-nipper-38.webp",
+     "caption": "Zodiac Nipper .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/zodiac-nipper-38/hero-5bb764de-zodiac-nipper-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "assassin-nipper-38",
+   "name": "Assassin Nipper .38",
+   "category": "Handguns",
+   "baseWeapon": "Scorpio Nipper .38",
+   "variantType": "World pickup",
+   "summary": "World pickup: Wrecked boat, south-east edge of Permit Keys (east of Mile Zero Air Station).",
+   "location": "Wrecked boat, south-east edge of Permit Keys (east of Mile Zero Air Station)",
+   "how": [
+    "Open the floor hatch in the wrecked boat; part of the spy boat puzzle."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Assassin Nipper .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/assassin-nipper-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Along Permit Keys' southeastern edge, the Assassin Nipper .38 lies inside a small floor hatch aboard a wrecked boat. Mile Zero Air Station sits west of the boat.",
+   "images": [
+    {
+     "url": "assets/img/weapons/assassin-nipper-38.webp",
+     "caption": "Assassin Nipper .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/assassin-nipper-38/hero-6b04d97d-assassin-nipper-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "turnt-nipper-38",
+   "name": "Turnt Nipper .38",
+   "category": "Handguns",
+   "baseWeapon": "Scorpio Nipper .38",
+   "variantType": "World pickup",
+   "summary": "World pickup: North tip of Bobcat Bay, west of North Mariana County.",
+   "location": "North tip of Bobcat Bay, west of North Mariana County",
+   "how": [
+    "On the seat of a crashed paraglider hanging in a tree."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Turnt Nipper .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/turnt-nipper-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: A wrecked paratrike is snagged in a tree at Bobcat Bight, at Bobcat Bay's top end. The Turnt Nipper .38 is on its seat.",
+   "images": [
+    {
+     "url": "assets/img/weapons/turnt-nipper-38.webp",
+     "caption": "Turnt Nipper .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/turnt-nipper-38/hero-7fcd11ce-turnt-nipper-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "gil-s-kalinga-50",
+   "name": "Gil's Kalinga .50",
+   "category": "Handguns",
+   "baseWeapon": "Fairview Kalinga .50",
+   "variantType": "Side mission",
+   "summary": "Side mission: Safe Word quest.",
+   "location": "Safe Word quest",
+   "how": [
+    "Open the safe during the Safe Word quest to get the pistol plus some cash."
+   ],
+   "missable": false,
+   "tags": [
+    "Side mission"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/gil-s-kalinga-50.webp",
+     "caption": "Gil's Kalinga .50 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/gil-s-kalinga-50/hero-705b5693-gil-s-kalinga-50.webp"
+    }
+   ]
+  },
+  {
+   "id": "convict-kalinga-50",
+   "name": "Convict Kalinga .50",
+   "category": "Handguns",
+   "baseWeapon": "Fairview Kalinga .50",
+   "variantType": "World pickup",
+   "summary": "World pickup: Go underground inside the barn connected to the Escaped Prisoners and follow the caved-in tunnel to its far end. The Convict Kalinga .50 is there, beside the body of a prisoner.",
+   "how": [
+    "Go underground inside the barn connected to the Escaped Prisoners and follow the caved-in tunnel to its far end. The Convict Kalinga .50 is there, beside the body of a prisoner."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "Convict Kalinga .50 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/convict-kalinga-50",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "location": "Go underground inside the barn connected to the Escaped Prisoners and follow the caved-in tunnel to its far end",
+   "images": [
+    {
+     "url": "assets/img/weapons/convict-kalinga-50.webp",
+     "caption": "Convict Kalinga .50 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/convict-kalinga-50/hero-8061b4a4-convict-kalinga-50.webp"
+    }
+   ]
+  },
+  {
+   "id": "black-eagle-import-kalinga-50",
+   "name": "Black Eagle Import Kalinga .50",
+   "category": "Handguns",
+   "baseWeapon": "Fairview Kalinga .50",
+   "variantType": "World pickup",
+   "summary": "World pickup: Black Eagle warehouse office safe, beside the Black Eagle store, Balsero.",
+   "location": "Black Eagle warehouse office safe, beside the Black Eagle store, Balsero",
+   "how": [
+    "The safe code is on the office computer's log-in screen; the office door also needs a code."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Black Eagle Import Kalinga .50 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/black-eagle-import-kalinga-50",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Open the safe with the code that appears when you log in to the office computer. The Black Eagle Import Kalinga .50 is in the safe of an office up front in the Black Eagle warehouse. The warehouse is in Balsero, next door to the Black Eagle Ammu-Nation.",
+   "images": [
+    {
+     "url": "assets/img/weapons/black-eagle-import-kalinga-50.webp",
+     "caption": "Black Eagle Import Kalinga .50 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/black-eagle-import-kalinga-50/hero-6b0505b8-black-eagle-import-kalinga-50.webp"
+    }
+   ]
+  },
+  {
+   "id": "sand-storm-es9",
+   "name": "Sand Storm ES9",
+   "category": "Handguns",
+   "baseWeapon": "Girardi ES9",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Big Shots Ammu-Nation, Hamlet.",
+   "location": "Big Shots Ammu-Nation, Hamlet",
+   "how": [
+    "Buy it at Big Shots (east side of Hamlet) for $1,470. American flag design."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Sand Storm ES9 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/sand-storm-es9",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Big Shots sells it for $1,470.",
+   "images": [
+    {
+     "url": "assets/img/weapons/sand-storm-es9.webp",
+     "caption": "Sand Storm ES9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/sand-storm-es9/hero-a489e8ab-sand-storm-es9.webp"
+    }
+   ]
+  },
+  {
+   "id": "the-guardian-es18",
+   "name": "The Guardian ES18",
+   "category": "Handguns",
+   "baseWeapon": "Girardi ES18",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Saber Shipping Yard, Little Cuba, Vice City.",
+   "location": "Saber Shipping Yard, Little Cuba, Vice City",
+   "how": [
+    "Loot it during the Saber Shipping Yard Illegal Operation; Screen Rant says it is in the back-office safe (code 8046)."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "The Guardian ES18 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/the-guardian-es18",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Saber Shipping Yard Illegal Operation. Little Cuba in Vice City has a boatyard where you'll find The Guardian ES18.",
+   "images": [
+    {
+     "url": "assets/img/weapons/the-guardian-es18.webp",
+     "caption": "The Guardian ES18 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/the-guardian-es18/hero-e07d2130-the-guardian-es18.webp"
+    }
+   ]
+  },
+  {
+   "id": "quarter-mile-es9",
+   "name": "Quarter Mile ES9",
+   "category": "Handguns",
+   "baseWeapon": "Girardi ES9",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Chatfield Storage & Logistics, Waxman Island (east of Downtown Vice City).",
+   "location": "Chatfield Storage & Logistics, Waxman Island (east of Downtown Vice City)",
+   "how": [
+    "Loot it during the Chatfield Storage & Logistics Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Quarter Mile ES9 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/quarter-mile-es9",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Get it as loot during the Chatfield Storage & Logistics Illegal Operation. The Quarter Mile ES9 is at Chatfield Storage & Logistics on Waxman Island, east of downtown Vice City.",
+   "images": [
+    {
+     "url": "assets/img/weapons/quarter-mile-es9.webp",
+     "caption": "Quarter Mile ES9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/quarter-mile-es9/hero-6e7dbf3a-quarter-mile-es9.webp"
+    }
+   ]
+  },
+  {
+   "id": "duval-signature-es9",
+   "name": "Duval Signature ES9",
+   "category": "Handguns",
+   "baseWeapon": "Girardi ES9",
+   "variantType": "Ultimate Edition",
+   "summary": "Ultimate Edition: Any Ammu-Nation weapon locker.",
+   "location": "Any Ammu-Nation weapon locker",
+   "how": [
+    "Ultimate Edition exclusive (Jason's pistol). Claim it from an Ammu-Nation weapon locker; Screen Rant notes it is obtained during the Pick Up Another Gun mission."
+   ],
+   "missable": false,
+   "tags": [
+    "Ultimate Edition"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/duval-signature-es9.webp",
+     "caption": "Duval Signature ES9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/duval-signature-es9/hero-e71c7116-duval-signature-es9.webp"
+    }
+   ]
+  },
+  {
+   "id": "nite-raptor-k17",
+   "name": "NITE Raptor K17",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Black Eagle Ammu-Nation, Balsero.",
+   "location": "Black Eagle Ammu-Nation, Balsero",
+   "how": [
+    "Buy it at Black Eagle in Balsero for $2,050."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "NITE Raptor K17 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/nite-raptor-k17",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/nite-raptor-k17.webp",
+     "caption": "NITE Raptor K17 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/nite-raptor-k17/hero-d8013e4c-nite-raptor-k17.webp"
+    }
+   ]
+  },
+  {
+   "id": "dwnply-s-k17",
+   "name": "DWNPLY's K17",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/dwnply-s-k17.webp",
+     "caption": "DWNPLY's K17 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/dwnply-s-k17/hero-a3ec0b6f-dwnply-s-k17.webp"
+    }
+   ]
+  },
+  {
+   "id": "stoner-k17-mcd",
+   "name": "Stoner K17 MCD",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17 MCD",
+   "variantType": "World pickup",
+   "summary": "World pickup: Room 115, Big Day Motel, off US-35 just north of Ambrosia.",
+   "location": "Room 115, Big Day Motel, off US-35 just north of Ambrosia",
+   "how": [
+    "On the nightstand in room 115."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Stoner K17 MCD in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/stoner-k17-mcd",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: The Stoner K17 MCD lies on the bedside table to the right of the bed inside the Big Day Motel, room 115. That motel is beside US-35, just north of Ambrosia.",
+   "images": [
+    {
+     "url": "assets/img/weapons/stoner-k17-mcd.webp",
+     "caption": "Stoner K17 MCD - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/stoner-k17-mcd/hero-cc5b29b0-stoner-k17-mcd.webp"
+    }
+   ]
+  },
+  {
+   "id": "dumpster-k17-mcd",
+   "name": "Dumpster K17 MCD",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17 MCD",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/dumpster-k17-mcd.webp",
+     "caption": "Dumpster K17 MCD - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/dumpster-k17-mcd/hero-8cd56694-dumpster-k17-mcd.webp"
+    }
+   ]
+  },
+  {
+   "id": "ej-s-k17",
+   "name": "EJ's K17",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/ej-s-k17.webp",
+     "caption": "EJ's K17 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/ej-s-k17/hero-d1c5abbb-ej-s-k17.webp"
+    }
+   ]
+  },
+  {
+   "id": "ptt-youngin-k17",
+   "name": "PTT Youngin$ K17",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Kamar Devon Community Center, Southside.",
+   "location": "Kamar Devon Community Center, Southside",
+   "how": [
+    "Loot it during the Kamar Devon Community Center (PTT Youngin$) Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "PTT Youngin$ K17 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/ptt-youngin-k17",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Kamar Devon Community Center Illegal Operation. You can find the PTT Youngin$ K17 at Kamar Devon Community Center. The center is in Southside, north of South Vice-Dale County.",
+   "images": [
+    {
+     "url": "assets/img/weapons/ptt-youngin-k17.webp",
+     "caption": "PTT Youngin$ K17 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/ptt-youngin-k17/hero-a077819b-ptt-youngin-k17.webp"
+    }
+   ]
+  },
+  {
+   "id": "san4san-k17",
+   "name": "San4San K17",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Sound4Sound Studio, Stockyard, north Vice City.",
+   "location": "Sound4Sound Studio, Stockyard, north Vice City",
+   "how": [
+    "Loot it during the Sound4Sound Studio Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "San4San K17 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/san4san-k17",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It drops as loot from the Sound4Sound Studio Illegal Operation. The San4San K17 is at Sound4Sound Studio in Stockyard, at the far northern end of Vice City.",
+   "images": [
+    {
+     "url": "assets/img/weapons/san4san-k17.webp",
+     "caption": "San4San K17 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/san4san-k17/hero-ed206f36-san4san-k17.webp"
+    }
+   ]
+  },
+  {
+   "id": "caminos-signature-k17",
+   "name": "Caminos Signature K17",
+   "category": "Handguns",
+   "baseWeapon": "Klose K17",
+   "variantType": "Ultimate Edition",
+   "summary": "Ultimate Edition: Any Ammu-Nation weapon locker.",
+   "location": "Any Ammu-Nation weapon locker",
+   "how": [
+    "Ultimate Edition exclusive (Lucia's pistol). Claim it from an Ammu-Nation weapon locker."
+   ],
+   "missable": false,
+   "tags": [
+    "Ultimate Edition"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/caminos-signature-k17.webp",
+     "caption": "Caminos Signature K17 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/caminos-signature-k17/hero-f990f5d1-caminos-signature-k17.webp"
+    }
+   ]
+  },
+  {
+   "id": "the-silver-1922",
+   "name": "The Silver 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Big Shots Ammu-Nation, Hamlet.",
+   "location": "Big Shots Ammu-Nation, Hamlet",
+   "how": [
+    "Buy it at Big Shots for $2,210 (BuckMe price $1,989). Requires a bank account."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "The Silver 1922 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/the-silver-1922",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Buy it at Big Shots for $2,210.",
+   "images": [
+    {
+     "url": "assets/img/weapons/the-silver-1922.webp",
+     "caption": "The Silver 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/the-silver-1922/hero-b0eeba9d-the-silver-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "raul-s-1922",
+   "name": "Raul's 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/raul-s-1922.webp",
+     "caption": "Raul's 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/raul-s-1922/hero-ffed0b18-raul-s-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "brainwasher-1922",
+   "name": "Brainwasher 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "Mission / questline",
+   "summary": "Mission / questline (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "Brainwasher 1922 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/brainwasher-1922",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/brainwasher-1922.webp",
+     "caption": "Brainwasher 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/brainwasher-1922/hero-3298d468-brainwasher-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "brian-s-1922",
+   "name": "Brian's 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/brian-s-1922.webp",
+     "caption": "Brian's 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/brian-s-1922/hero-92da87dc-brian-s-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "deadringer-1922",
+   "name": "Deadringer 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "World pickup",
+   "summary": "World pickup: Mobile home on the south bank of the Moreau River, East Lummox County.",
+   "location": "Mobile home on the south bank of the Moreau River, East Lummox County",
+   "how": [
+    "On the floor inside the mobile home."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Deadringer 1922 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/deadringer-1922",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/deadringer-1922.webp",
+     "caption": "Deadringer 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/deadringer-1922/hero-ffbe8919-deadringer-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "martha-s-1922",
+   "name": "Martha's 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "World pickup",
+   "summary": "World pickup: Outlaw's Cabin, Moreau.",
+   "location": "Outlaw's Cabin, Moreau",
+   "how": [
+    "In the fireplace of the abandoned cabin; enter through the cellar on the south-east side."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Martha's 1922 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/martha-s-1922",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Outlaw's Cabin, a run-down building in Moreau, hides Martha's 1922 in its hearth. Go in through the cellar entrance on the southeast side and take the stairs up into the main room.",
+   "images": [
+    {
+     "url": "assets/img/weapons/martha-s-1922.webp",
+     "caption": "Martha's 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/martha-s-1922/hero-9d256192-martha-s-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "money-bag-1922",
+   "name": "Money Bag 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "World pickup",
+   "summary": "World pickup: Mobile home on the south bank of the Moreau River, East Lummox County.",
+   "location": "Mobile home on the south bank of the Moreau River, East Lummox County",
+   "how": [
+    "On the couch inside the mobile home."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Money Bag 1922 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/money-bag-1922",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/money-bag-1922.webp",
+     "caption": "Money Bag 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/money-bag-1922/hero-f6da154d-money-bag-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "monty-s-1922",
+   "name": "Monty's 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/monty-s-1922.webp",
+     "caption": "Monty's 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/monty-s-1922/hero-6cffe3a1-monty-s-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "rogue-alpha-drx",
+   "name": "Rogue Alpha DRX",
+   "category": "Handguns",
+   "baseWeapon": "Schlamm DRX",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Quickscope Ammu-Nation, Downtown Vice City (across from Kensinger Tower).",
+   "location": "Quickscope Ammu-Nation, Downtown Vice City (across from Kensinger Tower)",
+   "how": [
+    "Buy it for $4,410."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Rogue Alpha DRX in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/rogue-alpha-drx",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/rogue-alpha-drx.webp",
+     "caption": "Rogue Alpha DRX - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/rogue-alpha-drx/hero-f8c7d5d2-rogue-alpha-drx.webp"
+    }
+   ]
+  },
+  {
+   "id": "the-patriarch-drx",
+   "name": "The Patriarch DRX",
+   "category": "Handguns",
+   "baseWeapon": "Schlamm DRX",
+   "variantType": "World pickup",
+   "summary": "World pickup: South-west Kalaga Reservoir (underwater).",
+   "location": "South-west Kalaga Reservoir (underwater)",
+   "how": [
+    "Dive down beside a sunken car in the south-west part of the reservoir."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "The Patriarch DRX in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/the-patriarch-drx",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Dive for The Patriarch DRX beside a sunken car off Kalaga Reservoir's southwest end. Luggage is scattered on the bank there; swim out beyond the algae to get to the car.",
+   "images": [
+    {
+     "url": "assets/img/weapons/the-patriarch-drx.webp",
+     "caption": "The Patriarch DRX - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/the-patriarch-drx/hero-5b034ec3-the-patriarch-drx.webp"
+    }
+   ]
+  },
+  {
+   "id": "jack-sheepe-h-l-38",
+   "name": "Jack Sheepe H&L .38",
+   "category": "Handguns",
+   "baseWeapon": "Hawk & Little .38",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Biff's Gun Supply, north-west Ambrosia.",
+   "location": "Biff's Gun Supply, north-west Ambrosia",
+   "how": [
+    "Buy it for $2,260."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Jack Sheepe H&L .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/jack-sheepe-hl-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/jack-sheepe-h-l-38.webp",
+     "caption": "Jack Sheepe H&L .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/jack-sheepe-hl-38/hero-efdf7064-jack-sheepe-hl-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "donnie-s-h-l-38",
+   "name": "Donnie's H&L .38",
+   "category": "Handguns",
+   "baseWeapon": "Hawk & Little .38",
+   "variantType": "Story mission",
+   "summary": "Story mission: Chapter 1 mission Don Gone.",
+   "location": "Chapter 1 mission Don Gone",
+   "how": [
+    "Loot the trunk of Donnie's red '85 Dinka Blista during Don Gone before the car is destroyed."
+   ],
+   "missable": true,
+   "details": "MISSABLE: if the car is destroyed first, the weapon is lost for good (per GTA Pilot).\n\nGTABoss: It is missable: pick it up on the way to Donnie's trailer, as it can't be collected afterward. Donnie's H&L .38 sits inside the trunk of Donnie's car in Key Lento.",
+   "tags": [
+    "Story mission"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Donnie's H&L .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/donnie-s-hl-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/donnie-s-h-l-38.webp",
+     "caption": "Donnie's H&L .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/donnie-s-hl-38/hero-2951da5e-donnie-s-hl-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "lyle-s-h-l-38",
+   "name": "Lyle's H&L .38",
+   "category": "Handguns",
+   "baseWeapon": "Hawk & Little .38",
+   "variantType": "World pickup",
+   "summary": "World pickup: Old barn at the end of a dead-end road in central Bonanza.",
+   "location": "Old barn at the end of a dead-end road in central Bonanza",
+   "how": [
+    "Enter the barn through the side door and loot the trunk of the abandoned car."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Lyle's H&L .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/lyle-s-hl-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Where a road runs out in Bonanza, a car is parked in a weathered barn, and Lyle's H&L .38 is in its trunk. Go in by the barn's side door.",
+   "images": [
+    {
+     "url": "assets/img/weapons/lyle-s-h-l-38.webp",
+     "caption": "Lyle's H&L .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/lyle-s-hl-38/hero-0d76f220-lyle-s-hl-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "ride-free-h-l-38",
+   "name": "Ride Free H&L .38",
+   "category": "Handguns",
+   "baseWeapon": "Hawk & Little .38",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Biker Hideout, south shore of Lake Leonida, west/east of Ambrosia.",
+   "location": "Biker Hideout, south shore of Lake Leonida, west/east of Ambrosia",
+   "how": [
+    "Loot the open case in the main office during the Biker Hideout Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Ride Free H&L .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/ride-free-hl-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It drops as loot from the Biker Hideout Illegal Operation. The Ride Free H&L .38 is in the Biker Hideout, a little building on Lake Leonida's south side in Leonard County, west of Ambrosia.",
+   "images": [
+    {
+     "url": "assets/img/weapons/ride-free-h-l-38.webp",
+     "caption": "Ride Free H&L .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/ride-free-hl-38/hero-d597bb37-ride-free-hl-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "cargo-h-l-38",
+   "name": "Cargo H&L .38",
+   "category": "Handguns",
+   "baseWeapon": "Hawk & Little .38",
+   "variantType": "World pickup",
+   "summary": "World pickup: Port Vice City cargo area (northern part).",
+   "location": "Port Vice City cargo area (northern part)",
+   "how": [
+    "Climb the container stacks to a yellow-orange 'Scoop' container and cut the lock; also contains cash."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Cargo H&L .38 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/cargo-hl-38",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: In Port Vice City's cargo yard, the Cargo H&L .38 is in a yellow container with Scoop branding. Three containers are piled behind it, one short, one rust-colored and one black: climb up that pile, then break into the yellow one.",
+   "images": [
+    {
+     "url": "assets/img/weapons/cargo-h-l-38.webp",
+     "caption": "Cargo H&L .38 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/cargo-hl-38/hero-74f44b72-cargo-hl-38.webp"
+    }
+   ]
+  },
+  {
+   "id": "iron-oak-wcr1",
+   "name": "Iron & Oak WCR1",
+   "category": "Handguns",
+   "baseWeapon": "Wortham WCR1",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Iron & Oak, Stockyard, north Vice City.",
+   "location": "Iron & Oak, Stockyard, north Vice City",
+   "how": [
+    "Buy it for $1,260."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Iron & Oak WCR1 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/iron-oak-wcr1",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/iron-oak-wcr1.webp",
+     "caption": "Iron & Oak WCR1 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/iron-oak-wcr1/hero-555b39d2-iron-oak-wcr1.webp"
+    }
+   ]
+  },
+  {
+   "id": "swamp-bait-akulus",
+   "name": "Swamp Bait Akulus",
+   "category": "Handguns",
+   "baseWeapon": "Scorpio Akulus",
+   "variantType": "World pickup",
+   "summary": "World pickup: Marsh south-west of Hamlet / Pelican Valley.",
+   "location": "Marsh south-west of Hamlet / Pelican Valley",
+   "how": [
+    "GTA Pilot: on the floor of a waterfront building in the marsh south-west of Hamlet. Screen Rant: in the middle of the Hunter's Cabin in Pelican Valley, a few feet from a body."
+   ],
+   "missable": false,
+   "details": "Sources disagree on this one - check both spots.\n\nGTABoss: Two waterfront buildings stand in marshland, and Hamlet lies northeast from them. Inside the larger structure, the Swamp Bait Akulus rests on its floor.",
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Swamp Bait Akulus in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/swamp-bait-akulus",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/swamp-bait-akulus.webp",
+     "caption": "Swamp Bait Akulus - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/swamp-bait-akulus/hero-764f1dc2-swamp-bait-akulus.webp"
+    }
+   ]
+  },
+  {
+   "id": "kingfishers-akulus",
+   "name": "Kingfishers Akulus",
+   "category": "Handguns",
+   "baseWeapon": "Scorpio Akulus",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Sunrise RV Park, near Cottonmouth Lake.",
+   "location": "Sunrise RV Park, near Cottonmouth Lake",
+   "how": [
+    "Loot it from an open case in a trailer in the centre of the park during the Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Kingfishers Akulus in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/kingfishers-akulus",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Sunrise RV Park Illegal Operation. Sunrise RV Park sits immediately north of Cottonmouth Lake. Gambit Bay and Key Lento both lie southeast from the park.",
+   "images": [
+    {
+     "url": "assets/img/weapons/kingfishers-akulus.webp",
+     "caption": "Kingfishers Akulus - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/kingfishers-akulus/hero-32b3b7dd-kingfishers-akulus.webp"
+    }
+   ]
+  },
+  {
+   "id": "honky-tonk-mustang-357",
+   "name": "Honky Tonk Mustang .357",
+   "category": "Handguns",
+   "baseWeapon": "Duke Mustang .357",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Phil's Ammu-Nation, Southside / South Vice-Dale County.",
+   "location": "Phil's Ammu-Nation, Southside / South Vice-Dale County",
+   "how": [
+    "Buy it from the showroom display for $3,780."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Honky Tonk Mustang .357 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/honky-tonk-mustang-357",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/honky-tonk-mustang-357.webp",
+     "caption": "Honky Tonk Mustang .357 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/honky-tonk-mustang-357/hero-3e83ae7b-honky-tonk-mustang-357.webp"
+    }
+   ]
+  },
+  {
+   "id": "couch-potato-mustang-357",
+   "name": "Couch Potato Mustang .357",
+   "category": "Handguns",
+   "baseWeapon": "Duke Mustang .357",
+   "variantType": "World pickup",
+   "summary": "World pickup: Off Tanglewood Ln, Port Gellhorn.",
+   "location": "Off Tanglewood Ln, Port Gellhorn",
+   "how": [
+    "Shoot down the couch hanging from a tree outside a mobile home, then sit on it."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Couch Potato Mustang .357 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/couch-potato-mustang-357",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: A couch hangs from a tree by ropes outside a Port Gellhorn mobile home along Tanglewood Ln. Shoot the ropes to drop it, then sit on the couch so the Couch Potato Mustang .357 appears.",
+   "images": [
+    {
+     "url": "assets/img/weapons/couch-potato-mustang-357.webp",
+     "caption": "Couch Potato Mustang .357 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/couch-potato-mustang-357/hero-d0d0d856-couch-potato-mustang-357.webp"
+    }
+   ]
+  },
+  {
+   "id": "dazzler-dw-9",
+   "name": "Dazzler DW-9",
+   "category": "SMGs",
+   "baseWeapon": "Schlamm DW-9",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Iron & Oak, Stockyard, north Vice City.",
+   "location": "Iron & Oak, Stockyard, north Vice City",
+   "how": [
+    "Buy it for $3,680. Unique camo finish."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Dazzler DW-9 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/dazzler-dw-9",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/dazzler-dw-9.webp",
+     "caption": "Dazzler DW-9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/dazzler-dw-9/hero-5d24a4ec-dazzler-dw-9.webp"
+    }
+   ]
+  },
+  {
+   "id": "furry-dw-9",
+   "name": "Furry DW-9",
+   "category": "SMGs",
+   "baseWeapon": "Schlamm DW-9",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/furry-dw-9.webp",
+     "caption": "Furry DW-9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/furry-dw-9/hero-07fadc18-furry-dw-9.webp"
+    }
+   ]
+  },
+  {
+   "id": "crabshack-vf5",
+   "name": "Crabshack VF5",
+   "category": "SMGs",
+   "baseWeapon": "Vom Feuer VF5",
+   "variantType": "World pickup",
+   "summary": "World pickup: Abandoned research outpost boat shack, Pelican Valley / Gullet Marsh.",
+   "location": "Abandoned research outpost boat shack, Pelican Valley / Gullet Marsh",
+   "how": [
+    "Solve the puzzle at the abandoned research facility (Screen Rant: safe code 0072, door code 0212) and take it from the locked room."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Crabshack VF5 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/crabshack-vf5",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Pelican Valley has a deserted research outpost with a boat shack you enter off the boardwalk. The Crabshack VF5 rests inside.",
+   "images": [
+    {
+     "url": "assets/img/weapons/crabshack-vf5.webp",
+     "caption": "Crabshack VF5 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/crabshack-vf5/hero-554adfc5-crabshack-vf5.webp"
+    }
+   ]
+  },
+  {
+   "id": "scrapper-vf5c",
+   "name": "Scrapper VF5C",
+   "category": "SMGs",
+   "baseWeapon": "VOM Feuer VF5C",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: La Cascara Motel, Draper Bay, Port Gellhorn.",
+   "location": "La Cascara Motel, Draper Bay, Port Gellhorn",
+   "how": [
+    "Top floor during the Kolt & Associates La Cascara Motel Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Scrapper VF5C in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/scrapper-vf5c",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the La Cascara Motel Illegal Operation. The Scrapper VF5C is at the La Cascara Motel on Draper Bay in Port Gellhorn, a waterside motel southwest of Gellhorn Outfitters.",
+   "images": [
+    {
+     "url": "assets/img/weapons/scrapper-vf5c.webp",
+     "caption": "Scrapper VF5C - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/scrapper-vf5c/hero-46d9f7b4-scrapper-vf5c.webp"
+    }
+   ]
+  },
+  {
+   "id": "guardia-brothers-vf5",
+   "name": "Guardia Brothers VF5",
+   "category": "SMGs",
+   "baseWeapon": "Vom Feuer VF5",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Saber Shipping Facility, east Balsero.",
+   "location": "Saber Shipping Facility, east Balsero",
+   "how": [
+    "Loot it during the Saber Shipping Facility Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Guardia Brothers VF5 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/guardia-brothers-vf5",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It is among the loot from the Saber Shipping Facility Illegal Operation. By the river on Balsero's east side, facing Rockridge, the Guardia Brothers VF5 waits at the Saber Shipping Facility.",
+   "images": [
+    {
+     "url": "assets/img/weapons/guardia-brothers-vf5.webp",
+     "caption": "Guardia Brothers VF5 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/guardia-brothers-vf5/hero-c4c8300e-guardia-brothers-vf5.webp"
+    }
+   ]
+  },
+  {
+   "id": "spangled-vatra",
+   "name": "Spangled Vatra",
+   "category": "SMGs",
+   "baseWeapon": "BZI Vatra",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Jackson Firearms, south-east Balsero.",
+   "location": "Jackson Firearms, south-east Balsero",
+   "how": [
+    "Buy it for $2,520. Stars-and-stripes design."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Spangled Vatra in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/spangled-vatra",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/spangled-vatra.webp",
+     "caption": "Spangled Vatra - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/spangled-vatra/hero-341a494a-spangled-vatra.webp"
+    }
+   ]
+  },
+  {
+   "id": "chronic-vatra",
+   "name": "Chronic Vatra",
+   "category": "SMGs",
+   "baseWeapon": "BZI Vatra",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Industrial Weed Grow, North Mariana County (north of Tola Bay and Big Pine).",
+   "location": "Industrial Weed Grow, North Mariana County (north of Tola Bay and Big Pine)",
+   "how": [
+    "Loot it during the Industrial Weed Grow Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Chronic Vatra in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/chronic-vatra",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Industrial Weed Grow Illegal Operation. In North Mariana County, the Chronic Vatra is at a large cannabis grow north of Big Pine and Tola Bay.",
+   "images": [
+    {
+     "url": "assets/img/weapons/chronic-vatra.webp",
+     "caption": "Chronic Vatra - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/chronic-vatra/hero-c2083538-chronic-vatra.webp"
+    }
+   ]
+  },
+  {
+   "id": "kolt-associates-vatra",
+   "name": "Kolt & Associates Vatra",
+   "category": "SMGs",
+   "baseWeapon": "BZI Vatra",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: June Warehouse, Port Gellhorn.",
+   "location": "June Warehouse, Port Gellhorn",
+   "how": [
+    "Loot it during the June Warehouse Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Kolt & Associates Vatra in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/kolt-associates-vatra",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the June Warehouse Illegal Operation. The Kolt & Associates Vatra is at June Warehouse in Port Gellhorn, facing Sarena's Bargain Store.",
+   "images": [
+    {
+     "url": "assets/img/weapons/kolt-associates-vatra.webp",
+     "caption": "Kolt & Associates Vatra - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/kolt-associates-vatra/hero-03fa1d6b-kolt-associates-vatra.webp"
+    }
+   ]
+  },
+  {
+   "id": "double-cross-vatra",
+   "name": "Double Cross Vatra",
+   "category": "SMGs",
+   "baseWeapon": "BZI Vatra",
+   "variantType": "World pickup",
+   "summary": "World pickup: Seabed of Gulf Leonida west of Bobcat Key.",
+   "location": "Seabed of Gulf Leonida west of Bobcat Key",
+   "how": [
+    "Dive where floating bodies mark the spot."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Double Cross Vatra in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/double-cross-vatra",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: A drifting yacht and three floating bodies mark the spot in Gulf Leonida, west of Bobcat Key. The Double Cross Vatra lies on the seabed below them.",
+   "images": [
+    {
+     "url": "assets/img/weapons/double-cross-vatra.webp",
+     "caption": "Double Cross Vatra - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/double-cross-vatra/hero-05201ae9-double-cross-vatra.webp"
+    }
+   ]
+  },
+  {
+   "id": "neon-sunset-type-9",
+   "name": "Neon Sunset Type 9",
+   "category": "SMGs",
+   "baseWeapon": "Zhang Wu Type 9",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Vice City Firearms, Salton.",
+   "location": "Vice City Firearms, Salton",
+   "how": [
+    "Buy it for $2,310."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Neon Sunset Type 9 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/neon-sunset-type-9",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/neon-sunset-type-9.webp",
+     "caption": "Neon Sunset Type 9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/neon-sunset-type-9/hero-5b0f475d-neon-sunset-type-9.webp"
+    }
+   ]
+  },
+  {
+   "id": "conspiracist-type-9",
+   "name": "Conspiracist Type 9",
+   "category": "SMGs",
+   "baseWeapon": "Zhang Wu Type 9",
+   "variantType": "World pickup",
+   "summary": "World pickup: Mobile home south-west of Griffin Shooting Range, Balsero.",
+   "location": "Mobile home south-west of Griffin Shooting Range, Balsero",
+   "how": [
+    "In an underground armory under a hatch in the mobile home."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Conspiracist Type 9 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/conspiracist-type-9",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: A hatch inside a Balsero mobile home leads down into an underground armory where the Conspiracist Type 9 lies on a table. The mobile home is southwest of the Griffin Shooting Range.",
+   "images": [
+    {
+     "url": "assets/img/weapons/conspiracist-type-9.webp",
+     "caption": "Conspiracist Type 9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/conspiracist-type-9/hero-98f115b4-conspiracist-type-9.webp"
+    }
+   ]
+  },
+  {
+   "id": "marabunta-grande-type-9",
+   "name": "Marabunta Grande Type 9",
+   "category": "SMGs",
+   "baseWeapon": "Zhang Wu Type 9",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Weed Grow, north-east shore of Lake Tallaloko, East Lummox County.",
+   "location": "Weed Grow, north-east shore of Lake Tallaloko, East Lummox County",
+   "how": [
+    "Loot it during the Weed Grow Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Marabunta Grande Type 9 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/marabunta-grande-type-9",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Get it as loot during the Weed Grow Illegal Operation. The Marabunta Grande Type 9 is on Lake Tallaloko's northeastern shore in East Lummox County.",
+   "images": [
+    {
+     "url": "assets/img/weapons/marabunta-grande-type-9.webp",
+     "caption": "Marabunta Grande Type 9 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/marabunta-grande-type-9/hero-006a1ca8-marabunta-grande-type-9.webp"
+    }
+   ]
+  },
+  {
+   "id": "moneymaker-w-10",
+   "name": "Moneymaker W-10",
+   "category": "SMGs",
+   "baseWeapon": "Wortham W-10",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Tequesta Guns & Ammo, south-west Tequesta.",
+   "location": "Tequesta Guns & Ammo, south-west Tequesta",
+   "how": [
+    "Buy it for $1,557. Pinstripe design with golden barrel."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Moneymaker W-10 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/moneymaker-w-10",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Buy it at Tequesta Guns & Ammo.",
+   "images": [
+    {
+     "url": "assets/img/weapons/moneymaker-w-10.webp",
+     "caption": "Moneymaker W-10 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/moneymaker-w-10/hero-4ea6cef1-moneymaker-w-10.webp"
+    }
+   ]
+  },
+  {
+   "id": "roxy-s-w-10",
+   "name": "Roxy's W-10",
+   "category": "SMGs",
+   "baseWeapon": "Wortham W-10",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/roxy-s-w-10.webp",
+     "caption": "Roxy's W-10 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/roxy-s-w-10/hero-3b85077c-roxy-s-w-10.webp"
+    }
+   ]
+  },
+  {
+   "id": "bae-luxe-s-w-10",
+   "name": "Bae-Luxe's W-10",
+   "category": "SMGs",
+   "baseWeapon": "Wortham W-10",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented (Screen Rant marks it as work in progress)."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/bae-luxe-s-w-10.webp",
+     "caption": "Bae-Luxe's W-10 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/bae-luxe-s-w-10/hero-1e06e201-bae-luxe-s-w-10.webp"
+    }
+   ]
+  },
+  {
+   "id": "tyrone-s-w-10",
+   "name": "Tyrone's W-10",
+   "category": "SMGs",
+   "baseWeapon": "Wortham W-10",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/tyrone-s-w-10.webp",
+     "caption": "Tyrone's W-10 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/tyrone-s-w-10/hero-c6a956b8-tyrone-s-w-10.webp"
+    }
+   ]
+  },
+  {
+   "id": "chromium-w-10",
+   "name": "Chromium W-10",
+   "category": "SMGs",
+   "baseWeapon": "Wortham W-10",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: La Perle Trap House, La Perle, north Vice City.",
+   "location": "La Perle Trap House, La Perle, north Vice City",
+   "how": [
+    "Loot it during the La Perle Trap House Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Chromium W-10 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/chromium-w-10",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It drops as loot from the La Perle Trap House Illegal Operation. The Chromium W-10 turns up at La Perle Trap House in northern Vice City's La Perle district.",
+   "images": [
+    {
+     "url": "assets/img/weapons/chromium-w-10.webp",
+     "caption": "Chromium W-10 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/chromium-w-10/hero-b200db70-chromium-w-10.webp"
+    }
+   ]
+  },
+  {
+   "id": "little-friend-w-10",
+   "name": "Little Friend W-10",
+   "category": "SMGs",
+   "baseWeapon": "Wortham W-10",
+   "variantType": "World pickup",
+   "summary": "World pickup: Sunlite Motel, Shore Drive, Ocean Beach.",
+   "location": "Sunlite Motel, Shore Drive, Ocean Beach",
+   "how": [
+    "On the floor of a second-floor crime-scene room."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Little Friend W-10 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/little-friend-w-10",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Climb the staircase below the red awning at Ocean Beach's Sunlite Motel, close to Shore Drive: the Little Friend W-10 is in a room on the upper floor.",
+   "images": [
+    {
+     "url": "assets/img/weapons/little-friend-w-10.webp",
+     "caption": "Little Friend W-10 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/little-friend-w-10/hero-0643f740-little-friend-w-10.webp"
+    }
+   ]
+  },
+  {
+   "id": "eris-fresh-dsg",
+   "name": "Eris Fresh DSG",
+   "category": "SMGs",
+   "baseWeapon": "Deever Tech DSG",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Illegal Goods Store, north end of Southside, Vice City.",
+   "location": "Illegal Goods Store, north end of Southside, Vice City",
+   "how": [
+    "Loot it during the Illegal Goods Store Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Eris Fresh DSG in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/eris-fresh-dsg",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Illegal Goods Store Illegal Operation. The Eris Fresh DSG is in the far north of Southside, Vice City.",
+   "images": [
+    {
+     "url": "assets/img/weapons/eris-fresh-dsg.webp",
+     "caption": "Eris Fresh DSG - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/eris-fresh-dsg/hero-dc2180d6-eris-fresh-dsg.webp"
+    }
+   ]
+  },
+  {
+   "id": "pocketblast-dsg",
+   "name": "Pocketblast DSG",
+   "category": "SMGs",
+   "baseWeapon": "Deever Tech DSG",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Griffin Shooting Range, Balsero.",
+   "location": "Griffin Shooting Range, Balsero",
+   "how": [
+    "Sold at the Griffin Shooting Range store (price not listed)."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "Pocketblast DSG in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/pocketblast-dsg",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/pocketblast-dsg.webp",
+     "caption": "Pocketblast DSG - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/pocketblast-dsg/hero-8b1ada5e-pocketblast-dsg.webp"
+    }
+   ]
+  },
+  {
+   "id": "final-chapter-kvga-12",
+   "name": "Final Chapter KVGA-12",
+   "category": "Shotguns",
+   "baseWeapon": "Kozlov KVGA-12",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Irons Building Supply, Ambrosia.",
+   "location": "Irons Building Supply, Ambrosia",
+   "how": [
+    "Loot it during the Irons Building Supply Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Final Chapter KVGA-12 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/final-chapter-kvga-12",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Irons Building Supply Illegal Operation. The Final Chapter KVGA-12 is at Irons Building Supply in Ambrosia, on Lake Leonida's southwest side.",
+   "images": [
+    {
+     "url": "assets/img/weapons/final-chapter-kvga-12.webp",
+     "caption": "Final Chapter KVGA-12 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/final-chapter-kvga-12/hero-6b4234d2-final-chapter-kvga-12.webp"
+    }
+   ]
+  },
+  {
+   "id": "unpacked-comshot-12",
+   "name": "Unpacked Comshot 12",
+   "category": "Shotguns",
+   "baseWeapon": "Goodwin Comshot 12",
+   "variantType": "World pickup",
+   "summary": "World pickup: House on the north-west coast of Key Lento.",
+   "location": "House on the north-west coast of Key Lento",
+   "how": [
+    "Behind the door of an upstairs en-suite bathroom."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Unpacked Comshot 12 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unpacked-comshot-12",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Climb an exterior staircase to the upper floor of a house along the northwest shore of Key Lento and break in. Check behind the door to the en-suite bathroom in the back bedroom, where the Unpacked Comshot 12 rests against the wall.",
+   "images": [
+    {
+     "url": "assets/img/weapons/unpacked-comshot-12.webp",
+     "caption": "Unpacked Comshot 12 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/unpacked-comshot-12/hero-499eb8df-unpacked-comshot-12.webp"
+    }
+   ]
+  },
+  {
+   "id": "hellspawn-comshot-12",
+   "name": "Hellspawn Comshot 12",
+   "category": "Shotguns",
+   "baseWeapon": "Goodwin Comshot 12",
+   "variantType": "Challenge reward",
+   "summary": "Challenge reward: Mountain campsite, west North Kelly County.",
+   "location": "Mountain campsite, west North Kelly County",
+   "how": [
+    "Survival challenge reward; it starts when you eat from the carved wooden throne."
+   ],
+   "missable": false,
+   "tags": [
+    "Challenge reward"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Hellspawn Comshot 12 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/hellspawn-comshot-12",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It is the reward for finishing the Circles of Hell questline. The Circles of Hell camp is at the west end of North Kelly County, north of Frogswater and near Manifest Canyon. At the camp, look for the carved stump throne with the Hellspawn Comshot 12 resting against it.",
+   "images": [
+    {
+     "url": "assets/img/weapons/hellspawn-comshot-12.webp",
+     "caption": "Hellspawn Comshot 12 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/hellspawn-comshot-12/hero-e12b4454-hellspawn-comshot-12.webp"
+    }
+   ]
+  },
+  {
+   "id": "woodhatch-longshot",
+   "name": "Woodhatch Longshot",
+   "category": "Shotguns",
+   "baseWeapon": "Mason & Keen Longshot",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Woodhatch Ammu-Nation, Capri.",
+   "location": "Woodhatch Ammu-Nation, Capri",
+   "how": [
+    "Buy it for $2,990."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Woodhatch Longshot in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/woodhatch-longshot",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/woodhatch-longshot.webp",
+     "caption": "Woodhatch Longshot - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/woodhatch-longshot/hero-cb5227f5-woodhatch-longshot.webp"
+    }
+   ]
+  },
+  {
+   "id": "final-chapter-shortstraw",
+   "name": "Final Chapter Shortstraw",
+   "category": "Shotguns",
+   "baseWeapon": "Mason & Keen Shortstraw",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Hog Stars Garage, Ambrosia (near the Pay 'n' Spray).",
+   "location": "Hog Stars Garage, Ambrosia (near the Pay 'n' Spray)",
+   "how": [
+    "Loot it during the Hog Stars Garage Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Final Chapter Shortstraw in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/final-chapter-shortstraw",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It is part of the loot from the Hog Stars Garage Illegal Operation. The Final Chapter Shortstraw is in Ambrosia at Hog Stars Garage, near a Pay 'N' Spray.",
+   "images": [
+    {
+     "url": "assets/img/weapons/final-chapter-shortstraw.webp",
+     "caption": "Final Chapter Shortstraw - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/final-chapter-shortstraw/hero-4c66c1b8-final-chapter-shortstraw.webp"
+    }
+   ]
+  },
+  {
+   "id": "watcher-pro-moreland-850",
+   "name": "Watcher Pro Moreland 850",
+   "category": "Shotguns",
+   "baseWeapon": "Fortune & Son Moreland 850",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Tactical Outlet Guns, far west Belville.",
+   "location": "Tactical Outlet Guns, far west Belville",
+   "how": [
+    "Buy it for $1,470."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Watcher Pro Moreland 850 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/watcher-pro-moreland-850",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/watcher-pro-moreland-850.webp",
+     "caption": "Watcher Pro Moreland 850 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/watcher-pro-moreland-850/hero-2f1fa020-watcher-pro-moreland-850.webp"
+    }
+   ]
+  },
+  {
+   "id": "gutterball-moreland-850",
+   "name": "Gutterball Moreland 850",
+   "category": "Shotguns",
+   "baseWeapon": "Fortune & Son Moreland 850",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Kingpin Bowling, Port Gellhorn.",
+   "location": "Kingpin Bowling, Port Gellhorn",
+   "how": [
+    "Loot the case on the table/pool table in the north-east corner during the Hit Kingpin Bowling Illegal Operation. One of the three valuables for the Let's Go Bowling trophy."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap (Let's Go Bowling / Fair Game)",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Gutterball Moreland 850 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/gutterball-moreland-850",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: The Kingpin Bowling Illegal Operation's loot includes it. Kingpin Bowling is a disused bowling alley out in southern Port Gellhorn, and the Gutterball Moreland 850 is stashed there.",
+   "images": [
+    {
+     "url": "assets/img/weapons/gutterball-moreland-850.webp",
+     "caption": "Gutterball Moreland 850 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/gutterball-moreland-850/hero-da88cabb-gutterball-moreland-850.webp"
+    }
+   ]
+  },
+  {
+   "id": "cpd-moreland-850",
+   "name": "CPD Moreland 850",
+   "category": "Shotguns",
+   "baseWeapon": "Fortune & Son Moreland 850",
+   "variantType": "Mission / questline",
+   "summary": "Mission / questline (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "CPD Moreland 850 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/cpd-moreland-850",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/cpd-moreland-850.webp",
+     "caption": "CPD Moreland 850 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/cpd-moreland-850/hero-36fcf3b5-cpd-moreland-850.webp"
+    }
+   ]
+  },
+  {
+   "id": "basher-gorse-425",
+   "name": "Basher Gorse 425",
+   "category": "Shotguns",
+   "baseWeapon": "Fortune & Son Gorse 425",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Pawn & Gun Ammu-Nation, south Port Gellhorn.",
+   "location": "Pawn & Gun Ammu-Nation, south Port Gellhorn",
+   "how": [
+    "Buy it for $1,790 (BuckMe $1,611)."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Basher Gorse 425 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/basher-gorse-425",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/basher-gorse-425.webp",
+     "caption": "Basher Gorse 425 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/basher-gorse-425/hero-1d107ed5-basher-gorse-425.webp"
+    }
+   ]
+  },
+  {
+   "id": "smuggler-gorse-425",
+   "name": "Smuggler Gorse 425",
+   "category": "Shotguns",
+   "baseWeapon": "Fortune & Son Gorse 425",
+   "variantType": "World pickup",
+   "summary": "World pickup: Small island east of Mile Zero Air Station, Permit Keys.",
+   "location": "Small island east of Mile Zero Air Station, Permit Keys",
+   "how": [
+    "On the abandoned smuggler's boat carrying illegal cigars."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Smuggler Gorse 425 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/smuggler-gorse-425",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Check inside a beached derelict boat on a small island in Permit Keys for the Smuggler Gorse 425. Mile Zero Air Station is to the west.",
+   "images": [
+    {
+     "url": "assets/img/weapons/smuggler-gorse-425.webp",
+     "caption": "Smuggler Gorse 425 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/smuggler-gorse-425/hero-325f4e6a-smuggler-gorse-425.webp"
+    }
+   ]
+  },
+  {
+   "id": "san4san-gorse-425",
+   "name": "San4San Gorse 425",
+   "category": "Shotguns",
+   "baseWeapon": "Fortune & Son Gorse 425",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Parlor Apartments, south-west Rockridge.",
+   "location": "Parlor Apartments, south-west Rockridge",
+   "how": [
+    "Loot it during the Parlor Apartments Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "San4San Gorse 425 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/san4san-gorse-425",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It comes out of the Parlor Apartments Illegal Operation as loot. Across from the Rockridge Blood Center in Rockridge, the San4San Gorse 425 is in Parlor Apartments.",
+   "images": [
+    {
+     "url": "assets/img/weapons/san4san-gorse-425.webp",
+     "caption": "San4San Gorse 425 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/san4san-gorse-425/hero-7995d9a9-san4san-gorse-425.webp"
+    }
+   ]
+  },
+  {
+   "id": "bruiser-super400",
+   "name": "Bruiser Super400",
+   "category": "Shotguns",
+   "baseWeapon": "Girardi Super400",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Vice City Gun & Pawn, south Rockridge.",
+   "location": "Vice City Gun & Pawn, south Rockridge",
+   "how": [
+    "Buy it for $5,930."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Bruiser Super400 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/bruiser-super400",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/bruiser-super400.webp",
+     "caption": "Bruiser Super400 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/bruiser-super400/hero-537a977b-bruiser-super400.webp"
+    }
+   ]
+  },
+  {
+   "id": "hostile-super400",
+   "name": "Hostile Super400",
+   "category": "Shotguns",
+   "baseWeapon": "Girardi Super400",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Mill Station Radar Base, Grassrivers (north of Watson Bay).",
+   "location": "Mill Station Radar Base, Grassrivers (north of Watson Bay)",
+   "how": [
+    "Loot it during the Mill Station Radar Base Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Hostile Super400 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/hostile-super400",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Mill Station Radar Base Illegal Operation. North of Watson Bay in Grassrivers, a drug lab runs out of an abandoned building at Mill Station Radar Base. The Hostile Super400 is in that lab.",
+   "images": [
+    {
+     "url": "assets/img/weapons/hostile-super400.webp",
+     "caption": "Hostile Super400 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/hostile-super400/hero-8be933a2-hostile-super400.webp"
+    }
+   ]
+  },
+  {
+   "id": "darknite-drifter",
+   "name": "Darknite Drifter",
+   "category": "Shotguns",
+   "baseWeapon": "Shrewsbury Drifter",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Gellhorn Outfitters, north-west Port Gellhorn.",
+   "location": "Gellhorn Outfitters, north-west Port Gellhorn",
+   "how": [
+    "Buy it for $2,420."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Darknite Drifter in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/darknite-drifter",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/darknite-drifter.webp",
+     "caption": "Darknite Drifter - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/darknite-drifter/hero-c35be976-darknite-drifter.webp"
+    }
+   ]
+  },
+  {
+   "id": "dirty-drifter",
+   "name": "Dirty Drifter",
+   "category": "Shotguns",
+   "baseWeapon": "Shrewsbury Drifter",
+   "variantType": "World pickup",
+   "summary": "World pickup: Coastal road, Bonanza.",
+   "location": "Coastal road, Bonanza",
+   "how": [
+    "In the trunk of a blue car stuck in a mudslide just off the coastal road."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Dirty Drifter in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/dirty-drifter",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Pop the trunk of the blue car buried under a mudslide beside Bonanza's coastal road, and the Dirty Drifter is inside.",
+   "images": [
+    {
+     "url": "assets/img/weapons/dirty-drifter.webp",
+     "caption": "Dirty Drifter - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/dirty-drifter/hero-25bd5215-dirty-drifter.webp"
+    }
+   ]
+  },
+  {
+   "id": "backdoor-hobo",
+   "name": "Backdoor Hobo",
+   "category": "Shotguns",
+   "baseWeapon": "Shrewsbury Hobo",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Zenon's Pawn Shop, La Perle.",
+   "location": "Zenon's Pawn Shop, La Perle",
+   "how": [
+    "Buy it for $2,502."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Backdoor Hobo in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/backdoor-hobo",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/backdoor-hobo.webp",
+     "caption": "Backdoor Hobo - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/backdoor-hobo/hero-3609d081-backdoor-hobo.webp"
+    }
+   ]
+  },
+  {
+   "id": "marabunta-grande-hobo",
+   "name": "Marabunta Grande Hobo",
+   "category": "Shotguns",
+   "baseWeapon": "Shrewsbury Hobo",
+   "variantType": "World pickup",
+   "summary": "World pickup: Storage facility behind the Pawn Shop, Hamlet.",
+   "location": "Storage facility behind the Pawn Shop, Hamlet",
+   "how": [
+    "In an open weapon crate in an unmarked building near the Pawn Shop - follow the screams."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Marabunta Grande Hobo in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/marabunta-grande-hobo",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Behind the pawn shop in Hamlet, the Marabunta Grande Hobo is inside a warehouse. Two M7 gang members are in the building.",
+   "images": [
+    {
+     "url": "assets/img/weapons/marabunta-grande-hobo.webp",
+     "caption": "Marabunta Grande Hobo - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/marabunta-grande-hobo/hero-f4ea6e5c-marabunta-grande-hobo.webp"
+    }
+   ]
+  },
+  {
+   "id": "nitepower-az1200",
+   "name": "Nitepower AZ1200",
+   "category": "Shotguns",
+   "baseWeapon": "Girardi AZ1200",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Black Eagle Ammu-Nation (by Griffin Shooting Range), north Balsero.",
+   "location": "Black Eagle Ammu-Nation (by Griffin Shooting Range), north Balsero",
+   "how": [
+    "Buy it for $4,830."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Nitepower AZ1200 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/nitepower-az1200",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/nitepower-az1200.webp",
+     "caption": "Nitepower AZ1200 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/nitepower-az1200/hero-59383887-nitepower-az1200.webp"
+    }
+   ]
+  },
+  {
+   "id": "throttler-verro",
+   "name": "Throttler Verro",
+   "category": "Shotguns",
+   "baseWeapon": "Girardi Verro",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Farm Fix Meth Lab, north Belville (south of Lake Leonida).",
+   "location": "Farm Fix Meth Lab, north Belville (south of Lake Leonida)",
+   "how": [
+    "Loot it during the Farm Fix Meth Lab Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Throttler Verro in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/throttler-verro",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: You can find the Throttler Verro at the Farm Fix Meth Lab compound, south of Lake Leonida. The shotgun is inside the compound's north building.",
+   "images": [
+    {
+     "url": "assets/img/weapons/throttler-verro.webp",
+     "caption": "Throttler Verro - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/throttler-verro/hero-0a275a6f-throttler-verro.webp"
+    }
+   ]
+  },
+  {
+   "id": "little-cuba-hind",
+   "name": "Little Cuba Hind",
+   "category": "Rifles",
+   "baseWeapon": "Kozlov Hind",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Martez Empeños, Little Cuba.",
+   "location": "Martez Empeños, Little Cuba",
+   "how": [
+    "Buy it for $3,570."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Little Cuba Hind in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/little-cuba-hind",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/little-cuba-hind.webp",
+     "caption": "Little Cuba Hind - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/little-cuba-hind/hero-9b2f854d-little-cuba-hind.webp"
+    }
+   ]
+  },
+  {
+   "id": "drug-mule-kz-59",
+   "name": "Drug Mule KZ-59",
+   "category": "Rifles",
+   "baseWeapon": "Kozlov KZ-59",
+   "variantType": "World pickup",
+   "summary": "World pickup: Off the north coast of Riquezas Keys (underwater).",
+   "location": "Off the north coast of Riquezas Keys (underwater)",
+   "how": [
+    "Beneath a sunken speedboat; floating drug packages mark the spot."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Drug Mule KZ-59 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/drug-mule-kz-59",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Floating packages at the surface mark the dive spot off Riquezas Keys' northern shoreline, and Mile Zero Air Station lies southeast from there. Down along the seabed beneath a smuggler's sunken speedboat hull sits the Drug Mule KZ-59.",
+   "images": [
+    {
+     "url": "assets/img/weapons/drug-mule-kz-59.webp",
+     "caption": "Drug Mule KZ-59 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/drug-mule-kz-59/hero-a9813d3e-drug-mule-kz-59.webp"
+    }
+   ]
+  },
+  {
+   "id": "marabunta-grande-kz-59",
+   "name": "Marabunta Grande KZ-59",
+   "category": "Rifles",
+   "baseWeapon": "Kozlov KZ-59",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Nova Auto Junkyard, central Hamlet.",
+   "location": "Nova Auto Junkyard, central Hamlet",
+   "how": [
+    "Loot it during the Nova Auto Junkyard Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Marabunta Grande KZ-59 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/marabunta-grande-kz-59",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Nova Auto Junkyard Illegal Operation. Sara's Unisex Salon and Maximo Grill border the back of a junkyard in central Hamlet, where the Marabunta Grande KZ-59 is found.",
+   "images": [
+    {
+     "url": "assets/img/weapons/marabunta-grande-kz-59.webp",
+     "caption": "Marabunta Grande KZ-59 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/marabunta-grande-kz-59/hero-58278109-marabunta-grande-kz-59.webp"
+    }
+   ]
+  },
+  {
+   "id": "san4san-kz-59",
+   "name": "San4San KZ-59",
+   "category": "Rifles",
+   "baseWeapon": "Kozlov KZ-59",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Janjak's Garage, south La Perle.",
+   "location": "Janjak's Garage, south La Perle",
+   "how": [
+    "Loot it during the Janjak's Garage Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "San4San KZ-59 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/san4san-kz-59",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It is part of the loot from the Janjak's Garage Illegal Operation. The San4San KZ-59 is at Janjak's Garage, a garage in southern La Perle, Vice City.",
+   "images": [
+    {
+     "url": "assets/img/weapons/san4san-kz-59.webp",
+     "caption": "San4San KZ-59 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/san4san-kz-59/hero-35c1ddcc-san4san-kz-59.webp"
+    }
+   ]
+  },
+  {
+   "id": "pete-s-kz-59",
+   "name": "Pete's KZ-59",
+   "category": "Rifles",
+   "baseWeapon": "Kozlov KZ-59",
+   "variantType": "Side mission",
+   "summary": "Side mission: Sundown Private Airfield.",
+   "location": "Sundown Private Airfield",
+   "how": [
+    "Jason only, from Chapter 4: on a table in the red-door room during a Pilot Pete mission."
+   ],
+   "missable": false,
+   "tags": [
+    "Side mission"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Pete's KZ-59 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/pete-s-kz-59",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Play the mission The Last Mile: Passing the Torch to get it. Pete's KZ-59 is on a table beside the safe. Both are in Pete's hangar at Sundown Private Airfield, Waning Sands.",
+   "images": [
+    {
+     "url": "assets/img/weapons/pete-s-kz-59.webp",
+     "caption": "Pete's KZ-59 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/pete-s-kz-59/hero-21e8a870-pete-s-kz-59.webp"
+    }
+   ]
+  },
+  {
+   "id": "la-polilla-negra-kz-59",
+   "name": "La Polilla Negra KZ-59",
+   "category": "Rifles",
+   "baseWeapon": "Kozlov KZ-59",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Palmer Fishing Warehouse, near Watson Bay.",
+   "location": "Palmer Fishing Warehouse, near Watson Bay",
+   "how": [
+    "Loot it during the Palmer Fishing Warehouse Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "La Polilla Negra KZ-59 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/la-polilla-negra-kz-59",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Palmer Fishing Warehouse Illegal Operation. Look for the La Polilla Negra KZ-59 at a fish warehouse where the Bobcat Keys sandbar ends toward the southeast, close to Watson Bay.",
+   "images": [
+    {
+     "url": "assets/img/weapons/la-polilla-negra-kz-59.webp",
+     "caption": "La Polilla Negra KZ-59 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/la-polilla-negra-kz-59/hero-a4df9ee5-la-polilla-negra-kz-59.webp"
+    }
+   ]
+  },
+  {
+   "id": "nightmare-kz-59",
+   "name": "Nightmare KZ-59",
+   "category": "Rifles",
+   "baseWeapon": "Kozlov KZ-59",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Rodgers Ranch (near Port Gellhorn).",
+   "location": "Rodgers Ranch (near Port Gellhorn)",
+   "how": [
+    "Unlocked for purchase ($2,630) by earning gold in all Rodgers Ranch shooting range challenges."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "Nightmare KZ-59 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/nightmare-kz-59",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/nightmare-kz-59.webp",
+     "caption": "Nightmare KZ-59 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/nightmare-kz-59/hero-324933f5-nightmare-kz-59.webp"
+    }
+   ]
+  },
+  {
+   "id": "guardia-brothers-fra",
+   "name": "Guardia Brothers FRA",
+   "category": "Rifles",
+   "baseWeapon": "ADB FRA",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Casa Guardia, north-east Little Cuba.",
+   "location": "Casa Guardia, north-east Little Cuba",
+   "how": [
+    "Loot it during the Casa Guardia Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Guardia Brothers FRA in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/guardia-brothers-fra",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It is part of the loot from the Casa Guardia Illegal Operation. Go to Casa Guardia, up in Little Cuba's northeast corner, for the Guardia Brothers FRA.",
+   "images": [
+    {
+     "url": "assets/img/weapons/guardia-brothers-fra.webp",
+     "caption": "Guardia Brothers FRA - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/guardia-brothers-fra/hero-620b8bbf-guardia-brothers-fra.webp"
+    }
+   ]
+  },
+  {
+   "id": "vice-city-heathen",
+   "name": "Vice City Heathen",
+   "category": "Rifles",
+   "baseWeapon": "Hillinger Heathen",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Prestige Firearms, north Ocean Beach.",
+   "location": "Prestige Firearms, north Ocean Beach",
+   "how": [
+    "Buy it for $5,150."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Vice City Heathen in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/vice-city-heathen",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/vice-city-heathen.webp",
+     "caption": "Vice City Heathen - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/vice-city-heathen/hero-2cc0298f-vice-city-heathen.webp"
+    }
+   ]
+  },
+  {
+   "id": "kingpin-heathen",
+   "name": "Kingpin Heathen",
+   "category": "Rifles",
+   "baseWeapon": "Hillinger Heathen",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Vespucci Mansion, Vespucci Island (Rialto Islands).",
+   "location": "Vespucci Mansion, Vespucci Island (Rialto Islands)",
+   "how": [
+    "Loot it during the Vespucci Mansion Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Kingpin Heathen in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/kingpin-heathen",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: It shows up in the loot at the Vespucci Mansion Illegal Operation. The Kingpin Heathen is stashed at Vespucci Mansion on Vespucci Island, in the middle of the Rialto chain.",
+   "images": [
+    {
+     "url": "assets/img/weapons/kingpin-heathen.webp",
+     "caption": "Kingpin Heathen - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/kingpin-heathen/hero-e97ea839-kingpin-heathen.webp"
+    }
+   ]
+  },
+  {
+   "id": "star-spangled-556",
+   "name": "Star Spangled 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Phil's Ammu-Nation, Southside.",
+   "location": "Phil's Ammu-Nation, Southside",
+   "how": [
+    "Buy it for $3,050."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Star Spangled 556 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/star-spangled-556",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/star-spangled-556.webp",
+     "caption": "Star Spangled 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/star-spangled-556/hero-679bc85b-star-spangled-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "raul-s-cqb-556",
+   "name": "Raul's CQB 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/raul-s-cqb-556.webp",
+     "caption": "Raul's CQB 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/raul-s-cqb-556/hero-25fcdf91-raul-s-cqb-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "raul-s-heist-556",
+   "name": "Raul's Heist 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/raul-s-heist-556.webp",
+     "caption": "Raul's Heist 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/raul-s-heist-556/hero-8939ae8b-raul-s-heist-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "cockroach-xtreme-556",
+   "name": "Cockroach Xtreme 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "World pickup",
+   "summary": "World pickup: Sunrise Motel courtyard, Tequesta.",
+   "location": "Sunrise Motel courtyard, Tequesta",
+   "how": [
+    "In the one-car garage, behind a stack of toilet paper."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Cockroach Xtreme 556 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/cockroach-xtreme-556",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: The Cockroach Xtreme 556 is in Tequesta, near the Sunrise Motel. Step into a stockroom behind a store there to find the rifle on an ammo-crate shelf.",
+   "images": [
+    {
+     "url": "assets/img/weapons/cockroach-xtreme-556.webp",
+     "caption": "Cockroach Xtreme 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/cockroach-xtreme-556/hero-b4a8292a-cockroach-xtreme-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "clunker-556",
+   "name": "Clunker 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Brooks Boatworks, north Port Gellhorn.",
+   "location": "Brooks Boatworks, north Port Gellhorn",
+   "how": [
+    "Case in the second-floor office during the Brooks Boatworks Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Clunker 556 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/clunker-556",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Near Brooks Boatworks in northern Port Gellhorn, a compact building with two floors houses the Clunker 556. Inside an office on the upper floor, the rifle rests in a gun case.",
+   "images": [
+    {
+     "url": "assets/img/weapons/clunker-556.webp",
+     "caption": "Clunker 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/clunker-556/hero-c3e9be84-clunker-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "kolt-associates-556",
+   "name": "Kolt & Associates 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Stash House, north Port Gellhorn.",
+   "location": "Stash House, north Port Gellhorn",
+   "how": [
+    "Loot it during the Stash House Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Kolt & Associates 556 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/kolt-associates-556",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Stash House Illegal Operation. Between blue barrels on the ground in northern Port Gellhorn, you'll find the Kolt & Associates 556. Brooks Boatworks lies to the west.",
+   "images": [
+    {
+     "url": "assets/img/weapons/kolt-associates-556.webp",
+     "caption": "Kolt & Associates 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/kolt-associates-556/hero-5606a5e1-kolt-associates-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "grx-556",
+   "name": "GRX 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Leonida Carrier Warehouse, Balsero.",
+   "location": "Leonida Carrier Warehouse, Balsero",
+   "how": [
+    "Loot it during the Leonida Carrier Warehouse Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GRX 556 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/grx-556",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it from the Leonida Carrier Warehouse Illegal Operation. The GRX 556 is at the Leonida Carrier Warehouse, a warehouse right in the heart of Balsero.",
+   "images": [
+    {
+     "url": "assets/img/weapons/grx-556.webp",
+     "caption": "GRX 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/grx-556/hero-f2d8685d-grx-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "cold-war-556",
+   "name": "Cold War 556",
+   "category": "Rifles",
+   "baseWeapon": "Duke 556",
+   "variantType": "World pickup",
+   "summary": "World pickup: Bunker in Big Pine, North Mariana County.",
+   "location": "Bunker in Big Pine, North Mariana County",
+   "how": [
+    "Just inside the bunker, leaning on a crate."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Cold War 556 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/cold-war-556",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: North Mariana County's IAA black site bunker, northwest of Big Pine between the highway and Tola Bay, holds the Cold War 556. Entry is through a ground hatch among the pine woods. Inside the vehicle bay, look for a wood crate with the rifle propped against its side.",
+   "images": [
+    {
+     "url": "assets/img/weapons/cold-war-556.webp",
+     "caption": "Cold War 556 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/cold-war-556/hero-5f8e48c2-cold-war-556.webp"
+    }
+   ]
+  },
+  {
+   "id": "la-polilla-negra-vf-g1",
+   "name": "La Polilla Negra VF-G1",
+   "category": "Rifles",
+   "baseWeapon": "VOM Feuer VF-G1",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Watson Bay Safehouse, just east of Watson Bay.",
+   "location": "Watson Bay Safehouse, just east of Watson Bay",
+   "how": [
+    "Loot it during the Watson Bay Safehouse Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "La Polilla Negra VF-G1 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/la-polilla-negra-vf-g1",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Watson Bay Safehouse Illegal Operation. Beyond Watson Bay's eastern edge, the La Polilla Negra VF-G1 is stored in a lone house called the Watson Bay Safehouse.",
+   "images": [
+    {
+     "url": "assets/img/weapons/la-polilla-negra-vf-g1.webp",
+     "caption": "La Polilla Negra VF-G1 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/la-polilla-negra-vf-g1/hero-ed7cb6ea-la-polilla-negra-vf-g1.webp"
+    }
+   ]
+  },
+  {
+   "id": "black-eagle-import-m306-tmr",
+   "name": "Black Eagle Import M306 TMR",
+   "category": "Rifles",
+   "baseWeapon": "Hillinger M306 TMR",
+   "variantType": "World pickup",
+   "summary": "World pickup: Black Eagle warehouse beside the Black Eagle store, Balsero.",
+   "location": "Black Eagle warehouse beside the Black Eagle store, Balsero",
+   "how": [
+    "Lucia only - the gap is too narrow for Jason."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Black Eagle Import M306 TMR in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/black-eagle-import-m306-tmr",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Lucia is the only character who can take it. Inside Balsero's Black Eagle warehouse, by the neighboring Ammu-Nation, the Black Eagle Import M306 TMR is wedged between piled crates and the chain-link fence. Use the garage opening to get in, then bear left.",
+   "images": [
+    {
+     "url": "assets/img/weapons/black-eagle-import-m306-tmr.webp",
+     "caption": "Black Eagle Import M306 TMR - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/black-eagle-import-m306-tmr/hero-24079545-black-eagle-import-m306-tmr.webp"
+    }
+   ]
+  },
+  {
+   "id": "kingfishers-w-22",
+   "name": "Kingfishers W-22",
+   "category": "Rifles",
+   "baseWeapon": "Wortham W-22",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Fishing Shacks, Wetman Bay, Pelican Valley (swamp south-west of Hamlet).",
+   "location": "Fishing Shacks, Wetman Bay, Pelican Valley (swamp south-west of Hamlet)",
+   "how": [
+    "Enter the main shack during the Fishing Shacks Illegal Operation and take it from a case."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Kingfishers W-22 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/kingfishers-w-22",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Fishing Shacks Illegal Operation. An isolated island sits in Wetman Bay with shacks on it; the town of Hamlet lies northeast from there. Inside one shack, the Kingfishers W-22 rests within an open case.",
+   "images": [
+    {
+     "url": "assets/img/weapons/kingfishers-w-22.webp",
+     "caption": "Kingfishers W-22 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/kingfishers-w-22/hero-3660743e-kingfishers-w-22.webp"
+    }
+   ]
+  },
+  {
+   "id": "redneck-w-22",
+   "name": "Redneck W-22",
+   "category": "Rifles",
+   "baseWeapon": "Wortham W-22",
+   "variantType": "World pickup",
+   "summary": "World pickup: North bank of a river in Moreau.",
+   "location": "North bank of a river in Moreau",
+   "how": [
+    "In the back of an abandoned yellow train car."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Redneck W-22 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/redneck-w-22",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Out in Moreau, a disused yellow railcar was left on the north side of a river. Climb aboard from the south side and walk to the far end for the Redneck W-22.",
+   "images": [
+    {
+     "url": "assets/img/weapons/redneck-w-22.webp",
+     "caption": "Redneck W-22 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/redneck-w-22/hero-bfea3012-redneck-w-22.webp"
+    }
+   ]
+  },
+  {
+   "id": "shack-attack-w-14",
+   "name": "Shack Attack W-14",
+   "category": "Rifles",
+   "baseWeapon": "Wortham W-14",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Richardson Hunting Supplies, Big Pine.",
+   "location": "Richardson Hunting Supplies, Big Pine",
+   "how": [
+    "Sold here (price not listed). Tropical colour scheme."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Shack Attack W-14 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/shack-attack-w-14",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/shack-attack-w-14.webp",
+     "caption": "Shack Attack W-14 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/shack-attack-w-14/hero-4faf627d-shack-attack-w-14.webp"
+    }
+   ]
+  },
+  {
+   "id": "mossy-mediator",
+   "name": "Mossy Mediator",
+   "category": "Rifles",
+   "baseWeapon": "Hawk & Little Mediator",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Barrage Gun Supply, Southwind (by Mile Zero Air Station).",
+   "location": "Barrage Gun Supply, Southwind (by Mile Zero Air Station)",
+   "how": [
+    "Buy it for $1,890."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Mossy Mediator in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/mossy-mediator",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/mossy-mediator.webp",
+     "caption": "Mossy Mediator - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/mossy-mediator/hero-15aaca38-mossy-mediator.webp"
+    }
+   ]
+  },
+  {
+   "id": "fincredible-laird-350",
+   "name": "Fincredible Laird 350",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Fortune & Son Laird 350",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Guns Aplenty!, Watson Bay.",
+   "location": "Guns Aplenty!, Watson Bay",
+   "how": [
+    "Buy it for $2,000. Fish-scale wrap."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Fincredible Laird 350 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/fincredible-laird-350",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/fincredible-laird-350.webp",
+     "caption": "Fincredible Laird 350 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/fincredible-laird-350/hero-891df6cb-fincredible-laird-350.webp"
+    }
+   ]
+  },
+  {
+   "id": "mister-mangrove-laird-350",
+   "name": "Mister Mangrove Laird 350",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Fortune & Son Laird 350",
+   "variantType": "Mission / questline",
+   "summary": "Mission / questline (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Mister Mangrove Laird 350 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/mister-mangrove-laird-350",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/mister-mangrove-laird-350.webp",
+     "caption": "Mister Mangrove Laird 350 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/mister-mangrove-laird-350/hero-2cc120a6-mister-mangrove-laird-350.webp"
+    }
+   ]
+  },
+  {
+   "id": "twin-s-laird-350",
+   "name": "Twin's Laird 350",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Fortune & Son Laird 350",
+   "variantType": "World pickup",
+   "summary": "World pickup: Woods just east of Kalaga Reservoir, Lummox County.",
+   "location": "Woods just east of Kalaga Reservoir, Lummox County",
+   "how": [
+    "On the ground under a small hunting platform."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Twin's Laird 350 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/twin-s-laird-350",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: In Lummox County, Twin's Laird 350 lies on the ground next to a small hunting stand among the trees east of Kalaga Reservoir.",
+   "images": [
+    {
+     "url": "assets/img/weapons/twin-s-laird-350.webp",
+     "caption": "Twin's Laird 350 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/twin-s-laird-350/hero-2db55d7a-twin-s-laird-350.webp"
+    }
+   ]
+  },
+  {
+   "id": "hunter-s-laird-350",
+   "name": "Hunter's Laird 350",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Fortune & Son Laird 350",
+   "variantType": "Mission / questline",
+   "summary": "Mission / questline (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Hunter's Laird 350 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/hunter-s-laird-350",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/hunter-s-laird-350.webp",
+     "caption": "Hunter's Laird 350 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/hunter-s-laird-350/hero-654194db-hunter-s-laird-350.webp"
+    }
+   ]
+  },
+  {
+   "id": "kingfishers-laird-350",
+   "name": "Kingfishers Laird 350",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Fortune & Son Laird 350",
+   "variantType": "Illegal Operation loot",
+   "summary": "Illegal Operation loot: Manatee Motel, Gullet Marsh (south-west of Hamlet).",
+   "location": "Manatee Motel, Gullet Marsh (south-west of Hamlet)",
+   "how": [
+    "Loot it during the Manatee Motel Illegal Operation."
+   ],
+   "missable": false,
+   "tags": [
+    "Illegal Operation loot"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Kingfishers Laird 350 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/kingfishers-laird-350",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Loot it during the Manatee Motel Illegal Operation. Gullet Marsh holds the Kingfishers Laird 350, and Hamlet lies northeast of the marsh.",
+   "images": [
+    {
+     "url": "assets/img/weapons/kingfishers-laird-350.webp",
+     "caption": "Kingfishers Laird 350 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/kingfishers-laird-350/hero-88523e0c-kingfishers-laird-350.webp"
+    }
+   ]
+  },
+  {
+   "id": "gun-nut-sms-01",
+   "name": "Gun Nut SMS-01",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Shrewsbury SMS-01",
+   "variantType": "World pickup",
+   "summary": "World pickup (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Gun Nut SMS-01 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/gun-nut-sms-01",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/gun-nut-sms-01.webp",
+     "caption": "Gun Nut SMS-01 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/gun-nut-sms-01/hero-8918bdb8-gun-nut-sms-01.webp"
+    }
+   ]
+  },
+  {
+   "id": "iaa-sms-01",
+   "name": "IAA SMS-01",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Shrewsbury SMS-01",
+   "variantType": "World pickup",
+   "summary": "World pickup: Roof of Aichi Condominiums, Northside Ave, Washington Beach.",
+   "location": "Roof of Aichi Condominiums, Northside Ave, Washington Beach",
+   "how": [
+    "Appears only after a related mission."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "IAA SMS-01 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/iaa-sms-01",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: The IAA SMS-01 is on the peak of the Aichi Condominiums roof in Washington Beach, on Northside Ave.",
+   "images": [
+    {
+     "url": "assets/img/weapons/iaa-sms-01.webp",
+     "caption": "IAA SMS-01 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/iaa-sms-01/hero-878a3f49-iaa-sms-01.webp"
+    }
+   ]
+  },
+  {
+   "id": "cruel-huntsman-s-sm-69",
+   "name": "Cruel Huntsman's SM-69",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Shrewsbury SM-69",
+   "variantType": "World pickup",
+   "summary": "World pickup: Hunter's cabin, Pelican Valley marsh, Mariana County.",
+   "location": "Hunter's cabin, Pelican Valley marsh, Mariana County",
+   "how": [
+    "On the cabin's boardwalk."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Cruel Huntsman's SM-69 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/cruel-huntsman-s-sm-69",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: A two-building hunter's cabin stands in the Pelican Valley marsh. Look along the boardwalk connecting the two structures, where Cruel Huntsman's SM-69 rests beside alligator carcasses.",
+   "images": [
+    {
+     "url": "assets/img/weapons/cruel-huntsman-s-sm-69.webp",
+     "caption": "Cruel Huntsman's SM-69 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/cruel-huntsman-s-sm-69/hero-85b587e7-cruel-huntsman-s-sm-69.webp"
+    }
+   ]
+  },
+  {
+   "id": "killtelligence-sm-69",
+   "name": "Killtelligence SM-69",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Shrewsbury SM-69",
+   "variantType": "Side mission",
+   "summary": "Side mission: Bret Vogel (Veteran Hunted, Lummox County).",
+   "location": "Bret Vogel (Veteran Hunted, Lummox County)",
+   "how": [
+    "Given by Bret Vogel when you start his hunting jobs (Jason only); retrievable from any Ammu-Nation weapon locker."
+   ],
+   "missable": false,
+   "tags": [
+    "Side mission"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 Trophy Guide & Roadmap (Let's Go Bowling / Fair Game)",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/killtelligence-sm-69.webp",
+     "caption": "Killtelligence SM-69 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/killtelligence-sm-69/hero-cc33cc14-killtelligence-sm-69.webp"
+    }
+   ]
+  },
+  {
+   "id": "firebreak-sm-69",
+   "name": "Firebreak SM-69",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Shrewsbury SM-69",
+   "variantType": "Store purchase",
+   "summary": "Store purchase: Rusty Willis Jr. Hunting Supplies, north-west of Kalaga Reservoir, Lummox County.",
+   "location": "Rusty Willis Jr. Hunting Supplies, north-west of Kalaga Reservoir, Lummox County",
+   "how": [
+    "Buy it for $3,890. Burnt orange camo."
+   ],
+   "missable": false,
+   "tags": [
+    "Store purchase"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons: Where to Buy All 28 Store Variants (With Prices)",
+     "url": "https://allthings.how/gta-6-unique-weapons/",
+     "site": "All Things How"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Firebreak SM-69 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/firebreak-sm-69",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/firebreak-sm-69.webp",
+     "caption": "Firebreak SM-69 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/firebreak-sm-69/hero-b4131450-firebreak-sm-69.webp"
+    }
+   ]
+  },
+  {
+   "id": "fib-sm-69",
+   "name": "FIB SM-69",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Shrewsbury SM-69",
+   "variantType": "World pickup",
+   "summary": "World pickup: Top of a skyscraper in Vice Beach between two hospitals.",
+   "location": "Top of a skyscraper in Vice Beach between two hospitals",
+   "how": [
+    "Appears only after a related mission."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "FIB SM-69 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/fib-sm-69",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: A related mission has to be completed before it appears. Between two hospitals in Vice Beach stands a high-rise with the FIB SM-69 waiting on its roof.",
+   "images": [
+    {
+     "url": "assets/img/weapons/fib-sm-69.webp",
+     "caption": "FIB SM-69 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/fib-sm-69/hero-a67de3d8-fib-sm-69.webp"
+    }
+   ]
+  },
+  {
+   "id": "island-poacher-ff-50",
+   "name": "Island Poacher FF-50",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Fairview FF-50",
+   "variantType": "Mission / questline",
+   "summary": "Mission / questline (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [
+    "Unknown"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Island Poacher FF-50 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/island-poacher-ff-50",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/island-poacher-ff-50.webp",
+     "caption": "Island Poacher FF-50 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/island-poacher-ff-50/hero-77a60955-island-poacher-ff-50.webp"
+    }
+   ]
+  },
+  {
+   "id": "internal-affairs-ff-sr",
+   "name": "Internal Affairs FF-SR",
+   "category": "Sniper Rifles",
+   "baseWeapon": "Fairview FF-SR",
+   "variantType": "World pickup",
+   "summary": "World pickup: Tallest building on Northside Ave, Washington Beach.",
+   "location": "Tallest building on Northside Ave, Washington Beach",
+   "how": [
+    "North-west edge of the helipad roof."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Internal Affairs FF-SR in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/internal-affairs-ff-sr",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: The Internal Affairs FF-SR is along the northwest roof edge of the helipad building, the tallest on Northside Ave, in Washington Beach.",
+   "images": [
+    {
+     "url": "assets/img/weapons/internal-affairs-ff-sr.webp",
+     "caption": "Internal Affairs FF-SR - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/internal-affairs-ff-sr/hero-fe178ca4-internal-affairs-ff-sr.webp"
+    }
+   ]
+  },
+  {
+   "id": "francisco-s-lmg-6",
+   "name": "Francisco's LMG 6",
+   "category": "Heavy",
+   "baseWeapon": "Goodwin LMG 6",
+   "variantType": "Story mission",
+   "summary": "Story mission: Vice City International Airport (VCIA Takedown).",
+   "location": "Vice City International Airport (VCIA Takedown)",
+   "how": [
+    "Pick it up from the ground during the VCIA Takedown heist mission."
+   ],
+   "missable": false,
+   "tags": [
+    "Story mission"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/francisco-s-lmg-6.webp",
+     "caption": "Francisco's LMG 6 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/francisco-s-lmg-6/hero-4768ab27-francisco-s-lmg-6.webp"
+    }
+   ]
+  },
+  {
+   "id": "mercenary-lmg-6",
+   "name": "Mercenary LMG 6",
+   "category": "Heavy",
+   "baseWeapon": "Goodwin LMG 6",
+   "variantType": "World pickup",
+   "summary": "World pickup: North part of the Port Vice City cargo area.",
+   "location": "North part of the Port Vice City cargo area",
+   "how": [
+    "Inside a yellow 'Scoop' container; easiest approached from the water."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Mercenary LMG 6 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/mercenary-lmg-6",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "details": "GTABoss: Because the Port Vice City cargo yard is guarded, approach its north end from the water for the Mercenary LMG 6. Climb up a ladder, go from the blue container onto the beige container, and force open the yellow Scoop container.",
+   "images": [
+    {
+     "url": "assets/img/weapons/mercenary-lmg-6.webp",
+     "caption": "Mercenary LMG 6 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/mercenary-lmg-6/hero-1c599634-mercenary-lmg-6.webp"
+    }
+   ]
+  },
+  {
+   "id": "buntosaurus-bat",
+   "name": "Buntosaurus Bat",
+   "category": "Melee",
+   "baseWeapon": "Baseball Bat",
+   "variantType": "World pickup",
+   "summary": "World pickup: Dino Golf, Frogswater (off SR-32).",
+   "location": "Dino Golf, Frogswater (off SR-32)",
+   "how": [
+    "Inside a batting cage."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "Buntosaurus Bat in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/buntosaurus-bat",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/weapons/buntosaurus-bat.webp",
+     "caption": "Buntosaurus Bat - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/buntosaurus-bat/hero-8a05a19b-buntosaurus-bat.webp"
+    }
+   ]
+  },
+  {
+   "id": "bae-luxe-s-bat",
+   "name": "Bae-Luxe's Bat",
+   "category": "Melee",
+   "baseWeapon": "Baseball Bat",
+   "variantType": "Story mission",
+   "summary": "Story mission: Crosstown, Vice City (Chapter 3 mission Cooties).",
+   "location": "Crosstown, Vice City (Chapter 3 mission Cooties)",
+   "how": [
+    "Reward for completing the Chapter 3 mission Cooties."
+   ],
+   "missable": false,
+   "tags": [
+    "Story mission"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6: All Unique Weapons & Where To Find Them",
+     "url": "https://screenrant.com/gta-6-unique-weapons-locations/",
+     "site": "Screen Rant"
+    },
+    {
+     "title": "GTA 6 All Weapons (Variants list)",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/#variants",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/bae-luxe-s-bat.webp",
+     "caption": "Bae-Luxe's Bat - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/bae-luxe-s-bat/hero-7b081bc8-bae-luxe-s-bat.webp"
+    }
+   ]
+  },
+  {
+   "id": "explorer-s-knife",
+   "name": "Explorer's Knife",
+   "category": "Melee",
+   "baseWeapon": "Combat Knife",
+   "variantType": "World pickup",
+   "summary": "World pickup: Underwater cave in Emerald River, via Selkie Hole.",
+   "location": "Underwater cave in Emerald River, via Selkie Hole",
+   "how": [
+    "Follow the yellow guide rope through the cave."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Explorer's Knife in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/explorer-s-knife",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/explorer-s-knife.webp",
+     "caption": "Explorer's Knife - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/explorer-s-knife/hero-c63085e1-explorer-s-knife.webp"
+    }
+   ]
+  },
+  {
+   "id": "shark-knife",
+   "name": "Shark Knife",
+   "category": "Melee",
+   "baseWeapon": "Combat Knife",
+   "variantType": "World pickup",
+   "summary": "World pickup: Seabed north of the Saint Attaway Islands.",
+   "location": "Seabed north of the Saint Attaway Islands",
+   "how": [
+    "Stuck in the ground beside a shark cage."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Shark Knife in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/shark-knife",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/shark-knife.webp",
+     "caption": "Shark Knife - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/shark-knife/hero-6c49bd57-shark-knife.webp"
+    }
+   ]
+  },
+  {
+   "id": "soldier-s-combat-knife",
+   "name": "Soldier's Combat Knife",
+   "category": "Melee",
+   "baseWeapon": "Combat Knife",
+   "variantType": "World pickup",
+   "summary": "World pickup: West shore between Bobcat Bight and Bobcat Key.",
+   "location": "West shore between Bobcat Bight and Bobcat Key",
+   "how": [
+    "Open the hatch of a half-sunken tank."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Soldier's Combat Knife in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/soldier-s-combat-knife",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/soldier-s-combat-knife.webp",
+     "caption": "Soldier's Combat Knife - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/soldier-s-combat-knife/hero-84af45b7-soldier-s-combat-knife.webp"
+    }
+   ]
+  },
+  {
+   "id": "tallaloko-knife",
+   "name": "Tallaloko Knife",
+   "category": "Melee",
+   "baseWeapon": "Combat Knife",
+   "variantType": "World pickup",
+   "summary": "World pickup: 'Evergreen' cabin, west side of Lake Tallaloko, East Lummox County.",
+   "location": "'Evergreen' cabin, west side of Lake Tallaloko, East Lummox County",
+   "how": [
+    "Second floor, behind a locked door."
+   ],
+   "missable": false,
+   "tags": [
+    "World pickup"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 Weapons List: Every Gun and Unique Weapon Location",
+     "url": "https://gtapilot.com/gta-6/weapons",
+     "site": "GTA Pilot"
+    },
+    {
+     "title": "Tallaloko Knife in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/tallaloko-knife",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/weapons/tallaloko-knife.webp",
+     "caption": "Tallaloko Knife - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/tallaloko-knife/hero-191703a0-tallaloko-knife.webp"
+    }
+   ]
+  },
+  {
+   "id": "russo-s-1922",
+   "name": "Russo's 1922",
+   "category": "Handguns",
+   "baseWeapon": "Duke 1922",
+   "variantType": "Mission / questline",
+   "summary": "Mission / questline: Follow the secret President Russo's Bunkers questline to reach it. Russo's 1922 is in a bunker's safe out on Sharktooth Island.",
+   "how": [
+    "Follow the secret President Russo's Bunkers questline to reach it. Russo's 1922 is in a bunker's safe out on Sharktooth Island."
+   ],
+   "missable": false,
+   "tags": [],
+   "sources": [
+    {
+     "title": "Russo's 1922 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/russo-s-1922",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "location": "Follow the secret President Russo's Bunkers questline to reach it",
+   "images": [
+    {
+     "url": "assets/img/weapons/russo-s-1922.webp",
+     "caption": "Russo's 1922 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/russo-s-1922/hero-eb1b4ce9-russo-s-1922.webp"
+    }
+   ]
+  },
+  {
+   "id": "midlife-crisis-vf5",
+   "name": "Midlife Crisis VF5",
+   "category": "SMGs",
+   "baseWeapon": "Vom Feuer VF5",
+   "variantType": "Unknown",
+   "summary": "Variant confirmed by name; location not yet documented.",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [],
+   "sources": [
+    {
+     "title": "GTA 6 Unique Weapons",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/midlife-crisis-vf5.webp",
+     "caption": "Midlife Crisis VF5 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/midlife-crisis-vf5/hero-110c70c1-midlife-crisis-vf5.webp"
+    }
+   ]
+  },
+  {
+   "id": "copperheads-w-14",
+   "name": "Copperheads W-14",
+   "category": "Rifles",
+   "baseWeapon": "Wortham W-14",
+   "variantType": "World pickup",
+   "summary": "World pickup: At Millport's harbor, northeast of town, the Copperheads W-14 is in a yellow container packed with sports equipment.",
+   "how": [
+    "At Millport's harbor, northeast of town, the Copperheads W-14 is in a yellow container packed with sports equipment."
+   ],
+   "missable": false,
+   "tags": [],
+   "sources": [
+    {
+     "title": "Copperheads W-14 in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/copperheads-w-14",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "likely",
+   "location": "At Millport's harbor, northeast of town, the Copperheads W-14 is in a yellow container packed with sports equipment.",
+   "images": [
+    {
+     "url": "assets/img/weapons/copperheads-w-14.webp",
+     "caption": "Copperheads W-14 - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/copperheads-w-14/hero-1f97371f-copperheads-w-14.webp"
+    }
+   ]
+  },
+  {
+   "id": "candy-suxxx-bat",
+   "name": "Candy Suxxx Bat",
+   "category": "Melee",
+   "baseWeapon": "Baseball Bat",
+   "variantType": "World pickup",
+   "summary": "World pickup (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [],
+   "sources": [
+    {
+     "title": "Candy Suxxx Bat in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/candy-suxxx-bat",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/candy-suxxx-bat.webp",
+     "caption": "Candy Suxxx Bat - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/candy-suxxx-bat/hero-8bae4364-candy-suxxx-bat.webp"
+    }
+   ]
+  },
+  {
+   "id": "cursed-knife",
+   "name": "Cursed Knife",
+   "category": "Melee",
+   "baseWeapon": "Combat Knife",
+   "variantType": "World pickup",
+   "summary": "World pickup (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [],
+   "sources": [
+    {
+     "title": "Cursed Knife in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/cursed-knife",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/cursed-knife.webp",
+     "caption": "Cursed Knife - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/cursed-knife/hero-b0da8bab-cursed-knife.webp"
+    }
+   ]
+  },
+  {
+   "id": "donnie-s-knife",
+   "name": "Donnie's Knife",
+   "category": "Melee",
+   "baseWeapon": "Knife",
+   "variantType": "World pickup",
+   "summary": "World pickup (exact location not yet documented).",
+   "how": [
+    "Location not yet documented by our sources."
+   ],
+   "missable": false,
+   "tags": [],
+   "sources": [
+    {
+     "title": "Donnie's Knife in GTA 6",
+     "url": "https://www.gtaboss.gg/gta-6/weapons/donnie-s-knife",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "unverified",
+   "images": [
+    {
+     "url": "assets/img/weapons/donnie-s-knife.webp",
+     "caption": "Donnie's Knife - in-game weapon render",
+     "credit": "GTABoss",
+     "sourceUrl": "https://img.gtaboss.gg/weapons/gta-6/donnie-s-knife/hero-4b49fa56-donnie-s-knife.webp"
+    }
+   ]
+  }
+ ]
+}

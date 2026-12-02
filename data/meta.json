@@ -1,0 +1,48 @@
+{
+  "game": "Grand Theft Auto VI",
+  "platform": "PS5",
+  "lastUpdated": "2026-12-02",
+  "notes": "Game: Grand Theft Auto VI (PS5, released 19 Nov 2026). Data researched 2 Dec 2026, two weeks after launch, so community guides are still filling in.\n\nTROPHIES: all 55 (1 Platinum, 2 Gold, 6 Silver, 46 Bronze; 28 hidden), names/descriptions cross-checked between GTABase and Insider Gaming, grade counts match PowerPyx. One wording conflict: 'You Gotta Know When to Get Off' is 'Complete the final mission.' (GTABase) vs 'Complete Chapter 5.' (Insider Gaming). No missable trophies per PowerPyx.\n\nWATCHES: 34 exist in-game. PowerPyx has documented 29 of 34 (entries 1-29 here, ordered and grouped by county as on PowerPyx). Watches #30-#34 are NOT yet documented by any source we could verify. Six further watches reported by GTA Vibes / YouTube guides could not be matched to the PowerPyx list and are included as 'Reported (not yet matched)' with confidence 'unverified' - some may be the missing 5, some may be duplicates. Exact spots for most PowerPyx entries are shown in its screenshots (now our images) rather than text.\n\nWEAPON VARIANTS: all 130 named (PowerPyx count 130; GTABoss lists all 130 with renders). 107 have a documented location; 23 are name-only so far (see items with confidence 'unverified'/'likely' and no location). GTA Pilot's 'Deever Tech GLR40' was dropped because it is not in the 130-variant list.\n\nCARDS: all 480 cards in 18 sets are listed. 11 sets come fully from PowerPyx with in-game card numbers. For 7 sets (Liberty City Swingers/Penetrators/Wrath, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Nine1Nine Dancers) PowerPyx is still incomplete, so those cards come from LorenZone (cross-checked against PowerPyx's partial lists and GTA Wiki); their in-game card number is unknown unless PowerPyx documented it, and they have no image.\n\nVIDEOS: only the Imack Studios watch guide has chapter timestamps; the chapter-to-watch mapping is our best match from chapter titles plus GTA Vibes' description, so treat it as approximate.\n\nMEDITATION: GTA VI has 18 Meditations at 10 Meditation Spots (8 outdoor spots count once as Jason and once as Lucia; plus the Chapter 1 balcony tutorial, which is missable and not needed, and Ascent Mountain, which appears after all others). meditation.json lists all 18 meditations. 100% needs 15/18.\n\ncollectibles-other.json holds only collectible types needed for 100% that have no page of their own, each with total/required (12 types).\n\nWAINK: 'waink landmarks' is the real in-game name - Landmarks is one of the 5 WAiNK Locations sets in the WAiNK phone app. waink.json lists all 108 WAiNK Locations individually: Landmarks 31, Curiosities 35, Sculptures 23, Peewees Billboards 4, No Flusher Tags 15 (totals confirmed by PowerPyx; GTABoss agrees on Landmarks 31, Sculptures 23, and its guides confirm 4 billboards and 15 tags). Any 100 are needed for 100% and You WAiNKer!. PowerPyx and GTABoss swap two entries: PowerPyx has Grayson Assembly as a Landmark and Derelict Spy Vessel as a Curiosity, GTABoss the reverse. We follow PowerPyx because its split matches the in-game totals. GTABoss's curiosity list has 34 (missing Dead Sharks). No Flusher Tags have no written locations on PowerPyx (screenshots only); GTABoss names a 10-tag Vice Beach route, which is in each tag's details.\n\nIMAGES: items carry imageKind 'item' (images[0] shows the item itself; the old location screenshot is images[1] with caption 'Location') or 'location' (no item image found; images[0] is the location shot). Card faces come from GTABoss's card art (matched by set + name + colour; Los Santos Corkers/Panic/Pounders cards have no colour on PowerPyx, so those were matched by area and by elimination). Watch close-ups are wardrobe frames from KACtism's 'GTA 6 All Luxury Watches, 34 out of 34' video (XYDOoHBbK-k), used only where the in-game label in the same frame names a model that occurs once in our list. Watches with several same-named variants (Argonaut, Ark Royal Ashore, Ambassador, Quantum, Haute Grandeur, Ashore Chrono) stay location-only to avoid mismatches. The same video confirms Crowex Octane 'Bobby Ambrose' (Gold & Green) is a real wardrobe watch. GTABoss now also lists all 34 watches with locations, which could fill PowerPyx's 5 missing watches in a later pass.",
+  "counts": {
+    "trophies": 55,
+    "watches": 34,
+    "watchesListed": 35,
+    "watchesDocumented": 29,
+    "weapons": 130,
+    "weaponsWithLocation": 107,
+    "cards": 480,
+    "cardSets": 18,
+    "completionItems": 298,
+    "completionGroups": 9,
+    "tips": 42,
+    "otherCollectibleTypes": 12,
+    "meditations": 18,
+    "meditationSpots": 10,
+    "meditationListed": 18,
+    "waink": 108,
+    "wainkRequired": 100,
+    "wainkSets": {
+      "landmarks": 31,
+      "curiosities": 35,
+      "sculptures": 23,
+      "peewees-billboards": 4,
+      "no-flusher-tags": 15
+    }
+  },
+  "imageCoverage": {
+    "watches": "12 item close-up / 18 location-only / 5 none (of 35)",
+    "cards": "459 card-face / 20 location-only / 1 none (of 480)",
+    "weapons": "130/130",
+    "trophies": "n/a (grade icons)",
+    "meditation": "18/18",
+    "collectiblesOther": "6/12 (in assets/img/collectibles/)",
+    "waink": "108/108",
+    "wainkBySet": {
+      "landmarks": "31/31",
+      "curiosities": "35/35",
+      "sculptures": "23/23",
+      "peewees-billboards": "4/4",
+      "no-flusher-tags": "15/15"
+    }
+  }
+}

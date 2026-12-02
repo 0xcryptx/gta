@@ -1,0 +1,650 @@
+{
+ "intro": "18 Meditations across 10 Meditation Spots (PowerPyx; KeenGamer and Beebom also list 18). Most outdoor spots count twice: once as Jason and once as Lucia. 100% needs any 15 of 18. The Positive Mental Attitude trophy needs every marked spot (the Chapter 1 balcony meditation does not count). Meditating improves Focus. Track under Progress > Collections > Exploration > Meditations.",
+ "items": [
+  {
+   "id": "meditation-01-jasons-house-meditation",
+   "name": "Jason’s House Meditation",
+   "category": "Spot 1: Jason’s House Meditation",
+   "number": 1,
+   "summary": "Meditation 1 of 18 - spot #1 of 10.",
+   "location": "Jason & Lucia's house, Key Lento - the balcony with the training equipment (Chapter 1)",
+   "missable": true,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "During Chapter 1 (around Down to Earth), Lucia says she will meditate and walks to the balcony.",
+    "Follow her, look at her with L2 and choose Accept; she shows you how to meditate."
+   ],
+   "details": "Missable (Chapter 1 only) but NOT needed: it counts +1 toward the 18, but not for the Positive Mental Attitude trophy, and 100% only needs 15 of 18. If you skip it, a 'Learn to Meditate Together' spot appears later (Chapter 2+) that you must do to unlock the other spots.",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-01-jasons-house-meditation.webp",
+     "caption": "Chapter 1 meditation with Lucia (tutorial) - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-chapter-1-5.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-02-smooth-sand-meditation-jason",
+   "name": "Smooth Sand Meditation (Jason)",
+   "category": "Spot 2: Smooth Sand Meditation",
+   "number": 2,
+   "summary": "Meditation 2 of 18 - spot #2 of 10.",
+   "location": "Mariana County – on a small sandbar off the west coast of Capri.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Mariana County – on a small sandbar off the west coast of Capri.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "All GTA 6 Meditation Spots Locations",
+     "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+     "site": "Beebom"
+    },
+    {
+     "title": "GTA 6 Meditation Spots: All 18 Locations and Rewards",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
+     "site": "KeenGamer"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-02-smooth-sand-meditation-jason.webp",
+     "caption": "Smooth Sand Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-1-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-03-smooth-sand-meditation-lucia",
+   "name": "Smooth Sand Meditation (Lucia)",
+   "category": "Spot 2: Smooth Sand Meditation",
+   "number": 3,
+   "summary": "Meditation 3 of 18 - spot #2 of 10.",
+   "location": "Mariana County – on a small sandbar off the west coast of Capri.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Mariana County – on a small sandbar off the west coast of Capri.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "All GTA 6 Meditation Spots Locations",
+     "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+     "site": "Beebom"
+    },
+    {
+     "title": "GTA 6 Meditation Spots: All 18 Locations and Rewards",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
+     "site": "KeenGamer"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-03-smooth-sand-meditation-lucia.webp",
+     "caption": "Smooth Sand Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-1-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-04-swamp-meditation-jason",
+   "name": "Swamp Meditation (Jason)",
+   "category": "Spot 3: Swamp Meditation",
+   "number": 4,
+   "summary": "Meditation 4 of 18 - spot #3 of 10.",
+   "location": "Kelly County > Buckskin Swamp – on a wooden dock by a lookout tower in the middle of Buckskin Swamp.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Kelly County > Buckskin Swamp – on a wooden dock by a lookout tower in the middle of Buckskin Swamp.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-04-swamp-meditation-jason.webp",
+     "caption": "Swamp Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-2-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-05-swamp-meditation-lucia",
+   "name": "Swamp Meditation (Lucia)",
+   "category": "Spot 3: Swamp Meditation",
+   "number": 5,
+   "summary": "Meditation 5 of 18 - spot #3 of 10.",
+   "location": "Kelly County > Buckskin Swamp – on a wooden dock by a lookout tower in the middle of Buckskin Swamp.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Kelly County > Buckskin Swamp – on a wooden dock by a lookout tower in the middle of Buckskin Swamp.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-05-swamp-meditation-lucia.webp",
+     "caption": "Swamp Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-2-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-06-worn-stone-meditation-jason",
+   "name": "Worn Stone Meditation (Jason)",
+   "category": "Spot 4: Worn Stone Meditation",
+   "number": 6,
+   "summary": "Meditation 6 of 18 - spot #4 of 10.",
+   "location": "Kelly County – by the bank of the Emerald River at Camp Moonflower.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Kelly County – by the bank of the Emerald River at Camp Moonflower.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-06-worn-stone-meditation-jason.webp",
+     "caption": "Worn Stone Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-3-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-07-worn-stone-meditation-lucia",
+   "name": "Worn Stone Meditation (Lucia)",
+   "category": "Spot 4: Worn Stone Meditation",
+   "number": 7,
+   "summary": "Meditation 7 of 18 - spot #4 of 10.",
+   "location": "Kelly County – by the bank of the Emerald River at Camp Moonflower.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Kelly County – by the bank of the Emerald River at Camp Moonflower.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-07-worn-stone-meditation-lucia.webp",
+     "caption": "Worn Stone Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-3-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-08-red-rocks-meditation-jason",
+   "name": "Red Rocks Meditation (Jason)",
+   "category": "Spot 5: Red Rocks Meditation",
+   "number": 8,
+   "summary": "Meditation 8 of 18 - spot #5 of 10.",
+   "location": "Kelly County – near where some train tracks cross the highway in Manifest Canyon.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Kelly County – near where some train tracks cross the highway in Manifest Canyon.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-08-red-rocks-meditation-jason.webp",
+     "caption": "Red Rocks Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-4-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-09-red-rocks-meditation-lucia",
+   "name": "Red Rocks Meditation (Lucia)",
+   "category": "Spot 5: Red Rocks Meditation",
+   "number": 9,
+   "summary": "Meditation 9 of 18 - spot #5 of 10.",
+   "location": "Kelly County – near where some train tracks cross the highway in Manifest Canyon.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Kelly County – near where some train tracks cross the highway in Manifest Canyon.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-09-red-rocks-meditation-lucia.webp",
+     "caption": "Red Rocks Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-4-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-10-water-wheel-meditation-jason",
+   "name": "Water Wheel Meditation (Jason)",
+   "category": "Spot 6: Water Wheel Meditation",
+   "number": 10,
+   "summary": "Meditation 10 of 18 - spot #6 of 10.",
+   "location": "Lummox County – near a waterwheel at a ruined paper mill along a river in south Moreau.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Lummox County – near a waterwheel at a ruined paper mill along a river in south Moreau.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "All GTA 6 Meditation Spots Locations",
+     "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+     "site": "Beebom"
+    },
+    {
+     "title": "GTA 6 Meditation Spots: All 18 Locations and Rewards",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
+     "site": "KeenGamer"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-10-water-wheel-meditation-jason.webp",
+     "caption": "Water Wheel Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-7-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-11-water-wheel-meditation-lucia",
+   "name": "Water Wheel Meditation (Lucia)",
+   "category": "Spot 6: Water Wheel Meditation",
+   "number": 11,
+   "summary": "Meditation 11 of 18 - spot #6 of 10.",
+   "location": "Lummox County – near a waterwheel at a ruined paper mill along a river in south Moreau.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Lummox County – near a waterwheel at a ruined paper mill along a river in south Moreau.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "All GTA 6 Meditation Spots Locations",
+     "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+     "site": "Beebom"
+    },
+    {
+     "title": "GTA 6 Meditation Spots: All 18 Locations and Rewards",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
+     "site": "KeenGamer"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-11-water-wheel-meditation-lucia.webp",
+     "caption": "Water Wheel Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-7-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-12-jutting-cliff-meditation-jason",
+   "name": "Jutting Cliff Meditation (Jason)",
+   "category": "Spot 7: Jutting Cliff Meditation",
+   "number": 12,
+   "summary": "Meditation 12 of 18 - spot #7 of 10.",
+   "location": "Lummox County – by a tower overlooking a mine in Mount Kalaga National Park.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Lummox County – by a tower overlooking a mine in Mount Kalaga National Park.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "All GTA 6 Meditation Spots Locations",
+     "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+     "site": "Beebom"
+    },
+    {
+     "title": "GTA 6 Meditation Spots: All 18 Locations and Rewards",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
+     "site": "KeenGamer"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-12-jutting-cliff-meditation-jason.webp",
+     "caption": "Jutting Cliff Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-5-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-13-jutting-cliff-meditation-lucia",
+   "name": "Jutting Cliff Meditation (Lucia)",
+   "category": "Spot 7: Jutting Cliff Meditation",
+   "number": 13,
+   "summary": "Meditation 13 of 18 - spot #7 of 10.",
+   "location": "Lummox County – by a tower overlooking a mine in Mount Kalaga National Park.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Lummox County – by a tower overlooking a mine in Mount Kalaga National Park.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "All GTA 6 Meditation Spots Locations",
+     "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+     "site": "Beebom"
+    },
+    {
+     "title": "GTA 6 Meditation Spots: All 18 Locations and Rewards",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
+     "site": "KeenGamer"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-13-jutting-cliff-meditation-lucia.webp",
+     "caption": "Jutting Cliff Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-5-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-14-waterfall-meditation-jason",
+   "name": "Waterfall Meditation (Jason)",
+   "category": "Spot 8: Waterfall Meditation",
+   "number": 14,
+   "summary": "Meditation 14 of 18 - spot #8 of 10.",
+   "location": "Lummox County – northwest of Tallaloko overlooking a waterfall on a river flowing east.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Lummox County – northwest of Tallaloko overlooking a waterfall on a river flowing east.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-14-waterfall-meditation-jason.webp",
+     "caption": "Waterfall Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-6-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-15-waterfall-meditation-lucia",
+   "name": "Waterfall Meditation (Lucia)",
+   "category": "Spot 8: Waterfall Meditation",
+   "number": 15,
+   "summary": "Meditation 15 of 18 - spot #8 of 10.",
+   "location": "Lummox County – northwest of Tallaloko overlooking a waterfall on a river flowing east.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Lummox County – northwest of Tallaloko overlooking a waterfall on a river flowing east.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-15-waterfall-meditation-lucia.webp",
+     "caption": "Waterfall Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-6-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-16-seaside-meditation-jason",
+   "name": "Seaside Meditation (Jason)",
+   "category": "Spot 9: Seaside Meditation",
+   "number": 16,
+   "summary": "Meditation 16 of 18 - spot #9 of 10.",
+   "location": "Leonard County – on a rocky outcrop on the beach to the east of Waning Sands.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Leonard County – on a rocky outcrop on the beach to the east of Waning Sands.).",
+    "Meditate there as Jason. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-16-seaside-meditation-jason.webp",
+     "caption": "Seaside Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-8-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-17-seaside-meditation-lucia",
+   "name": "Seaside Meditation (Lucia)",
+   "category": "Spot 9: Seaside Meditation",
+   "number": 17,
+   "summary": "Meditation 17 of 18 - spot #9 of 10.",
+   "location": "Leonard County – on a rocky outcrop on the beach to the east of Waning Sands.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Go to the purple meditation icon (Leonard County – on a rocky outcrop on the beach to the east of Waning Sands.).",
+    "Meditate there as Lucia. Switch characters (possible after Chapter 2's Coffee Break) and meditate again for the second meditation."
+   ],
+   "requirements": "Lucia's meditation needs you to play as Lucia (after Coffee Break, Chapter 2).",
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-17-seaside-meditation-lucia.webp",
+     "caption": "Seaside Meditation meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-8-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "meditation-18-ascent-mountain",
+   "name": "Ascent Mountain",
+   "category": "Spot 10: Ascent Mountain",
+   "number": 18,
+   "summary": "Meditation 18 of 18 - spot #10 of 10.",
+   "location": "Lummox County – the final meditation spot gets marked on the map after completing all other meditations. It’s not available before then. Shortly after completing all other meditations you get a status notification popup that a new purple icon has been added to your map. It’s at the peak of Mount Kalaga in the stone circle.",
+   "missable": false,
+   "tags": [
+    "Meditation"
+   ],
+   "how": [
+    "Only appears after all other meditations are done: a notification adds a new purple icon to the map.",
+    "Go to the stone circle on the peak of Mount Kalaga and meditate."
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Meditation Spot Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/meditation/meditation-18-ascent-mountain.webp",
+     "caption": "Ascent Mountain meditation spot - in-game",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-meditation-spot-9-3.jpg"
+    }
+   ]
+  }
+ ]
+}

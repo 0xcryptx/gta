@@ -1,0 +1,8 @@
+# internal / local only
+.claude/
+notes/
+*.notes.md
+NOTES.md
+brand_board.txt
+assets/brandboard.html
+.DS_Store

@@ -1,0 +1,2383 @@
+{
+  "items": [
+    {
+      "id": "vice-got-a-price",
+      "name": "Vice Got a Price!",
+      "category": "Platinum",
+      "grade": "Platinum",
+      "hidden": false,
+      "description": "Congratulations! You're a Leonida Legend.",
+      "summary": "Congratulations! You're a Leonida Legend.",
+      "how": [
+        "Unlock every other trophy in the game (54 trophies)."
+      ],
+      "missable": false,
+      "requirements": "All other trophies",
+      "details": "PowerPyx rates the Platinum 4/10 difficulty and about 200 hours. All 55 trophies are offline; there are no online trophies. Using any cheat disables trophies, so save before experimenting with cheats.",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "just-like-paradise",
+      "name": "Just Like Paradise",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Gone Fishing.",
+      "summary": "Complete Gone Fishing.",
+      "how": [
+        "Story-related, cannot be missed: complete the main mission Gone Fishing."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/gone-fishing"
+      ],
+      "images": []
+    },
+    {
+      "id": "paradise-lost",
+      "name": "Paradise Lost",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Chapter 1.",
+      "summary": "Complete Chapter 1.",
+      "how": [
+        "Story-related, cannot be missed: finish Chapter 1 of the main story."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/gone-fishing",
+        "story/gear-up",
+        "story/lab-fees",
+        "story/just-a-scratch",
+        "story/unwanted-attention",
+        "story/pipework",
+        "story/hey-arnold",
+        "story/island-dreams",
+        "story/feng-shui",
+        "story/coming-home",
+        "story/clean-up-after-donnie",
+        "story/buck-me",
+        "story/down-to-earth",
+        "story/deposit-cash-into-buckme",
+        "story/save-for-the-future",
+        "story/day-release",
+        "story/clear-skies",
+        "story/building-a-life",
+        "story/swamped",
+        "story/don-gone",
+        "story/donnies-lost-drugs",
+        "story/recalibration",
+        "story/tourist-trap",
+        "story/home-sweet-home",
+        "story/discharge-time"
+      ],
+      "images": []
+    },
+    {
+      "id": "tits-ass-drug-money",
+      "name": "T**s Ass Drug Money",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Chapter 2.",
+      "summary": "Complete Chapter 2.",
+      "how": [
+        "Story-related, cannot be missed: finish Chapter 2."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/whats-in-the-bag",
+        "story/take-care-of-jason",
+        "story/overnight-charges",
+        "story/just-moved-in",
+        "story/girls-trip",
+        "story/moses",
+        "story/new-look",
+        "story/how-do-i-look",
+        "story/painkiller-supplier",
+        "story/ambulance-chaser",
+        "story/behind-on-payments",
+        "story/slam-dunk",
+        "story/daily-driver",
+        "story/breakfast-run",
+        "story/coffee-break",
+        "story/prepare-for-vice-city",
+        "story/afternoon-delight",
+        "story/checking-out"
+      ],
+      "images": []
+    },
+    {
+      "id": "vice-city-baby",
+      "name": "Vice City, Baby!",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Chapter 3.",
+      "summary": "Complete Chapter 3.",
+      "how": [
+        "Story-related, cannot be missed: finish Chapter 3."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/welcome-to-vice-city",
+        "story/dealers-choice",
+        "story/dubious-provenance",
+        "story/mami-knows-best",
+        "story/here-kitty-kitty",
+        "story/send-money-to-lorena",
+        "story/encrypted-hard-drive",
+        "story/boobie-time",
+        "story/meet-the-heders",
+        "story/yasmanis-jewelry-jobs",
+        "story/car-service",
+        "story/send-more-money-to-lorena",
+        "story/top-billing",
+        "story/first-impressions",
+        "story/crosstown-traffic",
+        "story/credit-check",
+        "story/clonin-keys-makin-gs",
+        "story/ride-or-die",
+        "story/rauls-next-job",
+        "story/sinfrontera-national-bank",
+        "story/security-expert",
+        "story/caught-slipping",
+        "story/heist-planning",
+        "story/company-property",
+        "story/safe-word",
+        "story/the-missing-link",
+        "story/cooties",
+        "story/hidden-charges",
+        "story/bricked-up",
+        "story/south-leonida-real-estate",
+        "story/the-cartel-heist"
+      ],
+      "images": []
+    },
+    {
+      "id": "top-of-the-world-ma",
+      "name": "Top Of The World, Ma",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Chapter 4.",
+      "summary": "Complete Chapter 4.",
+      "how": [
+        "Story-related, cannot be missed: finish Chapter 4."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/ocean-beach",
+        "story/another-life",
+        "story/pool-day",
+        "story/company-cars",
+        "story/lawyer-up",
+        "story/heavy-lifting",
+        "story/party-hard",
+        "story/pay-abes-fee",
+        "story/photo-shoot",
+        "story/making-gainz",
+        "story/blood-sweat-and-gear",
+        "story/too-much-baggage",
+        "story/watch-it",
+        "story/amateur-hour",
+        "story/call-nate",
+        "story/cash-injections",
+        "story/dirty-work",
+        "story/nate-will-be-in-touch",
+        "story/adventures-in-babysitting",
+        "story/rafas-kidnapping",
+        "story/fresh-evidence",
+        "story/childs-play",
+        "story/power-play",
+        "story/close-surveillance",
+        "story/delivery-method",
+        "story/team-building",
+        "story/fully-catered",
+        "story/heist-plans-in-place",
+        "story/headliners",
+        "story/vcia-takedown",
+        "story/tie-up-loose-ends",
+        "story/call-valentina-back",
+        "story/sunset",
+        "story/starting-from-zero"
+      ],
+      "images": []
+    },
+    {
+      "id": "you-gotta-know-when-to-get-off",
+      "name": "You Gotta Know When to Get Off",
+      "category": "Story",
+      "grade": "Gold",
+      "hidden": true,
+      "description": "Complete the final mission.",
+      "summary": "Complete the final mission.",
+      "how": [
+        "Story-related, cannot be missed: complete the final mission of Chapter 5."
+      ],
+      "missable": false,
+      "details": "Sources differ slightly on the wording: GTABase lists 'Complete the final mission.' while Insider Gaming lists 'Complete Chapter 5.' Both mean finishing the main story. After the story you can keep playing to clean up the 100% checklist.",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/endings",
+        "story-tasks/story-completion"
+      ],
+      "images": []
+    },
+    {
+      "id": "trust",
+      "name": "Trust",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Breakfast Run.",
+      "summary": "Complete Breakfast Run.",
+      "how": [
+        "Story-related, cannot be missed: complete the main mission Breakfast Run."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/breakfast-run"
+      ],
+      "images": []
+    },
+    {
+      "id": "break-the-bank",
+      "name": "Break the Bank",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete The Cartel Heist.",
+      "summary": "Complete The Cartel Heist.",
+      "how": [
+        "Story-related, cannot be missed: complete the main mission The Cartel Heist."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/the-cartel-heist"
+      ],
+      "images": []
+    },
+    {
+      "id": "family-matters",
+      "name": "Family Matters",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Child's Play.",
+      "summary": "Complete Child's Play.",
+      "how": [
+        "Story-related, cannot be missed: complete the main mission Child's Play."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/childs-play"
+      ],
+      "images": []
+    },
+    {
+      "id": "dwnfall",
+      "name": "DWNFALL",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Headliners.",
+      "summary": "Complete Headliners.",
+      "how": [
+        "Story-related, cannot be missed: complete the main mission Headliners."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/headliners"
+      ],
+      "images": []
+    },
+    {
+      "id": "hi-jacked",
+      "name": "Hi-Jacked",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete VCIA Takedown.",
+      "summary": "Complete VCIA Takedown.",
+      "how": [
+        "Story-related, cannot be missed: complete the main mission VCIA Takedown."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/vcia-takedown"
+      ],
+      "images": []
+    },
+    {
+      "id": "snow-storm",
+      "name": "Snow Storm",
+      "category": "Story",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete Operation Savage Glory.",
+      "summary": "Complete Operation Savage Glory.",
+      "how": [
+        "Story-related, cannot be missed: complete the main mission Operation Savage Glory."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story/operation-savage-glory"
+      ],
+      "images": []
+    },
+    {
+      "id": "a-long-road",
+      "name": "A Long Road",
+      "category": "Completion",
+      "grade": "Gold",
+      "hidden": false,
+      "description": "Attain 100% Completion.",
+      "summary": "Attain 100% Completion.",
+      "how": [
+        "Finish the story; the 100% checklist then appears under Pause > Progress > Stats.",
+        "Work through every category on the checklist (see the 100% Completion page of this site).",
+        "You only need 70 of the 80 Challenges, 300 stunts, 200 of 277 base vehicle models and 100 of 255 animals, but Robberies, Underwater Discoveries, Shooting Ranges, Drone Races and Bret's quests must be done in full."
+      ],
+      "missable": false,
+      "requirements": "Finish the main story",
+      "details": "PowerPyx calls this the hardest and longest trophy (about 100 hours after the story). 100% completion corresponds to roughly 60% of everything in the game, so you do not need every single collectible.",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "story-tasks/story-completion",
+        "story-tasks/optional-tasks",
+        "crime/gang-operations",
+        "crime/bank-jobs",
+        "crime/payday-loans",
+        "crime/smash-n-grabs",
+        "crime/stick-ups",
+        "crime/narcotics-fenced",
+        "crime/jewelry-fenced",
+        "crime/marked-bills-fenced",
+        "crime/vaults-hit",
+        "crime/vehicles-fenced",
+        "exploration/kenton-sets",
+        "exploration/collectible-card-sets",
+        "exploration/underwater-discoveries",
+        "exploration/magazines-books-comics",
+        "exploration/cocaine-flamingos",
+        "exploration/unique-playlists",
+        "exploration/discovered-styles",
+        "meditation/meditation-01-jasons-house-meditation",
+        "meditation/meditation-02-smooth-sand-meditation-jason",
+        "meditation/meditation-03-smooth-sand-meditation-lucia",
+        "meditation/meditation-04-swamp-meditation-jason",
+        "meditation/meditation-05-swamp-meditation-lucia",
+        "meditation/meditation-06-worn-stone-meditation-jason",
+        "meditation/meditation-07-worn-stone-meditation-lucia",
+        "meditation/meditation-08-red-rocks-meditation-jason",
+        "meditation/meditation-09-red-rocks-meditation-lucia",
+        "meditation/meditation-10-water-wheel-meditation-jason",
+        "meditation/meditation-11-water-wheel-meditation-lucia",
+        "meditation/meditation-12-jutting-cliff-meditation-jason",
+        "meditation/meditation-13-jutting-cliff-meditation-lucia",
+        "meditation/meditation-14-waterfall-meditation-jason",
+        "meditation/meditation-15-waterfall-meditation-lucia",
+        "meditation/meditation-16-seaside-meditation-jason",
+        "meditation/meditation-17-seaside-meditation-lucia",
+        "meditation/meditation-18-ascent-mountain",
+        "waink/waink-landmarks-01-old-goliath",
+        "waink/waink-landmarks-02-vice-city-sign",
+        "waink/waink-landmarks-03-bonanza-giant",
+        "waink/waink-landmarks-04-bobcat-key-experimental-home",
+        "waink/waink-landmarks-05-lawton-co-paper-mill",
+        "waink/waink-landmarks-06-farmer-scrumpys-apple-orchard",
+        "waink/waink-landmarks-07-iaas-friends-of-freedom",
+        "waink/waink-landmarks-08-unidentified-building",
+        "waink/waink-landmarks-09-thicc-herbie",
+        "waink/waink-landmarks-10-riquezas-keys-radome",
+        "waink/waink-landmarks-11-gellhorn-fun-fair",
+        "waink/waink-landmarks-12-downtown-periscope",
+        "waink/waink-landmarks-13-st-lucia-lighthouse",
+        "waink/waink-landmarks-14-sky-ride",
+        "waink/waink-landmarks-15-pelican-valley-observation-tower",
+        "waink/waink-landmarks-16-outlaws-cabin",
+        "waink/waink-landmarks-17-belpoint-lighthouse",
+        "waink/waink-landmarks-18-kalaga-lookout",
+        "waink/waink-landmarks-19-grayson-cairns",
+        "waink/waink-landmarks-20-hoffman-observatory",
+        "waink/waink-landmarks-21-dock-ring",
+        "waink/waink-landmarks-22-grayson-assembly",
+        "waink/waink-landmarks-23-wild-hog-point-radar-base",
+        "waink/waink-landmarks-24-howe-dairy-farms-big-udder",
+        "waink/waink-landmarks-25-badger-r-d-tower",
+        "waink/waink-landmarks-26-aqua-stadium",
+        "waink/waink-landmarks-27-tuckers-citrus-farms-water-tower",
+        "waink/waink-landmarks-28-sahara-arena",
+        "waink/waink-landmarks-29-fleeca-field",
+        "waink/waink-landmarks-30-tallaloko-amphitheater",
+        "waink/waink-landmarks-31-courtland-park-stadium",
+        "waink/waink-curiosities-01-hovercraft-crash",
+        "waink/waink-curiosities-02-wreck-of-the-meerwunder",
+        "waink/waink-curiosities-03-anti-sugar-residence",
+        "waink/waink-curiosities-04-derelict-spy-vessel",
+        "waink/waink-curiosities-05-camp-moonflower",
+        "waink/waink-curiosities-06-dead-sharks",
+        "waink/waink-curiosities-07-fossilized-prints",
+        "waink/waink-curiosities-08-beach-party-site",
+        "waink/waink-curiosities-09-fairy-lane",
+        "waink/waink-curiosities-10-mermaid-display",
+        "waink/waink-curiosities-11-imperial-spanish-ruins",
+        "waink/waink-curiosities-12-intriguing-substance",
+        "waink/waink-curiosities-13-halloween-house",
+        "waink/waink-curiosities-14-christmas-house",
+        "waink/waink-curiosities-15-dino-golf",
+        "waink/waink-curiosities-16-noflusher-homestead",
+        "waink/waink-curiosities-17-deserted-home",
+        "waink/waink-curiosities-18-lovers-lookout",
+        "waink/waink-curiosities-19-pet-cemetery",
+        "waink/waink-curiosities-20-desert-island-piano",
+        "waink/waink-curiosities-21-promotional-sand-vehicles",
+        "waink/waink-curiosities-22-belville-topiary",
+        "waink/waink-curiosities-23-abismo-key-carcass",
+        "waink/waink-curiosities-24-wetman-bay-carcass",
+        "waink/waink-curiosities-25-goose-key-carcass",
+        "waink/waink-curiosities-26-c0-b8-engine",
+        "waink/waink-curiosities-27-c0-b8-debris",
+        "waink/waink-curiosities-28-c0-b8-fairing",
+        "waink/waink-curiosities-29-big-entrance",
+        "waink/waink-curiosities-30-fingerpost",
+        "waink/waink-curiosities-31-spaceship-house",
+        "waink/waink-curiosities-32-vibrant-pond",
+        "waink/waink-curiosities-33-unidentified-animal-pen-uap",
+        "waink/waink-curiosities-34-selkie-hole",
+        "waink/waink-curiosities-35-plunge-masters-deep-sea-chalet",
+        "waink/waink-sculptures-01-leonida-snow",
+        "waink/waink-sculptures-02-gimme-all-your-oil",
+        "waink/waink-sculptures-03-flam-gummies",
+        "waink/waink-sculptures-04-grassrivers-visitor-center-statue",
+        "waink/waink-sculptures-05-junkyard-t-rex",
+        "waink/waink-sculptures-06-fatal-incursion-plaque",
+        "waink/waink-sculptures-07-triangler-sculpture",
+        "waink/waink-sculptures-08-chariot-to-valhalla",
+        "waink/waink-sculptures-09-monument-of-leonida",
+        "waink/waink-sculptures-10-mother-rushwood",
+        "waink/waink-sculptures-11-large-lure",
+        "waink/waink-sculptures-12-catalan-blvd-garden",
+        "waink/waink-sculptures-13-colossus",
+        "waink/waink-sculptures-14-blanco-memorial",
+        "waink/waink-sculptures-15-buckskin-swamp-totem",
+        "waink/waink-sculptures-16-pixel-fountain",
+        "waink/waink-sculptures-17-thrillbilly-mascot",
+        "waink/waink-sculptures-18-the-grand-turkey-of-capri",
+        "waink/waink-sculptures-19-neptune-rises",
+        "waink/waink-sculptures-20-vice-museum-of-art-sculpture",
+        "waink/waink-sculptures-21-the-wonder-whale",
+        "waink/waink-sculptures-22-princess-robot-bubblegum-statue",
+        "waink/waink-sculptures-23-monument-of-leonidan-supremacy",
+        "waink/waink-peewees-billboards-01-mariana-county-billboard",
+        "waink/waink-peewees-billboards-02-vice-dale-billboard",
+        "waink/waink-peewees-billboards-03-leonard-county-billboard",
+        "waink/waink-peewees-billboards-04-lummox-county-billboard",
+        "waink/waink-no-flusher-tags-01-no-flusher-tag-1",
+        "waink/waink-no-flusher-tags-02-no-flusher-tag-2",
+        "waink/waink-no-flusher-tags-03-no-flusher-tag-3",
+        "waink/waink-no-flusher-tags-04-no-flusher-tag-4",
+        "waink/waink-no-flusher-tags-05-no-flusher-tag-5",
+        "waink/waink-no-flusher-tags-06-no-flusher-tag-6",
+        "waink/waink-no-flusher-tags-07-no-flusher-tag-7",
+        "waink/waink-no-flusher-tags-08-no-flusher-tag-8",
+        "waink/waink-no-flusher-tags-09-no-flusher-tag-9",
+        "waink/waink-no-flusher-tags-10-no-flusher-tag-10",
+        "waink/waink-no-flusher-tags-11-no-flusher-tag-11",
+        "waink/waink-no-flusher-tags-12-no-flusher-tag-12",
+        "waink/waink-no-flusher-tags-13-no-flusher-tag-13",
+        "waink/waink-no-flusher-tags-14-no-flusher-tag-14",
+        "waink/waink-no-flusher-tags-15-no-flusher-tag-15",
+        "activities/unique-races",
+        "activities/race-challenge-golds",
+        "activities/shooting-range-golds",
+        "activities/video-games",
+        "activities/pool-opponents",
+        "activities/mini-golf",
+        "activities/basketball-hoops",
+        "activities/drone-time-trials",
+        "activities/stunts",
+        "activities/challenges",
+        "activities/brets-target-decks",
+        "discovery/base-vehicles-scanned",
+        "discovery/standard-weapons",
+        "discovery/animals-studied"
+      ],
+      "images": []
+    },
+    {
+      "id": "cunning-stunts",
+      "name": "Cunning Stunts",
+      "category": "Completion",
+      "grade": "Silver",
+      "hidden": false,
+      "description": "Complete 250 Stunts.",
+      "summary": "Complete 250 Stunts.",
+      "how": [
+        "Complete any mix of Stunt Jumps (130), Under the Bridges (202), Knife Flights (40) and Base Jumps (25).",
+        "397 stunts exist in total; 300 are needed for 100% completion, so this comes naturally."
+      ],
+      "missable": false,
+      "location": "Across Leonida",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "activities/stunts"
+      ],
+      "images": []
+    },
+    {
+      "id": "master-of-none",
+      "name": "Master of None",
+      "category": "Activities",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Try each type of activity once.",
+      "summary": "Try each type of activity once.",
+      "how": [
+        "Do one of each of the 9 activity types listed under Pause > Progress > Activities: Fishing, Hunting, Golf, Shooting Range, Pool, Basketball (score hoops), play a video game, win a car race / race challenge / Top Fun drone race, and perform a stunt."
+      ],
+      "missable": false,
+      "details": "Most of these are done automatically while working on the story and the 100% checklist.",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/cal-fishing",
+        "activities/brets-target-decks",
+        "activities/mini-golf",
+        "activities/shooting-range-golds",
+        "activities/pool-opponents",
+        "activities/basketball-hoops",
+        "activities/video-games",
+        "activities/unique-races",
+        "activities/race-challenge-golds",
+        "activities/drone-time-trials",
+        "activities/stunts"
+      ],
+      "images": []
+    },
+    {
+      "id": "the-shootist",
+      "name": "The Shootist",
+      "category": "Activities",
+      "grade": "Silver",
+      "hidden": false,
+      "description": "Earn a gold medal in all Shooting Range challenges.",
+      "summary": "Earn a gold medal in all Shooting Range challenges.",
+      "how": [
+        "Visit each Shooting Range (12 locations, 42 gold medals in total) and earn gold in every challenge.",
+        "Upgrade weapons and use Combat Focus where allowed; retry challenges as often as needed."
+      ],
+      "missable": false,
+      "location": "Shooting ranges across Leonida (see Map > Activities)",
+      "details": "One of the two hardest trophies according to PowerPyx.",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "activities/shooting-range-golds"
+      ],
+      "images": []
+    },
+    {
+      "id": "top-fun",
+      "name": "Top Fun",
+      "category": "Activities",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Win a Top Fun Drone Race at every location.",
+      "summary": "Win a Top Fun Drone Race at every location.",
+      "how": [
+        "Win the drone race at all 14 Top Fun drone race locations.",
+        "Each location has three time trials (42 total); all are required for 100%."
+      ],
+      "missable": false,
+      "location": "14 locations across Leonida",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "activities/drone-time-trials"
+      ],
+      "images": []
+    },
+    {
+      "id": "earn-cash-not-kudos",
+      "name": "Earn Cash, Not Kudos",
+      "category": "Activities",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Win 20 different races.",
+      "summary": "Win 20 different races.",
+      "how": [
+        "Win 20 different races from the 40 unique race locations (Map > Activities)."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "activities/unique-races"
+      ],
+      "images": []
+    },
+    {
+      "id": "baited-my-tackle",
+      "name": "Baited My Tackle",
+      "category": "Activities",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Beat Cal in a fishing challenge.",
+      "summary": "Beat Cal in a fishing challenge.",
+      "how": [
+        "After the Chapter 1 mission Feng Shui, Cal texts you and marks a purple fishing location west of Key Lento.",
+        "Go there and beat Cal in the fishing challenge."
+      ],
+      "missable": false,
+      "location": "West of Key Lento, Leonida Keys",
+      "requirements": "Chapter 1 (Feng Shui)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/cal-fishing"
+      ],
+      "images": []
+    },
+    {
+      "id": "stick-fiddler",
+      "name": "Stick Fiddler",
+      "category": "Activities",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Complete an arcade game.",
+      "summary": "Complete an arcade game.",
+      "how": [
+        "Finish all levels of any one video game (you do not need to beat its extra challenges).",
+        "Three games are on the TV at your home from Chapter 1; the fourth, 'Bang For Your Buck', is on arcade machines around the world."
+      ],
+      "missable": false,
+      "location": "Your home TV or any arcade machine",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "activities/video-games"
+      ],
+      "images": []
+    },
+    {
+      "id": "road-to-rehabilitation",
+      "name": "Road to Rehabilitation",
+      "category": "Side Quests",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete the final mission for Andy.",
+      "summary": "Complete the final mission for Andy.",
+      "how": [
+        "Complete Andy's questline: Climbing the Cellerichain, Pay the Cellerica Fee, Peach!, Read the Label and the final mission Puff Puff Pass."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/andy"
+      ],
+      "images": []
+    },
+    {
+      "id": "this-was-no-boat-accident",
+      "name": "This Was No Boat Accident",
+      "category": "Side Quests",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete the final mission for Kenton.",
+      "summary": "Complete the final mission for Kenton.",
+      "how": [
+        "Complete Kenton's questline: Search the Dive Sites, Check in with Kenton and the final mission Maritime Dispute.",
+        "Kenton becomes temporarily unavailable after Chapter 1 and texts you again in Chapter 2-3 (calling Brian as Jason in Chapter 2 can speed this up). Maritime Dispute triggers after Chapter 3."
+      ],
+      "missable": false,
+      "requirements": "After Chapter 3",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/kenton"
+      ],
+      "images": []
+    },
+    {
+      "id": "the-lone-rider",
+      "name": "The Lone Rider",
+      "category": "Side Quests",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete the final mission for Billy.",
+      "summary": "Complete the final mission for Billy.",
+      "how": [
+        "Complete Billy's questline: Thrillbillies, Twist Wrist Smash Grab, Mall Rats, The Impaler and the final mission Hometown Heroes."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/billy"
+      ],
+      "images": []
+    },
+    {
+      "id": "strangers-freaks",
+      "name": "Strangers & Freaks",
+      "category": "Side Quests",
+      "grade": "Silver",
+      "hidden": false,
+      "description": "Complete 8 mission strands for strangers across the state of Leonida.",
+      "summary": "Complete 8 mission strands for strangers across the state of Leonida.",
+      "how": [
+        "Finish 8 complete Strangers & Freaks strands. Strands that count include Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie and Papa Audacity (per PowerPyx).",
+        "Many other optional questlines (Moses, Tyrone, Yasmani, Andy, Billy, Eddie and others) do NOT count toward this trophy."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/kirk",
+        "side-quests/kyle",
+        "side-quests/alvan",
+        "side-quests/yago",
+        "side-quests/pilot-pete",
+        "side-quests/dr-merle",
+        "side-quests/freddie",
+        "side-quests/papa-audacity"
+      ],
+      "images": []
+    },
+    {
+      "id": "supply-demand",
+      "name": "Supply & Demand",
+      "category": "Side Quests",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete the final mission for Randy.",
+      "summary": "Complete the final mission for Randy.",
+      "how": [
+        "Complete Randy's questline: Randy's Wish List, Dale Mamba, Mansion Thrax and the final mission Delivery Day."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/randy"
+      ],
+      "images": []
+    },
+    {
+      "id": "spin-on-this",
+      "name": "Spin On This!",
+      "category": "Side Quests",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Complete the final mission for Tyrone.",
+      "summary": "Complete the final mission for Tyrone.",
+      "how": [
+        "Destroy Tyrone's Kitty Litter labs, then complete his final mission Spin On This (Shut Down the Labs)."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/tyrone"
+      ],
+      "images": []
+    },
+    {
+      "id": "positive-mental-attitude",
+      "name": "Positive Mental Attitude",
+      "category": "Collectibles",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Meditate at every spot across Leonida.",
+      "summary": "Meditate at every spot across Leonida.",
+      "how": [
+        "Meditate at every marked Meditation Spot: 8 spots around Leonida (Smooth Sand, Swamp, Worn Stone, Red Rocks, Water Wheel, Jutting Cliff, Waterfall, Seaside), then Ascent Mountain on the peak of Mount Kalaga, which only appears after the others are done.",
+        "The Chapter 1 balcony meditation with Lucia is not needed for the trophy. See the Meditation page."
+      ],
+      "missable": false,
+      "location": "10 meditation spots across Leonida (see Meditation page)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "meditation/meditation-02-smooth-sand-meditation-jason",
+        "meditation/meditation-03-smooth-sand-meditation-lucia",
+        "meditation/meditation-04-swamp-meditation-jason",
+        "meditation/meditation-05-swamp-meditation-lucia",
+        "meditation/meditation-06-worn-stone-meditation-jason",
+        "meditation/meditation-07-worn-stone-meditation-lucia",
+        "meditation/meditation-08-red-rocks-meditation-jason",
+        "meditation/meditation-09-red-rocks-meditation-lucia",
+        "meditation/meditation-10-water-wheel-meditation-jason",
+        "meditation/meditation-11-water-wheel-meditation-lucia",
+        "meditation/meditation-12-jutting-cliff-meditation-jason",
+        "meditation/meditation-13-jutting-cliff-meditation-lucia",
+        "meditation/meditation-14-waterfall-meditation-jason",
+        "meditation/meditation-15-waterfall-meditation-lucia",
+        "meditation/meditation-16-seaside-meditation-jason",
+        "meditation/meditation-17-seaside-meditation-lucia",
+        "meditation/meditation-18-ascent-mountain"
+      ],
+      "images": []
+    },
+    {
+      "id": "fair-game",
+      "name": "Fair Game",
+      "category": "Side Quests",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Hunt a unique animal for Bret.",
+      "summary": "Hunt a unique animal for Bret.",
+      "how": [
+        "Bret texts Jason after the Chapter 2 mission Coffee Break and marks 'Veteran Hunted' in Lummox County (Jason only).",
+        "Bret gives you the Killtelligence SM-69 rifle (retrievable from any Ammu-Nation weapon locker). Hunt the animals on his Target Decks; clean headshots give pristine pelts.",
+        "His last 3 decks include unique animals (Snapmatic Panther, Coyote or White Fox); any one unlocks the trophy. Shortcut: hunt a unique snapmatic animal, photograph the carcass for Bret and call him to pick it up."
+      ],
+      "missable": false,
+      "location": "Lummox County",
+      "requirements": "Chapter 2 (Coffee Break), Jason only",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "side-quests/bret",
+        "activities/brets-target-decks"
+      ],
+      "images": []
+    },
+    {
+      "id": "don-t-touch-my-deck",
+      "name": "Don't Touch My Deck",
+      "category": "Collectibles",
+      "grade": "Silver",
+      "hidden": false,
+      "description": "Complete 3 Collectible Card sets.",
+      "summary": "Complete 3 Collectible Card sets.",
+      "how": [
+        "Collect every card in any 3 of the 18 Collectible Card sets. See the Cards page of this site for set lists."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "exploration/collectible-card-sets"
+      ],
+      "images": []
+    },
+    {
+      "id": "you-wainker",
+      "name": "You WAiNKer!",
+      "category": "Collectibles",
+      "grade": "Silver",
+      "hidden": false,
+      "description": "WAiNK It at 100 locations.",
+      "summary": "WAiNK It at 100 locations.",
+      "how": [
+        "Use the WAiNK app to scan 100 of the 108 WAiNK spots: 31 Landmarks, 35 Curiosities, 23 Sculptures, 4 Peewees Billboards and 15 No Flusher tags. All 108 WAiNK Locations are listed individually on the WAiNK page."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "waink/waink-landmarks-01-old-goliath",
+        "waink/waink-landmarks-02-vice-city-sign",
+        "waink/waink-landmarks-03-bonanza-giant",
+        "waink/waink-landmarks-04-bobcat-key-experimental-home",
+        "waink/waink-landmarks-05-lawton-co-paper-mill",
+        "waink/waink-landmarks-06-farmer-scrumpys-apple-orchard",
+        "waink/waink-landmarks-07-iaas-friends-of-freedom",
+        "waink/waink-landmarks-08-unidentified-building",
+        "waink/waink-landmarks-09-thicc-herbie",
+        "waink/waink-landmarks-10-riquezas-keys-radome",
+        "waink/waink-landmarks-11-gellhorn-fun-fair",
+        "waink/waink-landmarks-12-downtown-periscope",
+        "waink/waink-landmarks-13-st-lucia-lighthouse",
+        "waink/waink-landmarks-14-sky-ride",
+        "waink/waink-landmarks-15-pelican-valley-observation-tower",
+        "waink/waink-landmarks-16-outlaws-cabin",
+        "waink/waink-landmarks-17-belpoint-lighthouse",
+        "waink/waink-landmarks-18-kalaga-lookout",
+        "waink/waink-landmarks-19-grayson-cairns",
+        "waink/waink-landmarks-20-hoffman-observatory",
+        "waink/waink-landmarks-21-dock-ring",
+        "waink/waink-landmarks-22-grayson-assembly",
+        "waink/waink-landmarks-23-wild-hog-point-radar-base",
+        "waink/waink-landmarks-24-howe-dairy-farms-big-udder",
+        "waink/waink-landmarks-25-badger-r-d-tower",
+        "waink/waink-landmarks-26-aqua-stadium",
+        "waink/waink-landmarks-27-tuckers-citrus-farms-water-tower",
+        "waink/waink-landmarks-28-sahara-arena",
+        "waink/waink-landmarks-29-fleeca-field",
+        "waink/waink-landmarks-30-tallaloko-amphitheater",
+        "waink/waink-landmarks-31-courtland-park-stadium",
+        "waink/waink-curiosities-01-hovercraft-crash",
+        "waink/waink-curiosities-02-wreck-of-the-meerwunder",
+        "waink/waink-curiosities-03-anti-sugar-residence",
+        "waink/waink-curiosities-04-derelict-spy-vessel",
+        "waink/waink-curiosities-05-camp-moonflower",
+        "waink/waink-curiosities-06-dead-sharks",
+        "waink/waink-curiosities-07-fossilized-prints",
+        "waink/waink-curiosities-08-beach-party-site",
+        "waink/waink-curiosities-09-fairy-lane",
+        "waink/waink-curiosities-10-mermaid-display",
+        "waink/waink-curiosities-11-imperial-spanish-ruins",
+        "waink/waink-curiosities-12-intriguing-substance",
+        "waink/waink-curiosities-13-halloween-house",
+        "waink/waink-curiosities-14-christmas-house",
+        "waink/waink-curiosities-15-dino-golf",
+        "waink/waink-curiosities-16-noflusher-homestead",
+        "waink/waink-curiosities-17-deserted-home",
+        "waink/waink-curiosities-18-lovers-lookout",
+        "waink/waink-curiosities-19-pet-cemetery",
+        "waink/waink-curiosities-20-desert-island-piano",
+        "waink/waink-curiosities-21-promotional-sand-vehicles",
+        "waink/waink-curiosities-22-belville-topiary",
+        "waink/waink-curiosities-23-abismo-key-carcass",
+        "waink/waink-curiosities-24-wetman-bay-carcass",
+        "waink/waink-curiosities-25-goose-key-carcass",
+        "waink/waink-curiosities-26-c0-b8-engine",
+        "waink/waink-curiosities-27-c0-b8-debris",
+        "waink/waink-curiosities-28-c0-b8-fairing",
+        "waink/waink-curiosities-29-big-entrance",
+        "waink/waink-curiosities-30-fingerpost",
+        "waink/waink-curiosities-31-spaceship-house",
+        "waink/waink-curiosities-32-vibrant-pond",
+        "waink/waink-curiosities-33-unidentified-animal-pen-uap",
+        "waink/waink-curiosities-34-selkie-hole",
+        "waink/waink-curiosities-35-plunge-masters-deep-sea-chalet",
+        "waink/waink-sculptures-01-leonida-snow",
+        "waink/waink-sculptures-02-gimme-all-your-oil",
+        "waink/waink-sculptures-03-flam-gummies",
+        "waink/waink-sculptures-04-grassrivers-visitor-center-statue",
+        "waink/waink-sculptures-05-junkyard-t-rex",
+        "waink/waink-sculptures-06-fatal-incursion-plaque",
+        "waink/waink-sculptures-07-triangler-sculpture",
+        "waink/waink-sculptures-08-chariot-to-valhalla",
+        "waink/waink-sculptures-09-monument-of-leonida",
+        "waink/waink-sculptures-10-mother-rushwood",
+        "waink/waink-sculptures-11-large-lure",
+        "waink/waink-sculptures-12-catalan-blvd-garden",
+        "waink/waink-sculptures-13-colossus",
+        "waink/waink-sculptures-14-blanco-memorial",
+        "waink/waink-sculptures-15-buckskin-swamp-totem",
+        "waink/waink-sculptures-16-pixel-fountain",
+        "waink/waink-sculptures-17-thrillbilly-mascot",
+        "waink/waink-sculptures-18-the-grand-turkey-of-capri",
+        "waink/waink-sculptures-19-neptune-rises",
+        "waink/waink-sculptures-20-vice-museum-of-art-sculpture",
+        "waink/waink-sculptures-21-the-wonder-whale",
+        "waink/waink-sculptures-22-princess-robot-bubblegum-statue",
+        "waink/waink-sculptures-23-monument-of-leonidan-supremacy",
+        "waink/waink-peewees-billboards-01-mariana-county-billboard",
+        "waink/waink-peewees-billboards-02-vice-dale-billboard",
+        "waink/waink-peewees-billboards-03-leonard-county-billboard",
+        "waink/waink-peewees-billboards-04-lummox-county-billboard",
+        "waink/waink-no-flusher-tags-01-no-flusher-tag-1",
+        "waink/waink-no-flusher-tags-02-no-flusher-tag-2",
+        "waink/waink-no-flusher-tags-03-no-flusher-tag-3",
+        "waink/waink-no-flusher-tags-04-no-flusher-tag-4",
+        "waink/waink-no-flusher-tags-05-no-flusher-tag-5",
+        "waink/waink-no-flusher-tags-06-no-flusher-tag-6",
+        "waink/waink-no-flusher-tags-07-no-flusher-tag-7",
+        "waink/waink-no-flusher-tags-08-no-flusher-tag-8",
+        "waink/waink-no-flusher-tags-09-no-flusher-tag-9",
+        "waink/waink-no-flusher-tags-10-no-flusher-tag-10",
+        "waink/waink-no-flusher-tags-11-no-flusher-tag-11",
+        "waink/waink-no-flusher-tags-12-no-flusher-tag-12",
+        "waink/waink-no-flusher-tags-13-no-flusher-tag-13",
+        "waink/waink-no-flusher-tags-14-no-flusher-tag-14",
+        "waink/waink-no-flusher-tags-15-no-flusher-tag-15"
+      ],
+      "images": []
+    },
+    {
+      "id": "one-last-thing",
+      "name": "One Last Thing",
+      "category": "Completion",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Complete 50 Challenges.",
+      "summary": "Complete 50 Challenges.",
+      "how": [
+        "Complete 50 of the 80 Challenges (Pause > Progress > Challenges). You need 70 for 100% completion."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "activities/challenges"
+      ],
+      "images": []
+    },
+    {
+      "id": "hot-together",
+      "name": "Hot Together",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Lose a 4 star Wanted Level with your partner and escape the heat.",
+      "summary": "Lose a 4 star Wanted Level with your partner and escape the heat.",
+      "how": [
+        "With your partner along, get a 4-star wanted level and escape.",
+        "Tip: drive through the train tunnel north of Ambrosia (Kelly County); police struggle on the tracks and helicopters lose sight.",
+        "Also unlocks automatically during the Chapter 4 bank vault robberies."
+      ],
+      "missable": false,
+      "location": "Train tunnel north of Ambrosia, Kelly County (suggested)",
+      "requirements": "Chapter 2 (Coffee Break)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/vaults-hit"
+      ],
+      "images": []
+    },
+    {
+      "id": "retail-therapy",
+      "name": "Retail Therapy",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+      "summary": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+      "how": [
+        "With your partner, rob 3 shops in a row while keeping your red/blue wanted level.",
+        "Wear armor and bring sticky bombs plus Zombix or Adrenaline. The north Vice City jewelry stores work well after Yasmani's Jewelry Jobs.",
+        "Unlock is delayed about 30 seconds after leaving the 3rd shop; hit a 4th if it does not pop."
+      ],
+      "missable": false,
+      "location": "Vice City",
+      "requirements": "Chapter 2 (Coffee Break)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/stick-ups",
+        "crime/smash-n-grabs"
+      ],
+      "images": []
+    },
+    {
+      "id": "whip-it-good",
+      "name": "Whip It Good",
+      "category": "Collectibles",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Discover 100 vehicles.",
+      "summary": "Discover 100 vehicles.",
+      "how": [
+        "Discover (scan/drive) 100 different vehicles. There are 557 vehicles (277 base models); 200 base models are needed for 100%."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "discovery/base-vehicles-scanned"
+      ],
+      "images": []
+    },
+    {
+      "id": "gunslinger",
+      "name": "Gunslinger",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Take down 5 enemies in a single use of Combat Focus.",
+      "summary": "Take down 5 enemies in a single use of Combat Focus.",
+      "how": [
+        "Activate Combat Focus (L3 + R3 while aiming) and kill or incapacitate 5 enemies before it runs out.",
+        "Buff focus with food, drinks or a shower at home; use Adrenaline (hold L1, press Triangle) to extend it.",
+        "Good spot: the Irons Building Supply gang operation in Ambrosia - get on the roof and use a shotgun on bikers grouped together. Soldiers, police and civilians do not count."
+      ],
+      "missable": false,
+      "location": "Irons Building Supply, Ambrosia (suggested)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "catch-me-if-you-can",
+      "name": "Catch Me If You Can",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Make an unscheduled departure at VCIA.",
+      "summary": "Make an unscheduled departure at VCIA.",
+      "how": [
+        "At Vice City International Airport, steal a large passenger plane attached to a terminal boarding bridge (planes on the airfield do not count).",
+        "Easiest: the plane at terminals E3/E4 - use the stairs and door beside the boarding bridge, go upstairs into the cockpit.",
+        "Reverse to the runway, take off and fly about 1 km (0.6 mi) from the airport. The unlock is delayed."
+      ],
+      "missable": false,
+      "location": "VCIA terminals E3/E4",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "challenging-tank",
+      "name": "Challenging Tank",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Kinda hot in these Rhinos.",
+      "summary": "Kinda hot in these Rhinos.",
+      "how": [
+        "Steal a military tank at Mile Zero Air Station (south-west island, Mariana County); tanks are in the south of the base.",
+        "Get in and shoot enemies until the trophy unlocks."
+      ],
+      "missable": false,
+      "location": "Mile Zero Air Station, Mariana County",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "sneakthief",
+      "name": "Sneakthief",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Rob a jewelry store without being detected.",
+      "summary": "Rob a jewelry store without being detected.",
+      "how": [
+        "Finish Yasmani's Jewelry Jobs in Chapter 3 to get the Snap Gun.",
+        "Snap Gun a jewelry store back door, find the safe code note in the back room, loot the safe and destroy the security footage and alarm without being seen.",
+        "Richardson Jewelry & Diamonds in Vice City works well. Unlocks shortly after leaving."
+      ],
+      "missable": false,
+      "location": "Richardson Jewelry & Diamonds, Vice City (suggested)",
+      "requirements": "Chapter 3 (Yasmani's Jewelry Jobs)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/smash-n-grabs"
+      ],
+      "images": []
+    },
+    {
+      "id": "maximum-withdrawal",
+      "name": "Maximum Withdrawal",
+      "category": "Misc",
+      "grade": "Silver",
+      "hidden": false,
+      "description": "Rob 5 Bank Vaults and escape.",
+      "summary": "Rob 5 Bank Vaults and escape.",
+      "how": [
+        "Rob and escape from 5 large bank vaults (8 large bank jobs exist; 22 bank jobs in total). Unlocked from Chapter 4."
+      ],
+      "missable": false,
+      "requirements": "Chapter 4",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/vaults-hit"
+      ],
+      "images": []
+    },
+    {
+      "id": "a-classic-blitz-play",
+      "name": "A Classic Blitz Play",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Rob an Armored Truck and escape.",
+      "summary": "Rob an Armored Truck and escape.",
+      "how": [
+        "Unlocks automatically after the Chapter 4 optional mission 'That's Where The Money Is…' (Wait at the Cafe).",
+        "Early option: block an armored truck in Vice City, sticky bomb its back door, grab the cash and escape the red heat radius. Sticky bombs are sold in Yasmani's shop after his quests."
+      ],
+      "missable": false,
+      "location": "Vice City",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "the-goodtime-state",
+      "name": "The Goodtime State",
+      "category": "Collectibles",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Explore all of Leonida.",
+      "summary": "Explore all of Leonida.",
+      "how": [
+        "Fully remove the fog from the map. Flying a plane over remaining fogged areas is the fastest method."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "pest-control",
+      "name": "Pest Control",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Rob an Illegal Operation belonging to each gang.",
+      "summary": "Rob an Illegal Operation belonging to each gang.",
+      "how": [
+        "Rob at least one Illegal Gang Operation belonging to each of the 9 gangs (39 operations exist)."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/gang-operations"
+      ],
+      "images": []
+    },
+    {
+      "id": "in-the-beginning",
+      "name": "In The Beginning…",
+      "category": "Easter Eggs",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Enjoy a cocktail with a view on Ocean Beach.",
+      "summary": "Enjoy a cocktail with a view on Ocean Beach.",
+      "how": [
+        "Go to the Ocean View Rooftop Bar on Ocean Beach, buy an Apple Martini and drink it while standing at the bar."
+      ],
+      "missable": false,
+      "location": "Ocean View Rooftop Bar, Ocean Beach, Vice City",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "capital-offense",
+      "name": "Capital Offense",
+      "category": "Easter Eggs",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Smash your way out of a vehicle showroom in classic style.",
+      "summary": "Smash your way out of a vehicle showroom in classic style.",
+      "how": [
+        "Get the Key Cloner (Chapter 3, Clonin' Keys, Makin' GS).",
+        "Steal the blue Banshee from the showroom in south Vice City: hack it, drive through the showroom window and drive away. The unlock is delayed.",
+        "Only that specific blue Banshee counts."
+      ],
+      "missable": false,
+      "location": "Car showroom, south Vice City",
+      "requirements": "Chapter 3 (Key Cloner)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "let-s-go-bowling",
+      "name": "Let's Go Bowling",
+      "category": "Easter Eggs",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Follow-through at the Kolt & Associates' bowling alley.",
+      "summary": "Follow-through at the Kolt & Associates' bowling alley.",
+      "how": [
+        "Do the Chapter 2 optional mission 'Hit Kingpin Bowling' (Port Gellhorn gang operation).",
+        "Steal the three key valuables: the luxury watch (south-east office), the 'Gutterball Moreland 850' shotgun (north-east corner table) and the safe in the north-east hallway (code 0300, or sticky bombs).",
+        "Escape the police; kills are not required. If you miss items, wait for the robbery to respawn and return."
+      ],
+      "missable": false,
+      "location": "Kingpin Bowling, Port Gellhorn",
+      "requirements": "Chapter 2",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/gang-operations"
+      ],
+      "images": []
+    },
+    {
+      "id": "personal-best",
+      "name": "Personal Best",
+      "category": "Easter Eggs",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "A partnership with mass appeal.",
+      "summary": "A partnership with mass appeal.",
+      "how": [
+        "Get Strength to maximum on both Jason and Lucia (Touchpad > Jason & Lucia > Strength).",
+        "After Chapter 2 (Coffee Break), buy a gym membership and work out; calling your partner (hold Right, press Triangle) trains both."
+      ],
+      "missable": false,
+      "location": "Fitness clubs (Map > Activities)",
+      "requirements": "Chapter 2 (Coffee Break)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "actions-speak-louder",
+      "name": "Actions Speak Louder",
+      "category": "Misc",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Choices made (for better or worse).",
+      "summary": "Choices made (for better or worse).",
+      "how": [
+        "Perform 500 actions that affect your Criminal Profile (crimes, robberies, good deeds, etc.). Comes naturally during normal play."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "bad-luck-i-guess",
+      "name": "Bad Luck, I Guess",
+      "category": "Easter Eggs",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Second time's the charm.",
+      "summary": "Second time's the charm.",
+      "how": [
+        "After Chapter 3 (Credit Check) unlocks Payday Loans robberies, go alone as Lucia to the Payday Loans in Little Cuba, Vice City.",
+        "Threaten the teller, deal with security, break the door and take money from all 3 cash drawers.",
+        "Escape ON FOOT - driving away does not count. The unlock is delayed."
+      ],
+      "missable": false,
+      "location": "Payday Loans, Little Cuba, Vice City",
+      "requirements": "Chapter 3 (Credit Check), solo as Lucia",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/payday-loans"
+      ],
+      "images": []
+    },
+    {
+      "id": "the-truth-is-out-there",
+      "name": "The Truth Is Out There",
+      "category": "Easter Eggs",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "What the hell just happened?",
+      "summary": "What the hell just happened?",
+      "how": [
+        "Go alone at night (after 2 AM) to the road north-west of the Starlet Motel in Kelly County.",
+        "Look for a car with blinking lights at the roadside (if it is not there, drive away and come back - the spawn is random).",
+        "Follow the path into the woods to the UFO, talk to the abducted woman, help her and take her back to her car."
+      ],
+      "missable": false,
+      "location": "Road north-west of Starlet Motel, Kelly County",
+      "requirements": "Night, solo",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "ten-pin",
+      "name": "Ten Pin",
+      "category": "Easter Eggs",
+      "grade": "Bronze",
+      "hidden": true,
+      "description": "Bowl 'em over with a melee drive-by.",
+      "summary": "Bowl 'em over with a melee drive-by.",
+      "how": [
+        "On any bike (motorcycle), kick 10 pedestrians with Square within 60 seconds. Busy areas like Vice City or Ocean Beach are best."
+      ],
+      "missable": false,
+      "location": "Vice City / Ocean Beach (suggested)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "dime-on-the-dollar",
+      "name": "Dime on the Dollar",
+      "category": "Money",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Earn $250,000 laundering Marked Bills through your contacts.",
+      "summary": "Earn $250,000 laundering Marked Bills through your contacts.",
+      "how": [
+        "Marked Bills come from robberies; launder them through your contacts until you have earned $250,000 total."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [
+        "crime/marked-bills-fenced"
+      ],
+      "images": []
+    },
+    {
+      "id": "treat-yo-self",
+      "name": "Treat Yo Self",
+      "category": "Money",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Spend $100,000 across all shops.",
+      "summary": "Spend $100,000 across all shops.",
+      "how": [
+        "Spend a cumulative $100,000 in shops (clothing, weapons, mods, garages and so on). Comes naturally."
+      ],
+      "missable": false,
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "little-boxes",
+      "name": "Little Boxes",
+      "category": "Money",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Purchase all garage properties.",
+      "summary": "Purchase all garage properties.",
+      "how": [
+        "After Chapter 2 (Daily Driver) you get the Vice City Real Estate app.",
+        "Buy all 8 purchasable garages in the app ($160,000 total). Story and reward garages do not count."
+      ],
+      "missable": false,
+      "requirements": "Chapter 2 (Daily Driver)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    },
+    {
+      "id": "on-the-spot",
+      "name": "On the Spot",
+      "category": "Money",
+      "grade": "Bronze",
+      "hidden": false,
+      "description": "Register 10 vehicles to the Scooter Bros app.",
+      "summary": "Register 10 vehicles to the Scooter Bros app.",
+      "how": [
+        "After Moses' Chapter 2 introduction you get the Scooter Bros app. Buy garages first for parking space.",
+        "Bring stolen vehicles to Moses in Port Gellhorn, choose Respray, then Register. From Chapter 3 tracker cars can be registered at any Pay 'n' Spray.",
+        "Registration costs money, so use cheap cars."
+      ],
+      "missable": false,
+      "location": "Moses' garage, Port Gellhorn",
+      "requirements": "Chapter 2 (Moses)",
+      "sources": [
+        {
+          "title": "GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+          "site": "PowerPyx"
+        },
+        {
+          "title": "GTA 6 Achievements & Trophies List",
+          "url": "https://www.gtabase.com/gta-6/achievements",
+          "site": "GTABase"
+        },
+        {
+          "title": "Complete GTA 6 Trophy List",
+          "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+          "site": "Insider Gaming"
+        }
+      ],
+      "confidence": "confirmed",
+      "linkedCompletion": [],
+      "images": []
+    }
+  ]
+}

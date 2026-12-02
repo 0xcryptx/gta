@@ -1,0 +1,443 @@
+{
+ "intro": "One entry per collectible type that is needed for 100% and does not have its own page. Watches, weapon variants, cards, all WAiNK Locations (waink.json) and Meditation spots have their own pages. Robberies and activities without collectibles (gang operations, banks, races, shooting ranges, drone races, pool, mini golf, challenges, video games, fencing totals) are in the 100% checklist.",
+ "items": [
+  {
+   "id": "underwater-discoveries",
+   "name": "Underwater Discoveries",
+   "category": "Needed for 100%",
+   "total": 33,
+   "required": 33,
+   "summary": "33 of 33 needed for 100%.",
+   "location": "Seabed and wrecks around the coast; tied to Kenton's dive-site questline.",
+   "how": [
+    "Dive at the marked sites and interact with each discovery. All 33 are required."
+   ],
+   "requirements": "33/33",
+   "missable": false,
+   "tags": [
+    "checklist:exploration/underwater-discoveries"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Underwater Discoveries Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Collectibles / 100% Checklist",
+     "url": "https://www.gtaboss.gg/gta-6/collectibles",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/collectibles/underwater-discoveries.webp",
+     "caption": "Underwater Discoveries - in-game example",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-underwater-discoveries-2-2-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "kenton-sets",
+   "name": "Kenton Sets (dive-site treasure sets)",
+   "category": "Needed for 100%",
+   "total": 7,
+   "required": 5,
+   "summary": "5 of 7 needed for 100%. Trophy: Kenton's final mission gives This Was No Boat Accident.",
+   "location": "Kenton's dive sites around the Leonida Keys.",
+   "how": [
+    "Part of Kenton's questline (Search the Dive Sites). Complete 5 of the 7 treasure sets."
+   ],
+   "requirements": "5/7",
+   "missable": false,
+   "tags": [
+    "checklist:exploration/kenton-sets"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Kenton Sets Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Collectibles / 100% Checklist",
+     "url": "https://www.gtaboss.gg/gta-6/collectibles",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "magazines-books-comics",
+   "name": "Magazines, Books & Comics + Book Swaps",
+   "category": "Needed for 100%",
+   "total": 34,
+   "required": 30,
+   "summary": "30 of 34 needed for 100%.",
+   "location": "27 magazines/books/comics and 7 Book Swap stands across Leonida.",
+   "how": [
+    "Pick up/read each one; Book Swaps count toward the same total. Any 30 of 34."
+   ],
+   "requirements": "30/34",
+   "missable": false,
+   "tags": [
+    "checklist:exploration/magazines-books-comics"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Magazines, Books & Comics Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Collectibles / 100% Checklist",
+     "url": "https://www.gtaboss.gg/gta-6/collectibles",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/collectibles/magazines-books-comics.webp",
+     "caption": "Magazines, Books & Comics + Book Swaps - in-game example",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-magazines-books-comics-location-74.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cocaine-flamingos",
+   "name": "Cocaine Flamingos",
+   "category": "Needed for 100%",
+   "total": 125,
+   "required": 100,
+   "summary": "100 of 125 needed for 100%.",
+   "location": "Flamingo statues all over Leonida.",
+   "how": [
+    "Shoot the flamingos with black-and-white beaks (ignore yellow-beaked decorative ones); the narcotics can be fenced. Any 100 of 125."
+   ],
+   "requirements": "100/125",
+   "missable": false,
+   "tags": [
+    "checklist:exploration/cocaine-flamingos"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Cocaine Flamingo Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Collectibles / 100% Checklist",
+     "url": "https://www.gtaboss.gg/gta-6/collectibles",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "unique-playlists",
+   "name": "Unique Playlists",
+   "category": "Needed for 100%",
+   "total": 2,
+   "required": 2,
+   "summary": "2 of 2 needed for 100%.",
+   "location": "Playlist posters (e.g. at Aunt Zola's Soul Food, La Perle).",
+   "how": [
+    "Scan both posters with WAiNK. (GTABoss's tracker lists 7; PowerPyx and the checklist say 2/2.)"
+   ],
+   "requirements": "2/2",
+   "missable": false,
+   "tags": [
+    "checklist:exploration/unique-playlists"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Unique Playlist Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Collectibles / 100% Checklist",
+     "url": "https://www.gtaboss.gg/gta-6/collectibles",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/collectibles/unique-playlists.webp",
+     "caption": "Unique Playlists - in-game example",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-card-unique-playlist-location-4.jpg"
+    }
+   ]
+  },
+  {
+   "id": "discovered-styles",
+   "name": "Discovered Styles (Magazine Styles & Tattoos)",
+   "category": "Needed for 100%",
+   "total": 79,
+   "required": 70,
+   "summary": "70 of 79 needed for 100%. Trophy: Watches: 10 unlock Move Time Forward cheat, 20 unlock Pause Time of Day.",
+   "location": "13 Jason's Magazine Styles, 15 Lucia's Magazine Styles, 17 Magazine Tattoos, plus 34 Luxury Watches (own page).",
+   "how": [
+    "Find the style magazines / watches; any 70 of the 79 count. Styles then appear at barbers, tattoo studios or your wardrobe."
+   ],
+   "requirements": "70/79",
+   "missable": false,
+   "tags": [
+    "checklist:exploration/discovered-styles"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Styles Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 Collectibles / 100% Checklist",
+     "url": "https://www.gtaboss.gg/gta-6/collectibles",
+     "site": "GTABoss"
+    }
+   ],
+   "confidence": "confirmed",
+   "images": [
+    {
+     "url": "assets/img/collectibles/discovered-styles.webp",
+     "caption": "Discovered Styles (Magazine Styles & Tattoos) - in-game example",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-jasons-magazine-styles-56.jpg"
+    }
+   ]
+  },
+  {
+   "id": "basketball-hoops",
+   "name": "Basketball Hoops",
+   "category": "Needed for 100%",
+   "total": 100,
+   "required": 90,
+   "summary": "90 of 100 needed for 100%. Trophy: Basketball counts as one of the 9 activity types for Master of None.",
+   "location": "Courts and driveway hoops across Leonida.",
+   "how": [
+    "Score a basket at 90 different hoops."
+   ],
+   "requirements": "90/100",
+   "missable": false,
+   "tags": [
+    "checklist:activities/basketball-hoops"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Basketball Hoop Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/collectibles/basketball-hoops.webp",
+     "caption": "Basketball Hoops - in-game example",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-basketball-hoop-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "stunts",
+   "name": "Stunts (Stunt Jumps, Under the Bridges, Knife Flights, Base Jumps)",
+   "category": "Needed for 100%",
+   "total": 397,
+   "required": 300,
+   "summary": "300 of 397 needed for 100%. Trophy: Cunning Stunts (250) and Master of None.",
+   "location": "Stunt Jumps 130, Under the Bridges 202, Knife Flights 40, Base Jumps 25.",
+   "how": [
+    "Any mix of 300. Under the Bridges are the quickest."
+   ],
+   "requirements": "300/397",
+   "missable": false,
+   "tags": [
+    "checklist:activities/stunts"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Stunt Jump Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "brets-target-decks",
+   "name": "Bret's Target Decks",
+   "category": "Needed for 100%",
+   "total": 15,
+   "required": 15,
+   "summary": "15 of 15 needed for 100%. Trophy: Fair Game (any unique animal for Bret).",
+   "location": "Hunting grounds listed under Map > Activities (Jason only).",
+   "how": [
+    "Hunt the animals on each of Bret's 15 decks with clean shots for good/pristine pelts. All 15 required."
+   ],
+   "requirements": "15/15",
+   "missable": false,
+   "tags": [
+    "checklist:activities/brets-target-decks"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Bret's Target Decks Locations",
+     "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely",
+   "images": [
+    {
+     "url": "assets/img/collectibles/brets-target-decks.webp",
+     "caption": "Bret's Target Decks - in-game example",
+     "credit": "PowerPyx",
+     "sourceUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-brets-target-decks-20.jpg"
+    }
+   ]
+  },
+  {
+   "id": "base-vehicles-scanned",
+   "name": "Base Model Vehicles Scanned",
+   "category": "Needed for 100%",
+   "total": 277,
+   "required": 200,
+   "summary": "200 of 277 needed for 100%. Trophy: Whip It Good (100 vehicles).",
+   "location": "Traffic and parked vehicles everywhere.",
+   "how": [
+    "Scan vehicles with WAiNK (hold D-pad Up). Standout vehicles do not count."
+   ],
+   "requirements": "200/277",
+   "missable": false,
+   "tags": [
+    "checklist:discovery/base-vehicles-scanned"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Vehicles",
+     "url": "https://www.powerpyx.com/gta-6-all-vehicles-cars/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "standard-weapons",
+   "name": "Standard Issue Weapons",
+   "category": "Needed for 100%",
+   "total": 66,
+   "required": 50,
+   "summary": "50 of 66 needed for 100%.",
+   "location": "Ammu-Nations, enemies and world pickups. 53 guns, 9 melee, 4 explosives (variants not needed).",
+   "how": [
+    "Buy, find or pick up each weapon once."
+   ],
+   "requirements": "50/66",
+   "missable": false,
+   "tags": [
+    "checklist:discovery/standard-weapons"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Weapons",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  },
+  {
+   "id": "animals-studied",
+   "name": "Animals Studied",
+   "category": "Needed for 100%",
+   "total": 255,
+   "required": 100,
+   "summary": "100 of 255 needed for 100%.",
+   "location": "Wildlife, fish, birds, pets all over Leonida.",
+   "how": [
+    "Look through binoculars and hold R1 to study. Each cat/dog breed counts separately."
+   ],
+   "requirements": "100/255",
+   "missable": false,
+   "tags": [
+    "checklist:discovery/animals-studied"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 All Animals",
+     "url": "https://www.powerpyx.com/gta-6-all-animals/",
+     "site": "PowerPyx"
+    },
+    {
+     "title": "GTA 6 100% Completion Checklist",
+     "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+     "site": "PowerPyx"
+    }
+   ],
+   "confidence": "likely"
+  }
+ ]
+}

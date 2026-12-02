@@ -1,0 +1,24 @@
+{
+  "name": "GTA 6 Companion: 100% Guide",
+  "short_name": "GTA 6 100%",
+  "description": "Unofficial GTA 6 100% completion checklist and collectible tracker for PS5.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf5ee",
+  "theme_color": "#fffaf6",
+  "lang": "en-GB",
+  "categories": ["games", "entertainment", "utilities"],
+  "icons": [
+    { "src": "assets/logo/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/logo/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/logo/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "100% Checklist", "url": "completion/", "icons": [{ "src": "assets/logo/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Trophies", "url": "trophies/", "icons": [{ "src": "assets/logo/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Collectibles", "url": "collectibles/", "icons": [{ "src": "assets/logo/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
