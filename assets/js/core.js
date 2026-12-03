@@ -481,6 +481,18 @@
         pill.style.width = a.offsetWidth + "px";
         pill.style.height = a.offsetHeight + "px";
       };
+      /* The sidebar has no top bar above it, so the light/dark toggle moves into it
+         (and back when the screen gets narrow again, e.g. the foldable is closed). */
+      var themeBtn = document.querySelector(".site-header .theme-toggle");
+      var themeHome = themeBtn && themeBtn.parentNode, themeNext = themeBtn && themeBtn.nextSibling;
+      var railMq = window.matchMedia && matchMedia("(pointer: coarse) and (min-width: 700px)");
+      var placeTheme = function () {
+        if (!themeBtn || !railMq) return;
+        if (railMq.matches && themeBtn.parentNode !== bar) bar.appendChild(themeBtn);
+        else if (!railMq.matches && themeBtn.parentNode === bar) themeHome.insertBefore(themeBtn, themeNext);
+      };
+      placeTheme();
+      if (railMq) (railMq.addEventListener ? railMq.addEventListener("change", placeTheme) : railMq.addListener(placeTheme));
       placePill();
       window.addEventListener("resize", placePill, { passive: true });
     }

@@ -5,9 +5,9 @@
    - CSS/JS/icons/fonts: served from cache, refreshed in the background.
    When you bump ?v= on style.css / *.js in the HTML, bump ASSET_V below to match,
    and bump CACHE to drop old caches. */
-var CACHE = "gta6c-v30";
+var CACHE = "gta6c-v31";
 var IMG_CACHE = "gta6c-img-v1";   /* images: cache first, kept across app updates */
-var ASSET_V = "30";
+var ASSET_V = "31";
 
 var PAGES = ["./", "completion/", "trophies/", "watches/", "weapons/", "cards/", "waink/", "meditation/", "other/", "collectibles/", "tips/", "item/"];
 var ASSETS = [
