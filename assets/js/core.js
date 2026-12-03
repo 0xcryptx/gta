@@ -485,7 +485,7 @@
          (and back when the screen gets narrow again, e.g. the foldable is closed). */
       var themeBtn = document.querySelector(".site-header .theme-toggle");
       var themeHome = themeBtn && themeBtn.parentNode, themeNext = themeBtn && themeBtn.nextSibling;
-      var railMq = window.matchMedia && matchMedia("(pointer: coarse) and (min-width: 700px)");
+      var railMq = window.matchMedia && matchMedia("(pointer: coarse) and (min-width: 640px) and (min-height: 600px)");
       var placeTheme = function () {
         if (!themeBtn || !railMq) return;
         if (railMq.matches && themeBtn.parentNode !== bar) bar.appendChild(themeBtn);

@@ -1483,50 +1483,56 @@ main { position: relative; z-index: 0; }
 .group-head .g-need b { font: 500 0.68rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pink-ink); margin-right: 0.2rem; }
 
 /* ============================ Big touch screens: side rail ============================ */
-/* ONLY for big touch screens (a foldable iPhone opened up, used as a home-screen web app):
-   no top bar at all, on any page. The tabs live in a built-in-style sidebar on the RIGHT edge,
-   with the light/dark toggle at its foot, and the content uses the rest of the width.
-   Phones (narrow screens) keep their normal layout untouched. */
+/* ONLY for big touch screens: the foldable iPhone opened up (inner display ~669 x 951 pt portrait,
+   951 x 669 landscape), used as a home-screen web app. min-height keeps phones in landscape out.
+   No top bar on any page. The tabs sit in a small floating column tucked under the status-bar
+   icons (wifi / cellular / battery) in the top-right corner, about as wide as that icon cluster,
+   with the light/dark toggle as its last item. Phones keep their normal layout untouched. */
 .tab-pill { display: none; }
-@media (pointer: coarse) and (min-width: 700px) {
-  :root { --rail-w: 5.75rem; --header-h: 0px; --narrow: 68rem; --wrap: 80rem; }
-  body { padding-bottom: 0; padding-right: calc(var(--rail-w) + env(safe-area-inset-right, 0px)); }
+@media (pointer: coarse) and (min-width: 640px) and (min-height: 600px) {
+  :root { --rail-w: 4.25rem; --rail-gap: 0.5rem; --header-h: 0px; --narrow: 68rem; --wrap: 80rem; }
+  body { padding-bottom: 0; padding-right: calc(var(--rail-w) + var(--rail-gap) * 2 + env(safe-area-inset-right, 0px)); }
   .site-header { display: none; }
+  html, body { background: var(--page); }   /* no top bar here, so the page colour runs edge to edge */
   main { padding-top: calc(env(safe-area-inset-top, 0px) + 0.25rem); }
 
   .tabbar {
-    top: 0; right: 0; bottom: 0; left: auto;
-    width: calc(var(--rail-w) + env(safe-area-inset-right, 0px));
-    display: flex; flex-direction: column; justify-content: center; gap: 0.4rem;
-    padding: calc(1rem + env(safe-area-inset-top, 0px)) calc(0.55rem + env(safe-area-inset-right, 0px)) calc(1rem + env(safe-area-inset-bottom, 0px)) 0.55rem;
+    top: calc(env(safe-area-inset-top, 0px) + 0.4rem);
+    right: calc(env(safe-area-inset-right, 0px) + var(--rail-gap));
+    bottom: auto; left: auto;
+    width: var(--rail-w);
+    display: flex; flex-direction: column; align-items: stretch; gap: 0.15rem;
+    padding: 0.3rem;
+    border: 0.5px solid var(--line-strong); border-radius: 22px;
     background: var(--glass-head);
-    -webkit-backdrop-filter: saturate(1.6) blur(24px);
-    backdrop-filter: saturate(1.6) blur(24px);
-    border-top: 0; border-left: 0.5px solid var(--line-strong);
+    -webkit-backdrop-filter: saturate(1.8) blur(24px);
+    backdrop-filter: saturate(1.8) blur(24px);
+    box-shadow: 0 8px 28px rgba(20, 10, 40, 0.12), 0 1px 3px rgba(20, 10, 40, 0.08);
   }
   .tabbar a {
-    z-index: 1; min-height: 4.1rem; gap: 0.35rem; border-radius: 16px;
-    font: 500 0.69rem/1.1 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    z-index: 1; min-height: 3.35rem; gap: 0.2rem; border-radius: 17px;
+    font: 500 0.6rem/1.1 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
     letter-spacing: 0; text-transform: none; color: var(--muted);
     transition: color 0.3s var(--ease), transform 0.35s var(--ease);
   }
   .tabbar a.active { color: var(--pink-ink); }
-  .tabbar svg { width: 1.55rem; height: 1.55rem; stroke-width: 1.6; transition: transform 0.35s var(--ease); }
-  .tabbar .tab-100 { font-size: 1.1rem; }
+  .tabbar svg { width: 1.3rem; height: 1.3rem; stroke-width: 1.7; }
+  .tabbar .tab-100 { font-size: 0.95rem; height: 1.3rem; }
   .tabbar a.active::before { display: none; }
-  .tabbar a:active { background: none; transform: scale(0.92); }
+  .tabbar a:active { background: none; transform: scale(0.9); }
   .tab-pill {
     display: block; position: absolute; top: 0; left: 0; z-index: 0;
-    border-radius: 16px; background: var(--tint);
+    border-radius: 17px; background: var(--tint);
     view-transition-name: tab-pill;
     transition: transform 0.45s var(--ease), height 0.45s var(--ease), opacity 0.2s;
   }
-  /* light/dark toggle moved into the sidebar (core.js), pinned to its foot */
+  /* light/dark toggle moved into the column (core.js), as its last item */
   .tabbar .theme-toggle {
-    position: absolute; left: 50%; transform: translateX(calc(-50% - env(safe-area-inset-right, 0px) / 2));
-    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
-    width: 2.6rem; height: 2.6rem; border-color: var(--line);
+    position: relative; align-self: center; margin-top: 0.2rem;
+    width: 2.4rem; height: 2.4rem; border: 0; background: none;
   }
+  .tabbar .theme-toggle svg { width: 1.2rem; height: 1.2rem; }
+  .tabbar .theme-toggle::before { content: ""; position: absolute; top: -0.2rem; left: 15%; right: 15%; height: 0.5px; background: var(--line-strong); }
 
   /* sticky search bar right under the status bar */
   .toolbar { position: sticky; top: env(safe-area-inset-top, 0px); padding: 0.65rem var(--gutter) 0.6rem; }
@@ -1534,12 +1540,8 @@ main { position: relative; z-index: 0; }
   .search input { height: 2.9rem; }
 
   /* use the room: more columns, roomier cards */
-  .set-grid { grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 1rem; }
+  .set-grid { grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 1rem; }
   .entries { gap: 0.6rem; }
-}
-@media (pointer: coarse) and (min-width: 700px) and (orientation: landscape) {
-  .tabbar { gap: 0.25rem; }
-  .tabbar a { min-height: 3.6rem; }
 }
 
 /* Smooth page changes (Safari 18.2+ / Chrome 126+): pages cross-fade, header and tab bar stay put. */
