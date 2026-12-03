@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://0xcryptx.github.io/gta/sitemap.xml
+Sitemap: https://www.yassinamin.com/gta/sitemap.xml

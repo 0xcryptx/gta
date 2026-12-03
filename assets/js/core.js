@@ -11,7 +11,7 @@
      ====================================================================== */
   var SITE = {
     name: "GTA 6 Companion",
-    baseUrl: "https://0xcryptx.github.io/gta/",
+    baseUrl: "https://www.yassinamin.com/gta/",
     storageKey: "gta6companion.progress.v1"
   };
 
@@ -650,17 +650,46 @@
   }
 
   /* Back/forward keeps your place even though lists render after their data loads:
-     remember scrollY on leave, and pages call restoreScroll() once their content is in. */
+     remember scrollY on leave, and pages call restoreScroll() once their content is in.
+     Opened cards don't stay open: when you come back to a list they're collapsed again, and
+     the page lines up on the card you had open (its top stays where it was on screen). */
   var SCROLL_KEY = "gta6companion.scroll:" + location.pathname + location.search;
-  window.addEventListener("pagehide", function () { try { sessionStorage.setItem(SCROLL_KEY, String(window.scrollY)); } catch (e) {} });
+  function openEntries() { return Array.prototype.slice.call(document.querySelectorAll(".entry.is-open")); }
+  window.addEventListener("pagehide", function () {
+    var li = openEntries()[0];
+    var rec = { y: window.scrollY };
+    if (li && li.getAttribute("data-id")) { rec.id = li.getAttribute("data-id"); rec.top = li.getBoundingClientRect().top; }
+    try { sessionStorage.setItem(SCROLL_KEY, JSON.stringify(rec)); } catch (e) {}
+  });
+  function readScroll() {
+    try { var v = sessionStorage.getItem(SCROLL_KEY); return v ? (v.charAt(0) === "{" ? JSON.parse(v) : { y: +v }) : null; } catch (e) { return null; }
+  }
+  function alignTo(rec) {
+    var el = rec && rec.id && document.querySelector('.entry[data-id="' + (window.CSS && CSS.escape ? CSS.escape(rec.id) : rec.id) + '"]');
+    /* Keep the (now collapsed) card on screen, below the sticky header and toolbar. */
+    var minTop = 150, maxTop = Math.max(minTop, window.innerHeight - 200);
+    var top = el ? Math.min(Math.max(rec.top, minTop), maxTop) : 0;
+    var y = el ? window.scrollY + el.getBoundingClientRect().top - top : rec && rec.y;
+    if (y > 0 && Math.abs(window.scrollY - y) > 4) window.scrollTo({ top: y, behavior: "instant" });
+  }
+  function collapseOpen() {
+    openEntries().forEach(function (li) {
+      var btn = li.querySelector(".entry-toggle");
+      if (btn && btn.getAttribute("aria-expanded") === "true") btn.click();
+    });
+  }
+  /* Page restored from the back/forward cache: its DOM comes back as you left it. */
+  window.addEventListener("pageshow", function (e) {
+    if (!e.persisted || location.hash) return;
+    var rec = readScroll();
+    collapseOpen();
+    requestAnimationFrame(function () { alignTo(rec); });
+  });
   function restoreScroll() {
     var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
     if (!nav || nav.type !== "back_forward" || location.hash) return;
-    var y = 0;
-    try { y = +sessionStorage.getItem(SCROLL_KEY) || 0; } catch (e) {}
-    if (y > 0 && Math.abs(window.scrollY - y) > 4) {
-      requestAnimationFrame(function () { window.scrollTo({ top: y, behavior: "instant" }); });
-    }
+    var rec = readScroll();
+    if (rec) requestAnimationFrame(function () { alignTo(rec); });
   }
 
   /* Checklist progress. Uses group percentWeight when the data gives weights,

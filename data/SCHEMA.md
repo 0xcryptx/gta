@@ -70,3 +70,14 @@ DOWNLOADED INTO THE REPO. Never hotlink images on the site.
 
 If the game turns out not to have a given collectible type, still create the file with
 `"items": []` and explain in `meta.json` notes.
+
+## 100% accuracy fields (added)
+
+completion.json groups may also carry:
+- `"required": n` - only n of the group's items are needed for 100% (e.g. WAiNK 100, meditation 15).
+  The group counts as complete at n ticks, and the % meter caps the group at n.
+- `"optional": true` - the group is NOT needed for 100% (e.g. side quests). Shown, but left out of the % meter.
+- `"needed"` - the one-line requirement shown under the group heading.
+
+meta.json may carry `"neededFor100": { "<type>": "one line" }` for watches, weapons, cards, waink,
+meditation and collectibles-other, e.g. "Not required for 100% (counts toward Discovered Styles 70/79)".
