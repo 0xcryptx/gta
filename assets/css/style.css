@@ -1482,57 +1482,41 @@ main { position: relative; z-index: 0; }
 .group-head .g-need { grid-column: 1 / -1; display: block; margin-top: 0.15rem; font-size: 0.86rem; line-height: 1.4; color: var(--muted); text-align: left; text-transform: none; }
 .group-head .g-need b { font: 500 0.68rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pink-ink); margin-right: 0.2rem; }
 
-/* ============================ Big touch screens: side rail ============================ */
+/* ============================ Foldable opened up (big touch screens) ============================ */
 /* ONLY for big touch screens: the foldable iPhone opened up (inner display ~669 x 951 pt portrait,
    951 x 669 landscape), used as a home-screen web app. min-height keeps phones in landscape out.
-   No top bar on any page. The tabs sit in a small floating column tucked under the status-bar
-   icons (wifi / cellular / battery) in the top-right corner, about as wide as that icon cluster,
-   with the light/dark toggle as its last item. Phones keep their normal layout untouched. */
+   No top bar on any page.
+   - Landscape: iOS shows the status bar as a vertical strip down the RIGHT edge; the tabs sit in
+     that strip under the wifi icon, with no box, like part of the system.
+   - Portrait: a bottom tab bar, iOS style, with the light/dark toggle as its last item.
+   Phones keep their normal layout untouched. */
 .tab-pill { display: none; }
 @media (pointer: coarse) and (min-width: 640px) and (min-height: 600px) {
-  :root { --rail-w: 4.25rem; --rail-gap: 0.5rem; --header-h: 0px; --narrow: 68rem; --wrap: 80rem; }
-  body { padding-bottom: 0; padding-right: calc(var(--rail-w) + var(--rail-gap) * 2 + env(safe-area-inset-right, 0px)); }
+  :root { --header-h: 0px; --narrow: 68rem; --wrap: 80rem; }
   .site-header { display: none; }
   html, body { background: var(--page); }   /* no top bar here, so the page colour runs edge to edge */
   main { padding-top: calc(env(safe-area-inset-top, 0px) + 0.25rem); }
 
-  .tabbar {
-    top: calc(env(safe-area-inset-top, 0px) + 0.4rem);
-    right: calc(env(safe-area-inset-right, 0px) + var(--rail-gap));
-    bottom: auto; left: auto;
-    width: var(--rail-w);
-    display: flex; flex-direction: column; align-items: stretch; gap: 0.15rem;
-    padding: 0.3rem;
-    border: 0.5px solid var(--line-strong); border-radius: 22px;
-    background: var(--glass-head);
-    -webkit-backdrop-filter: saturate(1.8) blur(24px);
-    backdrop-filter: saturate(1.8) blur(24px);
-    box-shadow: 0 8px 28px rgba(20, 10, 40, 0.12), 0 1px 3px rgba(20, 10, 40, 0.08);
-  }
   .tabbar a {
-    z-index: 1; min-height: 3.35rem; gap: 0.2rem; border-radius: 17px;
-    font: 500 0.6rem/1.1 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    z-index: 1; border-radius: 15px;
+    font: 500 0.62rem/1.1 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
     letter-spacing: 0; text-transform: none; color: var(--muted);
     transition: color 0.3s var(--ease), transform 0.35s var(--ease);
   }
   .tabbar a.active { color: var(--pink-ink); }
-  .tabbar svg { width: 1.3rem; height: 1.3rem; stroke-width: 1.7; }
-  .tabbar .tab-100 { font-size: 0.95rem; height: 1.3rem; }
+  .tabbar svg { width: 1.35rem; height: 1.35rem; stroke-width: 1.7; }
+  .tabbar .tab-100 { font-size: 0.95rem; height: 1.35rem; }
   .tabbar a.active::before { display: none; }
-  .tabbar a:active { background: none; transform: scale(0.9); }
+  .tabbar a:active { background: none; transform: scale(0.92); }
   .tab-pill {
     display: block; position: absolute; top: 0; left: 0; z-index: 0;
-    border-radius: 17px; background: var(--tint);
+    border-radius: 15px; background: var(--tint);
     view-transition-name: tab-pill;
-    transition: transform 0.45s var(--ease), height 0.45s var(--ease), opacity 0.2s;
+    transition: transform 0.45s var(--ease), width 0.45s var(--ease), height 0.45s var(--ease), opacity 0.2s;
   }
-  /* light/dark toggle moved into the column (core.js), as its last item */
-  .tabbar .theme-toggle {
-    position: relative; align-self: center; margin-top: 0.2rem;
-    width: 2.4rem; height: 2.4rem; border: 0; background: none;
-  }
+  /* light/dark toggle lives in the tab bar here (moved by core.js) */
+  .tabbar .theme-toggle { position: relative; flex: none; align-self: center; width: 2.6rem; height: 2.6rem; border: 0; background: none; }
   .tabbar .theme-toggle svg { width: 1.2rem; height: 1.2rem; }
-  .tabbar .theme-toggle::before { content: ""; position: absolute; top: -0.2rem; left: 15%; right: 15%; height: 0.5px; background: var(--line-strong); }
 
   /* sticky search bar right under the status bar */
   .toolbar { position: sticky; top: env(safe-area-inset-top, 0px); padding: 0.65rem var(--gutter) 0.6rem; }
@@ -1544,24 +1528,39 @@ main { position: relative; z-index: 0; }
   .entries { gap: 0.6rem; }
 }
 
-/* Landscape on the opened foldable: iOS puts the status bar in a vertical strip down the RIGHT edge
-   (time, then battery + wifi). The tabs live inside that strip, right under the wifi icon, centred
-   on it, with no box around them, so they read as part of the system. The strip's width is the
-   right safe-area inset (~87pt on the device); the status icons end ~100pt from the top. */
+/* Portrait: bottom tab bar */
+@media (pointer: coarse) and (min-width: 640px) and (min-height: 600px) and (orientation: portrait) {
+  body { padding-bottom: calc(4.4rem + env(safe-area-inset-bottom, 0px)); }
+  .tabbar {
+    top: auto; right: 0; bottom: 0; left: 0; width: auto;
+    display: flex; flex-direction: row; align-items: center; gap: 0.25rem;
+    padding: 0.35rem calc(0.75rem + env(safe-area-inset-right, 0px)) calc(0.35rem + env(safe-area-inset-bottom, 0px)) calc(0.75rem + env(safe-area-inset-left, 0px));
+    background: var(--glass-head);
+    -webkit-backdrop-filter: saturate(1.8) blur(24px);
+    backdrop-filter: saturate(1.8) blur(24px);
+    border: 0; border-top: 0.5px solid var(--line-strong);
+  }
+  .tabbar a { flex: 1; min-height: 3.3rem; gap: 0.25rem; }
+  .tabbar .theme-toggle { margin-left: 0.25rem; }
+  .tabbar .theme-toggle::before { content: ""; position: absolute; left: -0.3rem; top: 20%; bottom: 20%; width: 0.5px; background: var(--line-strong); }
+}
+
+/* Landscape: tabs inside the right-edge status strip, under the wifi icon (the strip is the right
+   safe-area inset, ~87pt on the device; the status icons end ~100pt from the top). */
 @media (pointer: coarse) and (min-width: 640px) and (min-height: 600px) and (orientation: landscape) {
   :root { --rail-w: max(4.5rem, env(safe-area-inset-right, 0px)); }
-  body { padding-right: var(--rail-w); }
+  body { padding-bottom: 0; padding-right: var(--rail-w); }
   .tabbar {
-    top: 7.1rem; right: 0;
+    top: 7.1rem; right: 0; bottom: auto; left: auto;
     width: var(--rail-w);
+    display: flex; flex-direction: column; align-items: stretch; gap: 0.1rem;
     padding: 0 0.45rem;
-    gap: 0.1rem;
     border: 0; border-radius: 0; box-shadow: none;
     background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
   }
-  .tabbar a { min-height: 3.2rem; border-radius: 15px; font-size: 0.62rem; }
-  .tabbar svg { width: 1.35rem; height: 1.35rem; }
-  .tab-pill { border-radius: 15px; }
+  .tabbar a { min-height: 3.2rem; gap: 0.2rem; }
+  .tabbar .theme-toggle { margin-top: 0.3rem; }
+  .tabbar .theme-toggle::before { content: ""; position: absolute; top: -0.25rem; left: 15%; right: 15%; height: 0.5px; background: var(--line-strong); }
 }
 
 /* Smooth page changes (Safari 18.2+ / Chrome 126+): pages cross-fade, header and tab bar stay put. */
