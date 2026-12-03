@@ -465,6 +465,25 @@
       tab.classList.toggle("active", on);
       if (on && page !== "item") tab.setAttribute("aria-current", "page");
     });
+    /* Side rail (big touch screens, e.g. a foldable opened up): a pill sits behind the active tab.
+       It has its own view-transition-name, so going to another page slides it to the new tab. */
+    var bar = document.querySelector(".tabbar");
+    if (bar && !bar.querySelector(".tab-pill")) {
+      var pill = document.createElement("span");
+      pill.className = "tab-pill";
+      pill.setAttribute("aria-hidden", "true");
+      bar.insertBefore(pill, bar.firstChild);
+      var placePill = function () {
+        var a = bar.querySelector("a.active");
+        if (!a) { pill.style.opacity = "0"; return; }
+        pill.style.opacity = "";
+        pill.style.transform = "translate(" + a.offsetLeft + "px," + a.offsetTop + "px)";
+        pill.style.width = a.offsetWidth + "px";
+        pill.style.height = a.offsetHeight + "px";
+      };
+      placePill();
+      window.addEventListener("resize", placePill, { passive: true });
+    }
     var toggle = document.querySelector(".menu-toggle");
     var setMenu = function (open) {
       if (!toggle) return;
