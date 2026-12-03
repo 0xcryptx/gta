@@ -1544,6 +1544,26 @@ main { position: relative; z-index: 0; }
   .entries { gap: 0.6rem; }
 }
 
+/* Landscape on the opened foldable: iOS puts the status bar in a vertical strip down the RIGHT edge
+   (time, then battery + wifi). The tabs live inside that strip, right under the wifi icon, centred
+   on it, with no box around them, so they read as part of the system. The strip's width is the
+   right safe-area inset (~87pt on the device); the status icons end ~100pt from the top. */
+@media (pointer: coarse) and (min-width: 640px) and (min-height: 600px) and (orientation: landscape) {
+  :root { --rail-w: max(4.5rem, env(safe-area-inset-right, 0px)); }
+  body { padding-right: var(--rail-w); }
+  .tabbar {
+    top: 7.1rem; right: 0;
+    width: var(--rail-w);
+    padding: 0 0.45rem;
+    gap: 0.1rem;
+    border: 0; border-radius: 0; box-shadow: none;
+    background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
+  .tabbar a { min-height: 3.2rem; border-radius: 15px; font-size: 0.62rem; }
+  .tabbar svg { width: 1.35rem; height: 1.35rem; }
+  .tab-pill { border-radius: 15px; }
+}
+
 /* Smooth page changes (Safari 18.2+ / Chrome 126+): pages cross-fade, header and tab bar stay put. */
 @view-transition { navigation: auto; }
 .site-header { view-transition-name: site-header; }
