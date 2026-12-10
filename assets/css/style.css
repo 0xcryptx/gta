@@ -592,6 +592,23 @@ main { position: relative; z-index: 0; }
 .notes-box { margin-top: 1.25rem; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--muted); font-size: 0.88rem; }
 .notes-box .eyebrow { display: block; margin-bottom: 0.4rem; }
 
+/* Save progress to a file (home) */
+.backup { padding-top: clamp(1rem, 3vw, 2rem); }
+.backup-card { display: grid; grid-template-columns: 1fr minmax(0, 27rem); gap: 1.25rem 2.5rem; align-items: center; padding: 1.35rem 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow); }
+.backup-card h2 { font: 800 1.9rem/0.95 var(--display); text-transform: uppercase; margin-bottom: 0.5rem; }
+.backup-card p { color: var(--muted); font-size: 0.92rem; max-width: 34rem; }
+.backup-card .backup-count { margin-top: 0.5rem; font: 500 0.74rem/1.4 var(--mono); color: var(--pink-ink); }
+.backup-action { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.backup-action input { flex: 1 1 10rem; min-width: 0; height: 2.9rem; padding: 0 0.95rem; border: 1px solid var(--line-strong); border-radius: 999px; background: transparent; color: var(--text); font: 400 1rem/1 var(--sans); outline: none; }
+.backup-action input::placeholder { color: var(--faint); }
+.backup-action input:focus { border-color: var(--violet); box-shadow: 0 0 0 3px rgba(123, 47, 247, 0.12); }
+.backup-action .btn { justify-content: center; }
+.backup-card .backup-status { flex: 1 0 100%; font-size: 0.82rem; overflow-wrap: anywhere; }
+.backup-card .backup-status:empty { display: none; }
+.backup-card .backup-status.is-bad { color: var(--pink-ink); }
+@media (max-width: 860px) { .backup-card { grid-template-columns: 1fr; padding: 1.15rem; } }
+@media (max-width: 480px) { .backup-action .btn { width: 100%; } .backup-action input { flex-basis: 100%; } }
+
 .reset-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.5rem; margin-top: 2rem; border-top: 1px solid var(--line); color: var(--faint); font-size: 0.82rem; }
 
 @media (max-width: 1000px) {
