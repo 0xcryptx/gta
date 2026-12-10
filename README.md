@@ -25,6 +25,7 @@ The research data lives in `data/*.json`. The rules for it are in `data/SCHEMA.m
 | `completion.json` | `completion/` (grouped checklist), home progress |
 | `trophies.json` | `trophies/` (each trophy can carry `linkedCompletion`) |
 | `watches.json`, `weapons.json`, `cards.json` | their tracker pages |
+| `vehicles.json` | `vehicles/`: same layout as the game's Progress > Vehicles menu. `vehicles/?group=<id>` lists a group's classes (cars, service, standout), `vehicles/?set=<id>` lists one class |
 | `waink.json` | `waink/`: WAiNK groups (landmarks, curiosities, …) as sets, like cards; `waink/?set=<id>` lists one group. `landmarks/` redirects to `waink/?set=landmarks` |
 | `meditation.json` | `meditation/` (the page title follows `meta.json` `titles.meditation`, or the items' shared category) |
 | `collectibles-other.json` | `other/`: one entry per other collectible type 100% needs, with `total` and `required` ("Need 100 of 125") |
@@ -49,11 +50,11 @@ When you change a file in `assets/css` or `assets/js`:
 ```
 index.html                  home: overall meter, checklist entry, tracker tiles
 completion/                 100% checklist (main section)
-trophies/ watches/ weapons/ cards/ waink/ meditation/ other/ landmarks/ (redirect) tips/ collectibles/
+trophies/ watches/ weapons/ vehicles/ cards/ waink/ meditation/ other/ landmarks/ (redirect) tips/ collectibles/
 item/                       one detail page for every entry
 assets/css/style.css        light + dark themes (data-theme on <html>)
 assets/js/core.js           data loading, progress store, links, theme, shared UI
-assets/js/{home,completion,trophies,list,sets,collectibles,item,lightbox}.js   (sets.js = cards + WAiNK)
+assets/js/{home,completion,trophies,list,sets,collectibles,item,lightbox}.js   (sets.js = cards, WAiNK, vehicles)
 assets/img/                 item images, placeholder, trophy grade cups
 assets/logo/                logo, favicons, PWA icons, og-image
 manifest.webmanifest, sw.js PWA + offline cache

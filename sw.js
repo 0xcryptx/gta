@@ -5,11 +5,11 @@
    - CSS/JS/icons/fonts: served from cache, refreshed in the background.
    When you bump ?v= on style.css / *.js in the HTML, bump ASSET_V below to match,
    and bump CACHE to drop old caches. */
-var CACHE = "gta6c-v39";
+var CACHE = "gta6c-v40";
 var IMG_CACHE = "gta6c-img-v1";   /* images: cache first, kept across app updates */
-var ASSET_V = "39";
+var ASSET_V = "40";
 
-var PAGES = ["./", "completion/", "trophies/", "watches/", "weapons/", "cards/", "waink/", "meditation/", "other/", "collectibles/", "tips/", "item/"];
+var PAGES = ["./", "completion/", "trophies/", "watches/", "weapons/", "vehicles/", "cards/", "waink/", "meditation/", "other/", "collectibles/", "tips/", "item/"];
 var ASSETS = [
   "assets/css/style.css?v=" + ASSET_V,
   "assets/js/core.js?v=" + ASSET_V,
@@ -36,7 +36,7 @@ var ASSETS = [
   "manifest.webmanifest?v=" + ASSET_V,
   "favicon.ico?v=" + ASSET_V
 ];
-var DATA = ["meta", "completion", "trophies", "watches", "weapons", "cards", "waink", "meditation", "collectibles-other", "tips"].map(function (n) { return "data/" + n + ".json"; });
+var DATA = ["meta", "completion", "trophies", "watches", "weapons", "vehicles", "cards", "waink", "meditation", "collectibles-other", "tips"].map(function (n) { return "data/" + n + ".json"; });
 
 self.addEventListener("install", function (e) {
   e.waitUntil(

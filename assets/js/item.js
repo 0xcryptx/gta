@@ -70,7 +70,7 @@
     var md = document.querySelector('meta[name="description"]');
     if (md && it.summary) md.setAttribute("content", it.summary);
 
-    var sub = type === "trophies" ? (it.category ? [it.category] : []) : GC.subParts(it, type);
+    var sub = type === "trophies" ? (it.category ? [it.category] : []) : type === "vehicles" ? GC.subParts(it, type).slice(0, 1) : GC.subParts(it, type);
     var eyebrow = esc(T.singular) + (sub.length ? ' · <span class="hl">' + esc(sub.join(" · ")) + "</span>" : "");
     if (type === "completion" && it._groupName) eyebrow = esc(it._groupName) + (it.location ? ' · <span class="hl">' + esc(it.location) + "</span>" : "");
     var done = GC.isDone(type, it.id);
@@ -79,6 +79,13 @@
     if (type === "weapons") {
       if (it.baseWeapon) extra.push(["Base weapon", it.baseWeapon]);
       if (it.variantType) extra.push(["Variant", it.variantType]);
+    }
+    if (type === "vehicles") {
+      if (it.vehicleClass) extra.push(["Class", it.vehicleClass]);
+      [["Style", it.style], ["Era", it.era], ["Mod shop", it.modShop]].forEach(function (f) { if (f[1]) extra.push(f); });
+      var vs = it.stats || {};
+      [["Speed", "speed"], ["Acceleration", "acceleration"], ["Handling", "handling"]].forEach(function (f) { if (vs[f[1]] != null) extra.push([f[0], vs[f[1]] + " / 10"]); });
+      [["Road rating", "roadRating"], ["Off-road rating", "offRoadRating"], ["Security", "security"], ["Tracker", "tracker"], ["Cost to register", "registerCost"], ["Sell value", "sellValue"]].forEach(function (f) { if (vs[f[1]] != null) extra.push([f[0], vs[f[1]]]); });
     }
     if (type === "cards") {
       if (it.set) extra.push(["Set", it.set]);

@@ -23,6 +23,7 @@
     trophies: { file: "trophies", label: "Trophies", singular: "Trophy", page: "trophies/", mark: "Earned", markVerb: "Mark as earned" },
     watches: { file: "watches", label: "Watches", singular: "Watch", page: "watches/", mark: "Collected", markVerb: "Mark as collected" },
     weapons: { file: "weapons", label: "Weapons", singular: "Weapon", page: "weapons/", mark: "Collected", markVerb: "Mark as collected" },
+    vehicles: { file: "vehicles", label: "Vehicles", noun: "vehicles", singular: "Vehicle", page: "vehicles/", mark: "Discovered", markVerb: "Mark as discovered", sets: true, setWord: "categories" },
     cards: { file: "cards", label: "Cards", singular: "Card", page: "cards/", mark: "Collected", markVerb: "Mark as collected", sets: true },
     tips: { file: "tips", label: "Tips", singular: "Tip", page: "tips/", mark: "Tried", markVerb: "Mark as tried" },
     waink: { file: "waink", label: "WAiNK Locations", short: "WAiNK", noun: "WAiNK locations", singular: "WAiNK location", page: "waink/", mark: "Scanned", markVerb: "Mark as scanned", sets: true, setWord: "groups" },
@@ -130,7 +131,7 @@
      (e.g. "waink-locations", "meditation-spots"), even if the data lists them there. */
   /* Exact ids only: a word match would also hide real 100% requirements such as
      "standard-weapons" (66 base weapons), which is not the same list as the weapon variants page. */
-  var OWN_GROUP_IDS = ["watches", "luxury-watches", "weapons", "weapon-variants", "cards", "collectible-cards",
+  var OWN_GROUP_IDS = ["watches", "luxury-watches", "weapons", "weapon-variants", "vehicles", "cards", "collectible-cards",
     "landmarks", "waink-landmarks", "waink", "waink-locations", "meditation", "meditations", "meditation-spots"];
   function hasOwnGroup(it) {
     return OWN_GROUP_IDS.indexOf(String(it.id || "").toLowerCase()) > -1;
@@ -196,9 +197,9 @@
     return src.replace(/\/([^\/]+)$/, "/thumb/$1");
   }
   var PLACEHOLDER = ROOT + "assets/img/placeholder.svg";
-  var IMAGE_TYPES = { watches: 1, weapons: 1, cards: 1, waink: 1, meditation: 1, "collectibles-other": 1 };
+  var IMAGE_TYPES = { watches: 1, weapons: 1, vehicles: 1, cards: 1, waink: 1, meditation: 1, "collectibles-other": 1 };
   /* Collectible types shown on the hub, home tiles and under the "Collect" tab. */
-  var COLLECTIBLES = ["watches", "weapons", "cards", "waink", "meditation", "collectibles-other"];
+  var COLLECTIBLES = ["watches", "weapons", "vehicles", "cards", "waink", "meditation", "collectibles-other"];
   var GRADES = ["platinum", "gold", "silver", "bronze"];
   function gradeIcon(grade) {
     var g = slug(grade);
@@ -290,6 +291,16 @@
       if (it.category) p.push(it.category);
       if (it.baseWeapon && it.baseWeapon !== it.name) p.push(it.baseWeapon);
       if (it.variantType) p.push(it.variantType);
+    } else if (type === "vehicles") {
+      /* standouts: where it is, or how it's earned; base models: style and era */
+      if (it.vehicleClass) {
+        p.push(it.vehicleClass);
+        if (it.location || it.requirements) p.push(it.location || it.requirements);
+      } else {
+        if (it.style) p.push(it.style);
+        if (it.era) p.push(it.era);
+        if (it.requirements) p.push(it.requirements);
+      }
     } else if (type === "completion") {
       if (it.location) p.push(it.location);
     } else if (type === "collectibles-other") {

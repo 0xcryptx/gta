@@ -56,6 +56,12 @@ DOWNLOADED INTO THE REPO. Never hotlink images on the site.
   Groups e.g. Story Missions, Side Missions/Strangers, Activities, Hobbies, Collectibles (link to watches/cards/weapons pages), Properties, etc.
 - `watches.json` - `{ "items": [ ...common item ] }` - every luxury watch.
 - `weapons.json` - `{ "items": [ ...common item + "baseWeapon": "...", "variantType": "e.g. unique/gold/collectible" ] }` - every weapon variant.
+- `vehicles.json` - every vehicle, laid out like the game's Progress > Vehicles menu:
+  `{ "total": 558, "baseTotal": 277, "baseRequired": 200, "groups": [ { "id", "name", "total", "summary", "optional"? } ], "sets": [ { "id", "name", "group": "<group id>", "total", "summary"? } ], "items": [ ...common item + "set": "<set id>", "number": n, "era"?, "style"?, "modShop"?, "vehicleClass"? (standouts), "stats"? ] }`.
+  Groups: cars (9 classes), bikes, watercraft, aircraft, service (6 classes), standout (25 sets, `optional`: not needed for 100%).
+  A group whose only set has the same id opens that list directly. `baseRequired` = how many items of the non-optional groups 100% needs.
+  `stats` (GTABoss): speed/acceleration/handling out of 10, roadRating, offRoadRating, security, access, tracker, registerCost, sellValue.
+  Images: `assets/img/vehicles/` (+ `thumb/`).
 - `cards.json`   - `{ "items": [ ...common item + "set"?: "card set name", "number"?: n ] }` - every collectible card.
 - `waink.json` - REPLACES landmarks.json. Same structure as cards.json:
   `{ "total": 108, "required": 100, "sets": [ { "id", "name", "total", "summary" } ], "items": [ ...common item + "set": "<set id>", "number"?: n ] }`.
